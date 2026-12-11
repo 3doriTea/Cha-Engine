@@ -12,7 +12,7 @@ void DebugCamera::Update()
 
 	CursorSystem& cursor = Get<CursorSystem>();
 	InputSystem& input = Get<InputSystem>();
-	RawMouseInput& rawInput = Get<RawMouseInput>();
+	RawMouseInputManager& rawInput = Get<RawMouseInputManager>();
 	CameraSystemData& cameraSystemData = Get<CameraSystem>().Data();
 
 	ImGui::Begin("DebugCamera");

@@ -7,13 +7,12 @@ namespace cha
 	/// @tparam T 32bitプリミティブ型
 	/// @tparam DirectXMathT 対応するDirectXMathの型
 	/// @tparam BIGT 64bitプリミティブ型
-	template<typename VecTraits>
-	struct Vec3T
+	template <typename VecTraits> struct Vec3T
 	{
-		using T = typename VecTraits::T;
+		using T            = typename VecTraits::T;
 		using DirectXMathT = typename VecTraits::DirectXMathT;
-		using D2D1T = typename VecTraits::D2D1T;
-		using BIGT = typename VecTraits::BIGT;
+		using D2D1T        = typename VecTraits::D2D1T;
+		using BIGT         = typename VecTraits::BIGT;
 
 		/// @brief 3次元ベクトルのPOD構造体
 		struct Vec3TData
@@ -23,7 +22,8 @@ namespace cha
 			T z;  ///< z成分
 		};
 
-		enum
+		/// @brief 各成分へのアクセス
+		enum AT_
 		{
 			AT_X,    ///< x成分のインデックス
 			AT_Y,    ///< y成分のインデックス
@@ -50,41 +50,39 @@ namespace cha
 
 		/// @brief XMVECTORからの変換
 		/// @param _xmv XMVECTOR
-		inline constexpr Vec3T(const DirectX::XMVECTOR& _xmv) :
-			Vec3T{ _xmv.m128_f32[AT_X], _xmv.m128_f32[AT_Y], _xmv.m128_f32[AT_Z] }
+		inline constexpr Vec3T(
+		    const DirectX::XMVECTOR& _xmv) :
+		    Vec3T{ _xmv.m128_f32[AT_X], _xmv.m128_f32[AT_Y], _xmv.m128_f32[AT_Z] }
 		{
 		}
 
 		/// @brief POD構造体での初期化
 		/// @param _in POD構造体
-		inline constexpr Vec3T(Vec3TData _in) :
-			Vec3T{ _in.x, _in.y, _in.z }
+		inline constexpr Vec3T(
+		    Vec3TData _in) :
+		    Vec3T{ _in.x, _in.y, _in.z }
 		{
 		}
 
-		
 		/// @brief デフォルトコンストラクタ
 		inline constexpr Vec3T() :
-			Vec3T{ 0, 0, 0 }
+		    Vec3T{ 0, 0, 0 }
 		{
 		}
-		
+
 		/// @brief 配列から初期化
 		/// @param _pV 配列
-		inline constexpr Vec3T(const T* _pV) :
-			Vec3T{ _pV[AT_X], _pV[AT_Y], _pV[AT_Z] }
+		inline constexpr Vec3T(
+		    const T* _pV) :
+		    Vec3T{ _pV[AT_X], _pV[AT_Y], _pV[AT_Z] }
 		{
 		}
-		
+
 		/// @brief 64bit型の配列から初期化
 		/// @param _pV 64bit型の配列
-		inline constexpr Vec3T(const BIGT* _pV) :
-			Vec3T
-			{
-				static_cast<T>(_pV[AT_X]),
-				static_cast<T>(_pV[AT_Y]),
-				static_cast<T>(_pV[AT_Z])
-			}
+		inline constexpr Vec3T(
+		    const BIGT* _pV) :
+		    Vec3T{ static_cast<T>(_pV[AT_X]), static_cast<T>(_pV[AT_Y]), static_cast<T>(_pV[AT_Z]) }
 		{
 		}
 
@@ -93,11 +91,14 @@ namespace cha
 		/// @param _x x成分
 		/// @param _y y成分
 		/// @param _z z成分
-		template<typename U>
-		inline constexpr Vec3T(U _x, U _y, U _z) :
-			x{ static_cast<T>(_x) },
-			y{ static_cast<T>(_y) },
-			z{ static_cast<T>(_z) }
+		template <typename U>
+		inline constexpr Vec3T(
+		    U _x,
+		    U _y,
+		    U _z) :
+		    x{ static_cast<T>(_x) },
+		    y{ static_cast<T>(_y) },
+		    z{ static_cast<T>(_z) }
 		{
 		}
 
@@ -121,9 +122,10 @@ namespace cha
 		/// @brief 他の同成分数からのコピーコンストラクタ
 		/// @tparam VecTraitsOther 他の同成分数の型
 		/// @param _other 他の同成分数
-		template<typename VecTraitsOther>
-		inline constexpr Vec3T(const Vec3T<VecTraitsOther>& _other) :
-			Vec3T{ _other.x, _other.y, _other.z }
+		template <typename VecTraitsOther>
+		inline constexpr Vec3T(
+		    const Vec3T<VecTraitsOther>& _other) :
+		    Vec3T{ _other.x, _other.y, _other.z }
 		{
 		}
 
@@ -131,8 +133,9 @@ namespace cha
 		/// @tparam VecTraitsOther 他の同成分数の型
 		/// @param _other 他の同成分数
 		/// @return コピーされる型
-		template<typename VecTraitsOther>
-		inline constexpr Vec3T& operator=(const Vec3T<VecTraitsOther>& _other)
+		template <typename VecTraitsOther>
+		inline constexpr Vec3T& operator=(
+		    const Vec3T<VecTraitsOther>& _other)
 		{
 			this->x = static_cast<T>(_other.x);
 			this->y = static_cast<T>(_other.y);
@@ -143,9 +146,10 @@ namespace cha
 		/// @brief 他の同成分数からのムーブコンストラクタ
 		/// @tparam VecTraitsOther 他の同成分数の型
 		/// @param _other 他の同成分数
-		template<typename VecTraitsOther>
-		inline constexpr Vec3T(Vec3T<VecTraitsOther>&& _other) :
-			Vec3T{ _other.x, _other.y, _other.z }
+		template <typename VecTraitsOther>
+		inline constexpr Vec3T(
+		    Vec3T<VecTraitsOther>&& _other) :
+		    Vec3T{ _other.x, _other.y, _other.z }
 		{
 			_other.x = 0;
 			_other.y = 0;
@@ -156,8 +160,9 @@ namespace cha
 		/// @tparam VecTraitsOther 他の同成分数の型
 		/// @param _other 他の同成分数
 		/// @return コピーされる型
-		template<typename VecTraitsOther>
-		inline constexpr Vec3T& operator=(Vec3T<VecTraitsOther>&& _other)
+		template <typename VecTraitsOther>
+		inline constexpr Vec3T& operator=(
+		    Vec3T<VecTraitsOther>&& _other)
 		{
 			this->x = static_cast<T>(_other.x);
 			this->y = static_cast<T>(_other.y);
@@ -170,15 +175,16 @@ namespace cha
 			return *this;
 		}
 #pragma endregion
-		
+
 #pragma region データ本体
+		/// @brief 各成分へのアクセス方法
 		union
 		{
 			struct
 			{
-				T x;   ///< x成分
-				T y;   ///< y成分
-				T z;   ///< z成分
+				T x;  ///< x成分
+				T y;  ///< y成分
+				T z;  ///< z成分
 			};
 			T v[AT_MAX];      ///< 配列としてアクセス
 			DirectXMathT xm;  ///< DirectXMathの形としてアクセス
@@ -193,10 +199,8 @@ namespace cha
 		float Length() const
 		{
 			return std::sqrtf(
-				static_cast<float>(x) * static_cast<float>(x)
-				+ static_cast<float>(y) * static_cast<float>(y)
-				+ static_cast<float>(z) * static_cast<float>(z)
-			);
+			    static_cast<float>(x) * static_cast<float>(x) + static_cast<float>(y) * static_cast<float>(y) +
+			    static_cast<float>(z) * static_cast<float>(z));
 		};
 
 		/// <summary>
@@ -218,96 +222,143 @@ namespace cha
 #pragma endregion
 
 #pragma region 四則演算
-		template<typename VecTraitsOther>
-		inline Vec3T& operator+=(const Vec3T<VecTraitsOther> _other)
+		template <typename VecTraitsOther>
+		inline Vec3T& operator+=(
+		    const Vec3T<VecTraitsOther> _other)
 		{
 			this->x += static_cast<T>(_other.x);
 			this->y += static_cast<T>(_other.y);
 			this->z += static_cast<T>(_other.z);
 			return *this;
 		}
-		template<typename VecTraitsOther>
-		inline Vec3T& operator-=(const Vec3T<VecTraitsOther> _other)
+		template <typename VecTraitsOther>
+		inline Vec3T& operator-=(
+		    const Vec3T<VecTraitsOther> _other)
 		{
 			this->x -= static_cast<T>(_other.x);
 			this->y -= static_cast<T>(_other.y);
 			this->z -= static_cast<T>(_other.z);
 			return *this;
 		}
-		template<typename U>
-		inline Vec3T& operator*=(const U _scalar)
+		template <typename U>
+		inline Vec3T& operator*=(
+		    const U _scalar)
 		{
 			this->x *= static_cast<T>(_scalar);
 			this->y *= static_cast<T>(_scalar);
 			this->z *= static_cast<T>(_scalar);
 			return *this;
 		}
-		template<typename U>
-		inline Vec3T& operator/=(const U _scalar)
+		template <typename U>
+		inline Vec3T& operator/=(
+		    const U _scalar)
 		{
 			this->x /= static_cast<T>(_scalar);
 			this->y /= static_cast<T>(_scalar);
 			this->z /= static_cast<T>(_scalar);
 			return *this;
 		}
-		Vec3T operator-() const { return Vec3T{ -x, -y, -z }; }
+		Vec3T operator-() const
+		{
+			return Vec3T{ -x, -y, -z };
+		}
 #pragma endregion
 
 #pragma region 定数
-		inline static Vec3T Zero()     { return Vec3T{ T{  0 }, T{  0 }, T{  0 } }; }
-		inline static Vec3T One()      { return Vec3T{ T{  1 }, T{  1 }, T{  1 } }; }
-		inline static Vec3T Right()    { return Vec3T{ T{  1 }, T{  0 }, T{  0 } }; }
-		inline static Vec3T Left()     { return Vec3T{ T{ -1 }, T{  0 }, T{  0 } }; }
-		inline static Vec3T Up()       { return Vec3T{ T{  0 }, T{  1 }, T{  0 } }; }
-		inline static Vec3T Down()     { return Vec3T{ T{  0 }, T{ -1 }, T{  0 } }; }
-		inline static Vec3T Forward()  { return Vec3T{ T{  0 }, T{  0 }, T{  1 } }; }
-		inline static Vec3T Back()     { return Vec3T{ T{  0 }, T{  0 }, T{ -1 } }; }
+		inline static Vec3T Zero()
+		{
+			return Vec3T{ T{ 0 }, T{ 0 }, T{ 0 } };
+		}
+		inline static Vec3T One()
+		{
+			return Vec3T{ T{ 1 }, T{ 1 }, T{ 1 } };
+		}
+		inline static Vec3T Right()
+		{
+			return Vec3T{ T{ 1 }, T{ 0 }, T{ 0 } };
+		}
+		inline static Vec3T Left()
+		{
+			return Vec3T{ T{ -1 }, T{ 0 }, T{ 0 } };
+		}
+		inline static Vec3T Up()
+		{
+			return Vec3T{ T{ 0 }, T{ 1 }, T{ 0 } };
+		}
+		inline static Vec3T Down()
+		{
+			return Vec3T{ T{ 0 }, T{ -1 }, T{ 0 } };
+		}
+		inline static Vec3T Forward()
+		{
+			return Vec3T{ T{ 0 }, T{ 0 }, T{ 1 } };
+		}
+		inline static Vec3T Back()
+		{
+			return Vec3T{ T{ 0 }, T{ 0 }, T{ -1 } };
+		}
 #pragma endregion
 	};
 
 #pragma region フレンド四則演算関数
-	template<typename VecTraits>
-	inline Vec3T<VecTraits> operator+(Vec3T<VecTraits> _left, const Vec3T<VecTraits> _right)
+	template <typename VecTraits>
+	inline Vec3T<VecTraits> operator+(
+	    Vec3T<VecTraits> _left,
+	    const Vec3T<VecTraits> _right)
 	{
 		return _left += _right;
 	}
-	template<typename VecTraits>
-	inline Vec3T<VecTraits> operator-(Vec3T<VecTraits> _left, const Vec3T<VecTraits> _right)
+	template <typename VecTraits>
+	inline Vec3T<VecTraits> operator-(
+	    Vec3T<VecTraits> _left,
+	    const Vec3T<VecTraits> _right)
 	{
 		return _left -= _right;
 	}
-	template<typename VecTraits>
-	inline Vec3T<VecTraits> operator*(Vec3T<VecTraits> _left, const typename VecTraits::T _right)
+	template <typename VecTraits>
+	inline Vec3T<VecTraits> operator*(
+	    Vec3T<VecTraits> _left,
+	    const typename VecTraits::T _right)
 	{
 		return _left *= _right;
 	}
-	template<typename VecTraits>
-	inline Vec3T<VecTraits> operator*(const typename VecTraits::T _left, const Vec3T<VecTraits> _right)
+	template <typename VecTraits>
+	inline Vec3T<VecTraits> operator*(
+	    const typename VecTraits::T _left,
+	    const Vec3T<VecTraits> _right)
 	{
 		return _right *= _left;
 	}
-	template<typename VecTraits>
-	inline Vec3T<VecTraits> operator/(Vec3T<VecTraits> _left, const typename VecTraits::T _right)
+	template <typename VecTraits>
+	inline Vec3T<VecTraits> operator/(
+	    Vec3T<VecTraits> _left,
+	    const typename VecTraits::T _right)
 	{
 		return _left /= _right;
 	}
-	template<typename VecTraits>
-	inline Vec3T<VecTraits> operator/(const typename VecTraits::T _left, const Vec3T<VecTraits> _right)
+	template <typename VecTraits>
+	inline Vec3T<VecTraits> operator/(
+	    const typename VecTraits::T _left,
+	    const Vec3T<VecTraits> _right)
 	{
 		return _right /= _left;
 	}
 #pragma endregion
 
 #pragma region フレンド比較演算子
-	template<typename VecTraits>
-	inline bool operator==(const Vec3T<VecTraits> _a, const Vec3T<VecTraits> _b)
+	template <typename VecTraits>
+	inline bool operator==(
+	    const Vec3T<VecTraits> _a,
+	    const Vec3T<VecTraits> _b)
 	{
 		return _a.x == _b.x && _a.y == _b.y && _a.z == _b.z;
 	}
-	template<typename VecTraits>
-	inline bool operator!=(const Vec3T<VecTraits> _a, const Vec3T<VecTraits> _b)
+	template <typename VecTraits>
+	inline bool operator!=(
+	    const Vec3T<VecTraits> _a,
+	    const Vec3T<VecTraits> _b)
 	{
 		return !(_a == _b);
 	}
 #pragma endregion
-}
+}  // namespace cha

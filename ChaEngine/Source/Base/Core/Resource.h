@@ -4,31 +4,43 @@
 
 namespace cha
 {
-	template<ResourceType ResourceTypeV>
-	class Resource
+	/// @brief リソース
+	/// @tparam ResourceTypeV リソースの種類
+	template <ResourceType ResourceTypeV> class Resource
 	{
 		// Traitsから対応する型を取得
-		using DataT = ResourceData_t<ResourceTypeV>;
-		using RegistryT = ResourceRegistry_t<ResourceTypeV>;
+		using DataT               = ResourceData_t<ResourceTypeV>;
+		using RegistryT           = ResourceRegistry_t<ResourceTypeV>;
 		using RegistryLoadConfigT = ResourceRegistryLoadConfig_t<ResourceTypeV>;
 
-	public:
+	  public:
+		/// @brief コンストラクタ
 		inline Resource();
+		/// @brief デストラクタ
 		inline ~Resource() = default;
 
 		// リソースはコピーもムーブも許可
-		inline Resource(const Resource&) = default;
-		inline Resource(Resource&&) = default;
-		inline Resource& operator=(const Resource&) = default;
-		inline Resource& operator=(Resource&&) = default;
+		Resource(
+		    const Resource& _other) :
+		    handle_{ _other.handle_ }
+		{
+		}
+		Resource(Resource&&) = default;
+		Resource& operator=(
+		    const Resource& _other)
+		{
+			handle_ = _other.handle_;
+			return *this;
+		}
+		Resource& operator=(Resource&&) = default;
 
 		/// <summary>
 		/// データロードの設定を指定して読み込む
 		/// </summary>
 		/// <typeparam name="...Args">データロードの設定構造体の引数</typeparam>
 		/// <param name="..._args">データロードの設定構造体の引数</param>
-		template<typename ...Args>
-			//requires std::constructible_from<RegistryLoadConfigT, Args...>
+		template <typename... Args>
+		    requires(!std::same_as<std::remove_cvref_t<Args>, Resource<ResourceTypeV>> && ...)
 		inline Resource(Args&&... _args);
 
 		/// @brief リソースを直接入れる
@@ -45,17 +57,23 @@ namespace cha
 
 		/// @brief リソースが未指定か
 		/// @return 未指定 true / false
-		inline bool IsNull() const { return handle_ == INVALID_HANDLE; }
-		
+		inline bool IsNull() const
+		{
+			return handle_ == INVALID_HANDLE;
+		}
+
 		/// @brief リソースを直接bool型に変換
-		inline operator bool() const { return !IsNull(); }
+		inline operator bool() const
+		{
+			return !IsNull();
+		}
 
-	private:
-		Handle handle_{ INVALID_HANDLE };  // リソースのハンドル
+	  private:
+		Handle handle_{ INVALID_HANDLE };  ///< リソースのハンドル
 
-	private:
-		static Handle handleCounter_;  // ハンドルのカウンタ
+	  private:
+		static Handle handleCounter_;  ///< ハンドルのカウンタ
 	};
-}
+}  // namespace cha
 
 #include "Resource.inl"

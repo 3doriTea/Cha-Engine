@@ -1,14 +1,15 @@
-#include "GameObjectCollection.h"
 #include "ComponentPool/ComponentPools.h"
-#include "SystemRegistry.h"
+#include "GameObjectCollection.h"
 #include "PreviousComponentFlag.h"
 #include "PreviousComponentRegister.h"
+#include "SystemRegistry.h"
 
 namespace cha
 {
 	// システムオブジェクトの追加
-	template<std::derived_from<ISystemObject> SystemObjectT, typename ...Args>
-	inline GameObject GameObjectCollection::Add(Args&&... _args)
+	template <std::derived_from<ISystemObject> SystemObjectT, typename... Args>
+	inline GameObject GameObjectCollection::Add(
+	    Args&&... _args)
 	{
 		// NOTE: SystemObjectの場合はindexがそのままGameObjectIdになる
 		const uint64_t INDEX{ SystemRegistry::GetSystemIndex<SystemObjectT>() };
@@ -18,7 +19,7 @@ namespace cha
 		PreviousComponentRegister::registry_.push_back({});
 
 		auto p = std::make_shared<SystemObjectT>(_args...);
-		
+
 		// コンポーネントフラグをコピーしてリセット
 		ComponentFlag componentFlag = PreviousComponentFlag::flag_;
 		PreviousComponentFlag::flag_.reset();
@@ -34,25 +35,30 @@ namespace cha
 
 		// 割り当てられたオブジェクトのIdをセットする
 		p->SetId(INDEX);
-		registry_[INDEX].pObject = std::static_pointer_cast<IObject>(p);
+		registry_[INDEX].pObject   = std::static_pointer_cast<IObject>(p);
 		systemsSubRegistry_[INDEX] = std::static_pointer_cast<ISystemObject>(p);
-		
+
 		// 型情報も追加する
 		registry_[INDEX].typeIndex = std::type_index{ typeid(SystemObjectT) };
-		
+
 		// システムオブジェクトは特別生成時に直接開始処理を呼び出す
 		registry_[INDEX].pObject->Start();
 
 		return GameObject{ INDEX, this };
 	}
 
-	template<typename ObjectT, typename ...Args>
-	inline GameObject GameObjectCollection::Add(Args&& ..._args)
+	template <typename ObjectT, typename... Args>
+	inline GameObject GameObjectCollection::Add(
+	    Args&&... _args)
 	{
 		// Idは一意に割り当てるためにindicesは追加する
 		const uint64_t ID{ indices_.size() };
 		// この場で追加してしまうとまずいかもAA
-		indices_.push_back(registry_.size() + toAdd_.size() - toDestroyIds_.size());
+		// toDestroyIds_ のサイズで補正してしまうと、
+		// Destroy() 直後に Instantiate() した場合にインデックスがずれて
+		// 追加予定配列(toAdd_)を正しく参照できなくなる問題がある。
+		// そのためここでは単純に現在の registry_.size() と toAdd_.size() を用いる。
+		indices_.push_back(registry_.size() + toAdd_.size());
 
 		PreviousComponentFlag::flag_.reset();
 		// コンポーネント登録用レジストリに枠を追加
@@ -65,28 +71,32 @@ namespace cha
 		PreviousComponentFlag::flag_.reset();
 
 		// NOTE: コンポーネントレジストリの更新はここでしない
-		//UpdateComponentRegistry(componentFlag, ID);
+		// UpdateComponentRegistry(componentFlag, ID);
 
 		// 割り当てられたオブジェクトIdを適用する
 		p->SetId(ID);
 
 		// 次のループの予定に追加する
-		toAdd_.emplace_back(
-			std::static_pointer_cast<IObject>(p),
-			std::type_index{ typeid(ObjectT) },
-			componentFlag);
+		toAdd_.emplace_back(std::static_pointer_cast<IObject>(p), std::type_index{ typeid(ObjectT) }, componentFlag);
 
+		// 追加予定だが、同フレーム内で他システムがコンポーネントを参照する場合があるため
+		// コンポーネントプールへ先に登録する（遅延登録と二重登録になるが安全）
+		// UpdateComponentRegistry(componentFlag, ID, toAdd_.size() - 1);
+
+		// まだregistry_にはないがIdは決まっているため返せる
 		return GameObject{ ID, this };
 	}
 
-	template<typename ObjectT>
-	inline ObjectT& GameObjectCollection::At(const GameObject _gameObject)
+	template <typename ObjectT>
+	inline ObjectT& GameObjectCollection::At(
+	    const GameObject _gameObject)
 	{
 		return At<ObjectT>(_gameObject.GetId());
 	}
-	
-	template<typename ObjectT>
-	inline ObjectT& GameObjectCollection::At(const uint64_t _id)
+
+	template <typename ObjectT>
+	inline ObjectT& GameObjectCollection::At(
+	    const uint64_t _id)
 	{
 		std::shared_ptr<ObjectT> spObject = nullptr;
 
@@ -121,46 +131,43 @@ namespace cha
 		return *spObject;
 	}
 
-	template<typename ComponentT>
-	inline ComponentT* GameObjectCollection::FindComponent(const GameObject _gameObject)
+	template <typename ComponentT>
+	inline ComponentT* GameObjectCollection::FindComponent(
+	    const GameObject _gameObject)
 	{
 		return FindComponent<ComponentT>(_gameObject.GetId());
 	}
 
-	template<typename ComponentT>
-	inline ComponentT* GameObjectCollection::FindComponent(const uint64_t _id)
+	template <typename ComponentT>
+	inline ComponentT* GameObjectCollection::FindComponent(
+	    const uint64_t _id)
 	{
+		if (_id >= indices_.size())
+		{
+			return nullptr;
+		}
+
 		const size_t INDEX{ IdToRegistryIndex(_id) };
+
+		if (INDEX == 0 || INDEX >= registry_.size())
+		{
+			return nullptr;
+		}
+
 		const uint64_t COMPONENT_INDEX{ ComponentRegistry::GetComponentIndex<ComponentT>() };
 
-		if (IsRegisteredIndex(INDEX))
-		{
-			if (!registry_[INDEX].componentFlag.test(COMPONENT_INDEX))
-			{
-				return nullptr;  // 指定コンポーネントが含まれていないためnullptrを返す
-			}
-			return &pComponentPools_->template At<ComponentT>(INDEX);
-		}
-		else if (IsPendingIndex(INDEX))
+		if (!registry_[INDEX].componentFlag.test(COMPONENT_INDEX))
 		{
 			return nullptr;
-			//const size_t PENDING_INDEX = INDEX - registry_.size();
+		}
 
-			//if (!toAdd_[PENDING_INDEX].componentFlag.test(COMPONENT_INDEX))
-			//{
-			//	return nullptr;  // 指定コンポーネントが含まれていないためnullptrを返す
-			//}
-			//return &pComponentPools_->template At<ComponentT>(INDEX);
-		}
-		else
-		{
-			// 単純に範囲外なら nullptr を返す
-			return nullptr;
-		}
+		return &pComponentPools_->template At<ComponentT>(INDEX);
 	}
 
-	template<typename Func>
-	inline void GameObjectCollection::AtFast(const uint64_t _index, Func&& _fanc)
+	template <typename Func>
+	inline void GameObjectCollection::AtFast(
+	    const uint64_t _index,
+	    Func&& _fanc)
 	{
 		// 直接 index アクセスしていく
 
@@ -190,7 +197,7 @@ namespace cha
 		}
 		else if constexpr (std::is_invocable_v<Func, ComponentFlag>)
 		{
-			
+
 			auto& spObject = registry_[_index].pObject;
 			if (spObject)
 			{
@@ -200,13 +207,14 @@ namespace cha
 		else
 		{
 			static_assert(
-				dependent_false<Func>,
-				"IObject&かComponentFlagまたはその両方を受け取る引数を用意してください。");
+			    dependent_false<Func>,
+			    "IObject&かComponentFlagまたはその両方を受け取る引数を用意してください。");
 		}
 	}
 
-	template<typename Func>
-	inline void GameObjectCollection::ForEach(Func&& _callback)
+	template <typename Func>
+	inline void GameObjectCollection::ForEach(
+	    Func&& _callback)
 	{
 		if constexpr (std::is_invocable_v<Func, IObject&, ComponentFlag>)
 		{
@@ -262,13 +270,14 @@ namespace cha
 		else
 		{
 			static_assert(
-				dependent_false<Func>,
-				"IObject&かComponentFlagまたはその両方を受け取る引数を用意してください。");
+			    dependent_false<Func>,
+			    "IObject&かComponentFlagまたはその両方を受け取る引数を用意してください。");
 		}
 	}
 
-	template<typename Func>
-	inline void GameObjectCollection::ForEachSystem(Func&& _callback)
+	template <typename Func>
+	inline void GameObjectCollection::ForEachSystem(
+	    Func&& _callback)
 	{
 		if constexpr (std::is_invocable_v<Func, ISystemObject&, ComponentFlag>)
 		{
@@ -333,26 +342,39 @@ namespace cha
 		else
 		{
 			static_assert(
-				dependent_false<Func>,
-				"ISystemObject&かComponentFlagまたはその両方を受け取る引数を用意してください。");
+			    dependent_false<Func>,
+			    "ISystemObject&かComponentFlagまたはその両方を受け取る引数を用意してください。");
 		}
 	}
 
-	template<typename ...ComponentsT>
-	inline auto GameObjectCollection::GetView()
+	template <typename... ComponentsT> inline auto GameObjectCollection::GetView()
 	{
 		return View<ComponentsT...>{ *this };
 	}
-	
-	template<typename ComponentT>
-	inline ComponentT& GameObjectCollection::GetComponent(const uint64_t _id)
+
+	template <typename ComponentT>
+	inline ComponentT& GameObjectCollection::GetComponent(
+	    const uint64_t _id)
 	{
+		if (_id >= indices_.size())
+		{
+			throw std::out_of_range("GameObject ID is out of range.");
+		}
+
 		const size_t INDEX{ IdToRegistryIndex(_id) };
+
+		if (INDEX == 0 || INDEX >= registry_.size())
+		{
+			throw std::out_of_range("GameObject is not registered.");
+		}
+
 		const uint64_t COMPONENT_INDEX{ ComponentRegistry::GetComponentIndex<ComponentT>() };
 
-		VCU_ASSERT(registry_[INDEX].componentFlag.test(COMPONENT_INDEX)
-			&& "指定コンポーネントが含まれていない");
+		if (!registry_[INDEX].componentFlag.test(COMPONENT_INDEX))
+		{
+			throw std::out_of_range("The GameObject does not contain the requested component.");
+		}
 
 		return pComponentPools_->template At<ComponentT>(INDEX);
 	}
-}
+}  // namespace cha

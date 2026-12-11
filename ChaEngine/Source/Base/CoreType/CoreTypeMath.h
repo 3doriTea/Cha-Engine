@@ -2,6 +2,7 @@
 #include <cmath>
 #include <algorithm>
 
+/// @brief コア部分の数学
 namespace cha::CoreTypeMath
 {
 	/// @brief 2点間を線形補間をする
@@ -10,8 +11,11 @@ namespace cha::CoreTypeMath
 	/// @param _b 終了値
 	/// @param _t 補間値
 	/// @return _a から _b を _t 値で線形補間
-	template<typename T>
-	inline static T Lerp(const T _a, const T _b, const float _t)
+	template <typename T>
+	inline static T Lerp(
+	    const T _a,
+	    const T _b,
+	    const float _t)
 	{
 		float t = std::clamp(_t, 0.0f, 1.0f);
 
@@ -23,4 +27,4 @@ namespace cha::CoreTypeMath
 
 		return (_b - _a) * t + _a;
 	}
-}
+}  // namespace cha::CoreTypeMath

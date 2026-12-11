@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ChaEngine/ChaEngine.vcxproj" />
+  <Project Path="ChaEngine/ChaEngine.vcxproj" Id="7a0c2102-db6f-4380-a0a3-46edcc20ab86" />
 </Solution>

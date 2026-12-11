@@ -9,6 +9,7 @@
 #include "InputSystem/MouseCode.h"
 #endif
 
+/// @brief 入力システムのデータ
 struct InputSystemData
 {
 	using KeyBoardStateArray = std::array<BYTE, KEY_BOARD_STATE_MAX>;
@@ -25,7 +26,7 @@ struct InputSystemData
 		KeyBoardStateArray stateCurr{};
 		// 前フレームでのキーボード状態
 		KeyBoardStateArray statePrev{};
-	} keyBoard{};  // キーボードデバイスの情報
+	} keyBoard{};  ///< キーボードデバイスの情報
 
 #if USE_OLD_DIRECTINPUT8_MOUSE
 	struct
@@ -54,9 +55,10 @@ struct InputSystemData
 		XINPUT_STATE padStateCurr{};
 		// 前フレームでのゲームパッド状態
 		XINPUT_STATE padStatePrev{};
-	} controller{};  // ゲームコントローラ ゲームパッド
+	} controller{};  ///< ゲームコントローラ ゲームパッド
 };
 
+/// @brief 入力システム
 struct InputSystem : SystemObjectBase<InputSystem, InputSystemData>
 {
 	void Start() override;
@@ -90,6 +92,6 @@ struct InputSystem : SystemObjectBase<InputSystem, InputSystemData>
 	bool GetMouseUp(const MouseCode _mouseCode) const;
 #endif
 
-private:
+  private:
 	using SystemObjectBase<InputSystem, InputSystemData>::Data;
 };

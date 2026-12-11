@@ -15,8 +15,8 @@ namespace cha
 	/// @brief 音声リソースを格納
 	class AudioRegistry : public ResourceRegistryBase<AudioResource>
 	{
-	public:
-		AudioRegistry() = default;
+	  public:
+		AudioRegistry()  = default;
 		~AudioRegistry() = default;
 
 		/// @brief 試しに音声ファイルをロードする
@@ -26,10 +26,11 @@ namespace cha
 		bool TryLoad(fs::path&& _file, AudioResource& _out) override;
 	};
 
-	template<> struct ResourceTraits<ResourceType::Audio>
+	/// @brief 型トレイツ: 音声
+	template <> struct ResourceTraits<ResourceType::Audio>
 	{
-		using DataT = AudioResource;
-		using RegistryT = AudioRegistry;
+		using DataT       = AudioResource;
+		using RegistryT   = AudioRegistry;
 		using LoadConfigT = fs::path;
 	};
-}
+}  // namespace cha

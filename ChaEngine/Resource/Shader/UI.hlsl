@@ -13,7 +13,7 @@ struct VSInput
 struct VSOutput
 {
 	float4 pos : SV_Position; // 頂点座標
-	float2 uv : TEXCOORD0; // UV座標
+	float2 uv : TEXCOORD0;    // UV座標
 };
 
 VSOutput VS(VSInput input)
@@ -43,5 +43,7 @@ float4 PS(VSOutput input) : SV_Target0
 	{
 		diffuse = SpriteRendererMaterial_BaseColor;
 	}
+	diffuse.rgb += SpriteRendererMaterial_AddColor.rgb;
+	
 	return diffuse;
 }

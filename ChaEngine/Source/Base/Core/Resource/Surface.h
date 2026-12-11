@@ -18,21 +18,27 @@ namespace cha
 	/// @brief サーフェースリソースのレジストリ
 	class SurfaceRegistry : public ResourceRegistryBase<SurfaceResource>
 	{
-	public:
-		SurfaceRegistry() = default;
+	  public:
+		SurfaceRegistry()  = default;
 		~SurfaceRegistry() = default;
 
 		/// @brief 試しにサーフェースをロードする
 		/// @param _file サーフェースファイルのパス
 		/// @param _out ロード出力先
 		/// @return ロードに成功 true / false
-		bool TryLoad(fs::path&& _file, SurfaceResource& _out) override { return false; }
+		bool TryLoad(
+		    fs::path&& _file,
+		    SurfaceResource& _out) override
+		{
+			return false;
+		}
 	};
 
-	template<> struct ResourceTraits<ResourceType::Surface>
+	/// @brief 型トレイツ: サーフェイス
+	template <> struct ResourceTraits<ResourceType::Surface>
 	{
-		using DataT = SurfaceResource;
-		using RegistryT = SurfaceRegistry;
+		using DataT       = SurfaceResource;
+		using RegistryT   = SurfaceRegistry;
 		using LoadConfigT = fs::path;
 	};
-}
+}  // namespace cha

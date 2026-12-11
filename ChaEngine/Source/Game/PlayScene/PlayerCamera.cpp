@@ -27,7 +27,7 @@ void PlayerCamera::Update()
 		return;  // UI操作中なら無視
 	}
 
-	RawMouseInput& rawInput = Get<RawMouseInput>();
+	RawMouseInputManager& rawInput = Get<RawMouseInputManager>();
 	InputSystem& input = Get<InputSystem>();
 	CursorSystem& cursor = Get<CursorSystem>();
 

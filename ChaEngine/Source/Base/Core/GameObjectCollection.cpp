@@ -2,14 +2,14 @@
 #include "NullObjectSystem.h"
 #include "SystemRegistry.h"
 #include "ComponentPool/ComponentPools.h"
-
+#include <AllSystem.h>
 
 cha::GameObjectCollection::GameObjectCollection() :
-	// NOTE: 外システムの登録が終わったコンストラクタタイミングで取得
-	//     : index == システム数 - 1
-	//     : NullObjectSystemを含め +1 で総数
-	SYSTEM_COUNT_{ SystemRegistry::GetSystemIndex<NullObjectSystem>() + 1 },
-	pComponentPools_{ std::make_unique<ComponentPools>() }
+    // NOTE: 外システムの登録が終わったコンストラクタタイミングで取得
+    //     : index == システム数 - 1
+    //     : NullObjectSystemを含め +1 で総数
+    SYSTEM_COUNT_{ AllSystems::COUNT /*static_cast<size_t>(SystemRegistry::GetSystemIndex<NullObjectSystem>() + 1) */ },
+    pComponentPools_{ std::make_unique<ComponentPools>() }
 {
 	// 各システム分開けておく
 	for (size_t i = 0; i < SYSTEM_COUNT_; i++)
@@ -21,10 +21,10 @@ cha::GameObjectCollection::GameObjectCollection() :
 
 	// Id 0 は NullObjectSystem を登録しておく
 	const size_t NULL_OBJECT_SYSTEM_INDEX{ 0 };
-	
+
 	GameObjectElement& element{ registry_[NULL_OBJECT_SYSTEM_INDEX] };
-	element.pObject = std::make_unique<NullObjectSystem>();
-	element.typeIndex = typeid(NullObjectSystem);
+	element.pObject       = std::make_unique<NullObjectSystem>();
+	element.typeIndex     = typeid(NullObjectSystem);
 	element.componentFlag = 0;
 
 	registry_.resize(SYSTEM_COUNT_);
@@ -33,18 +33,30 @@ cha::GameObjectCollection::GameObjectCollection() :
 
 cha::GameObjectCollection::~GameObjectCollection()
 {
+	FillComponentRegistry();
 }
 
 void cha::GameObjectCollection::Flush()
 {
+	std::set<uint64_t> toFastDestroyIds{};  ///< 速攻消すオブジェクトのId
+
 	// 削除予定のオブジェクトを削除してく
 	for (const uint64_t ID : toDestroyIds_)
 	{
 		const size_t REGISTRY_INDEX = IdToRegistryIndex(ID);
+		if (registry_.size() <= REGISTRY_INDEX)
+		{
+			toFastDestroyIds.insert(ID);
+			continue;
+		}
 		registry_[REGISTRY_INDEX].pObject->OnDestroy();
 	}
 	for (const uint64_t ID : toDestroyIds_)
 	{
+		if (toFastDestroyIds.count(ID))
+		{
+			continue;  // 一度生成してから消すオブジェクトは無視
+		}
 		Remove(ID);
 	}
 	toDestroyIds_.clear();
@@ -52,7 +64,10 @@ void cha::GameObjectCollection::Flush()
 	// Start呼び出し中にInstantiateした場合に対応し1フレームでStartしきる
 	while (!toAdd_.empty())
 	{
-		std::vector<GameObjectElement> toAdd = std::move(toAdd_);
+		std::vector<GameObjectElement> toAdd(toAdd_.size());
+
+		std::copy(toAdd_.begin(), toAdd_.end(), toAdd.begin());
+		toAdd_.clear();
 
 		// 追加前のレジストリサイズを持っておく
 		const size_t PREVIOUS_REGISTRY_SIZE{ registry_.size() };
@@ -79,14 +94,27 @@ void cha::GameObjectCollection::Flush()
 			registry_[i].pObject->Start();
 		}
 	}
+
+	for (const uint64_t ID : toFastDestroyIds)
+	{
+		const size_t REGISTRY_INDEX = IdToRegistryIndex(ID);
+		registry_[REGISTRY_INDEX].pObject->OnDestroy();
+	}
+	for (const uint64_t ID : toFastDestroyIds)
+	{
+		Remove(ID);
+	}
+	toFastDestroyIds.clear();  // 丁寧に消しとく
 }
 
-cha::GameObject cha::GameObjectCollection::MakeGameObject(const uint64_t _id)
+cha::GameObject cha::GameObjectCollection::MakeGameObject(
+    const uint64_t _id)
 {
 	return GameObject{ _id, this };
 }
 
-void cha::GameObjectCollection::Remove(const uint64_t _id)
+void cha::GameObjectCollection::Remove(
+    const uint64_t _id)
 #if 0
 {
 	//const size_t INDEX{ indices_[_id] };
@@ -143,8 +171,7 @@ void cha::GameObjectCollection::Remove(const uint64_t _id)
 {
 	const size_t INDEX{ IdToRegistryIndex(_id) };
 
-	VCU_ASSERT(INDEX != 0
-		&& "NullObjectSystemは削除しないでください！！");
+	VCU_ASSERT(INDEX != 0 && "NullObjectSystemは削除しないでください！！");
 
 	// もし削除対象がたまたま現在の末尾要素だった場合は、Swapせずにそのまま消すだけでよい
 	const size_t LAST_INDEX = registry_.size() - 1;
@@ -158,11 +185,11 @@ void cha::GameObjectCollection::Remove(const uint64_t _id)
 	}
 
 	const uint64_t LAST_OBJECT_ID = registry_.back().pObject->GetId();
-	indices_[LAST_OBJECT_ID] = INDEX;  // 末端は対象の位置へ
-	indices_[_id] = 0;  // 捨てるものは無効化
+	indices_[LAST_OBJECT_ID]      = INDEX;  // 末端は対象の位置へ
+	indices_[_id]                 = 0;      // 捨てるものは無効化
 
 	// レジストリ内入れ替え
-	std::swap(registry_[INDEX], registry_.back());
+	std::swap(registry_[INDEX], registry_.back());  // TODO: ここほんとにムーブしておかしくなってないかチェック
 
 	// コンポーネントを消す
 	pComponentPools_->EraseAt(INDEX);
@@ -172,19 +199,28 @@ void cha::GameObjectCollection::Remove(const uint64_t _id)
 }
 #endif
 
-size_t cha::GameObjectCollection::IdToRegistryIndex(const uint64_t _id) const
+size_t cha::GameObjectCollection::IdToRegistryIndex(
+    const uint64_t _id) const
 {
+	if (_id >= indices_.size())
+	{
+		return std::numeric_limits<size_t>::max();
+	}
+
 	return indices_[_id];
 }
 
-bool cha::GameObjectCollection::IsRegisteredIndex(const size_t _index) const
+bool cha::GameObjectCollection::IsRegisteredIndex(
+    const size_t _index) const
 {
 	return _index < registry_.size();
 }
 
-bool cha::GameObjectCollection::IsPendingIndex(const size_t _index) const
+bool cha::GameObjectCollection::IsPendingIndex(
+    const size_t _index) const
 {
-	return registry_.size() <= _index && _index <= (registry_.size() + toAdd_.size());
+	// toAdd_ の有効なインデックスは registry_.size() から registry_.size() + toAdd_.size() - 1
+	return registry_.size() <= _index && _index < (registry_.size() + toAdd_.size());
 }
 
 void cha::GameObjectCollection::FillComponentRegistry()
@@ -196,45 +232,86 @@ void cha::GameObjectCollection::FillComponentRegistry()
 	pComponentPools_->PaddingSize(registry_.size());
 }
 
-void cha::GameObjectCollection::UpdateComponentRegistry(const ComponentFlag _flag, const uint64_t _gameObjectId, const size_t _addedIndex)
+void cha::GameObjectCollection::UpdateComponentRegistry(
+    const ComponentFlag _flag,
+    const uint64_t _gameObjectId,
+    const size_t _addedIndex)
 {
-	// TODO: キャパシティ分線形探索は非効率？
-	for (uint32_t componentIndex = 0; componentIndex < COMPONENT_CAPACITY; componentIndex++)
+	if (_addedIndex >= PreviousComponentRegister::registry_.size())
 	{
-		if (_flag.test(componentIndex))
+		throw std::out_of_range("Invalid pending component registry index.");
+	}
+
+	const size_t REGISTRY_INDEX = IdToRegistryIndex(_gameObjectId);
+
+	if (REGISTRY_INDEX == std::numeric_limits<size_t>::max())
+	{
+		throw std::out_of_range("Invalid GameObject ID.");
+	}
+
+	for (uint32_t componentIndex = 0; componentIndex < COMPONENT_CAPACITY; ++componentIndex)
+	{
+		if (!_flag.test(componentIndex))
 		{
-			// 指定コンポーネントのフラグが立っているなら登録関数が更新されている
-			PreviousComponentRegister::registry_[_addedIndex][componentIndex](
-				*pComponentPools_.get(),
-				IdToRegistryIndex(_gameObjectId));
+			continue;
 		}
+
+		auto& callback = PreviousComponentRegister::registry_[_addedIndex][componentIndex];
+
+		if (!callback)
+		{
+			throw std::logic_error("Component registration callback is empty.");
+		}
+
+		callback(*pComponentPools_, REGISTRY_INDEX);
 	}
 }
 
-void cha::GameObjectCollection::DestroyAt(const GameObject _gameObject)
+void cha::GameObjectCollection::DestroyAt(
+    const GameObject _gameObject)
 {
 	// 削除予定リストに入れるだけ
 	toDestroyIds_.insert(_gameObject.id_);
+	At(_gameObject).SetActive(false);
 }
 
 void cha::GameObjectCollection::Clear()
 {
-	indices_.clear();
-	registry_.clear();
-	toAdd_.clear();
 	toDestroyIds_.clear();
+	toAdd_.clear();
+	registry_.clear();
+	indices_.clear();
+	systemsSubRegistry_.clear();
+	PreviousComponentRegister::registry_.clear();
+
 	pComponentPools_ = std::make_unique<ComponentPools>();
+
+	indices_.reserve(SYSTEM_COUNT_);
+	registry_.resize(SYSTEM_COUNT_);
+	systemsSubRegistry_.resize(SYSTEM_COUNT_);
+
+	for (size_t i = 0; i < SYSTEM_COUNT_; ++i)
+	{
+		indices_.push_back(i);
+	}
+
+	GameObjectElement& element = registry_[0];
+	element.pObject            = std::make_shared<NullObjectSystem>();
+	element.typeIndex          = typeid(NullObjectSystem);
+	element.componentFlag.reset();
 }
 
-bool cha::GameObjectCollection::Exist(const GameObject _gameObject) const
+bool cha::GameObjectCollection::Exist(
+    const GameObject _gameObject) const
 {
 	return Exist(_gameObject.GetId());
 }
 
-bool cha::GameObjectCollection::Exist(const uint64_t _id) const
+bool cha::GameObjectCollection::Exist(
+    const uint64_t _id) const
 {
 	const size_t REGISTRY_INDEX = IdToRegistryIndex(_id);
-	return REGISTRY_INDEX != 0                 // NullObjectSystemを参照しているわけではない！
-		&& REGISTRY_INDEX < registry_.size()   // レジストリのサイズ内
-		&& registry_[REGISTRY_INDEX].pObject;  // オブジェクトのポインタが存在する
+	return REGISTRY_INDEX != 0                    // NullObjectSystemを参照しているわけではない！
+	       && REGISTRY_INDEX < registry_.size()   // レジストリのサイズ内
+	       && registry_[REGISTRY_INDEX].pObject;  // オブジェクトのポインタが存在する
 }

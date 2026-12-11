@@ -41,14 +41,16 @@ struct UITransform : ComponentBase<UITransform>
 		return material;
 	}
 
-	Vec2 position{};          // 基準点の座標
-	Vec2 scale{};                  // 基準点からの大きさ
-	UILayerOrder layerOrder{ 0 };  // レイヤーオーダー
+	Vec2 position{};               ///< 基準点の座標
+	Vec2 scale{};                  ///< 基準点からの大きさ
+	UILayerOrder layerOrder{ 0 };  ///< レイヤーオーダー
 
-	Mat4x4 uiLocal{};  // UIローカル行列
-	Mat4x4 uiWorld{};  // UIワールド行列
+	Mat4x4 uiLocal{};  ///< UIローカル行列
+	Mat4x4 uiWorld{};  ///< UIワールド行列
 
-	GameObject parent{};  // 親ゲームオブジェクト
+	GameObject parent{};  ///< 親ゲームオブジェクト
+	
+	bool isOverrideScale{};  ///< スケールも親から引き継ぐか true / false
 
 private:
 	Resource<ResourceType::Material> material{ MaterialResource::InstanceEmpty<UITransformMaterialProperty>() };

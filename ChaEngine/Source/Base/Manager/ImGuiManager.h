@@ -7,10 +7,15 @@ namespace cha
 	class WinWindowManager;
 	class Dx11Manager;
 
+	/// @brief ImGuiを管理するやつ
 	class ImGuiManager : public IManager
 	{
-	public:
+	  public:
+		/// @brief コンストラクタ
+		/// @param _winWindow WinWindowManagerの参照ポインタ
+		/// @param _dx11Manager Dx11Managerの参照ポインタ
 		ImGuiManager(WinWindowManager& _winWindow, Dx11Manager& _dx11Manager);
+		/// @brief デストラクタ
 		~ImGuiManager();
 
 		/// @brief 初期化処理
@@ -23,8 +28,8 @@ namespace cha
 		/// @brief ImGuiの部分を手前に描画する
 		void Render();
 
-	private:
-		WinWindowManager& winWindow_;
-		Dx11Manager& dx11Manager_;
+	  private:
+		WinWindowManager& winWindow_;  ///< WinWindowManagerの参照ポインタ
+		Dx11Manager& dx11Manager_;     ///< Dx11Managerの参照ポインタ
 	};
-}
+}  // namespace cha

@@ -3,7 +3,7 @@
 
 void PlayerInput::Update()
 {
-	RawMouseInput& mouseInput = Get<RawMouseInput>();
+	RawMouseInputManager& mouseInput = Get<RawMouseInputManager>();
 	InputSystem& input = Get<InputSystem>();
 
 	move = Vec3::Zero();

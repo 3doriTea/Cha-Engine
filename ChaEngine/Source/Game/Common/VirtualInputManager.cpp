@@ -5,16 +5,11 @@
 
 bool VirtualInputManager::Initialize()
 {
-	bool succeed = connectionConfig_.Reload();
-	
-	if (!succeed)
-	{
-		return true;
-	}
-	
+	return true;
+	connectionConfig_.Reload();
 	const json& json = connectionConfig_.JsonData();
 
-	serverIp_ = json.value("ip", "127.0.0.1");
+	serverIp_   = json.value("ip", "192.168.42.8");
 	serverPort_ = json.value("port", 3333);
 
 	WSADATA wsaData{};
@@ -24,9 +19,9 @@ bool VirtualInputManager::Initialize()
 		return false;
 	}
 
-	connectSocket_ = INVALID_SOCKET;
-	isConnecting_ = false;
-	currentButton_ = false;
+	connectSocket_  = INVALID_SOCKET;
+	isConnecting_   = false;
+	currentButton_  = false;
 	previousButton_ = false;
 
 	return true;
@@ -34,6 +29,8 @@ bool VirtualInputManager::Initialize()
 
 void VirtualInputManager::Update()
 {
+	return;
+
 	// 前フレームのボタン状態を更新
 	previousButton_ = currentButton_;
 
@@ -102,7 +99,7 @@ void VirtualInputManager::TryConnect()
 
 	sockaddr_in serverAddr{};
 	serverAddr.sin_family = AF_INET;
-	serverAddr.sin_port = htons(serverPort_);
+	serverAddr.sin_port   = htons(serverPort_);
 	inet_pton(AF_INET, serverIp_.c_str(), &serverAddr.sin_addr);
 
 	int result = connect(connectSocket_, reinterpret_cast<sockaddr*>(&serverAddr), sizeof(serverAddr));
@@ -135,7 +132,7 @@ void VirtualInputManager::CheckConnecting()
 	FD_SET(connectSocket_, &writeSet);
 	FD_SET(connectSocket_, &errSet);
 
-	timeval timeout{ 0, 0 }; // 即時リターン
+	timeval timeout{ 0, 0 };  // 即時リターン
 	int selectResult = select(0, nullptr, &writeSet, &errSet, &timeout);
 
 	if (selectResult > 0)
@@ -160,7 +157,7 @@ void VirtualInputManager::CloseSocket()
 		closesocket(connectSocket_);
 		connectSocket_ = INVALID_SOCKET;
 	}
-	isConnecting_ = false;
+	isConnecting_  = false;
 	currentButton_ = false;
 }
 

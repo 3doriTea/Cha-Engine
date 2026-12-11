@@ -1,5 +1,5 @@
 #include "BootSceneLogo.h"
-#include <Game/PlayScene/PlayScene.h>
+#include <Game/NotepadScene/NotepadScene.h>
 
 void BootSceneLogo::Start()
 {
@@ -19,7 +19,7 @@ void BootSceneLogo::Update()
 	if (last <= 0.0f)
 	{
 		// ロゴの表示が終わったためシーン遷移する
-		Get<SceneManager>().Move<PlayScene>();
+		Get<SceneManager>().Move<NotepadScene>();
 		return;
 	}
 
