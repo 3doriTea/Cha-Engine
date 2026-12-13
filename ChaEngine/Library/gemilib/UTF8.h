@@ -30,7 +30,7 @@ namespace gemilib
 	}
 	
 	/// @brief UTF-8文字列をコードポイント単位の string_view 配列に分割する
-	std::vector<std::string_view> SplitUtf8CodePoints(const std::string_view _utf8)
+	inline static std::vector<std::string_view> SplitUtf8CodePoints(const std::string_view _utf8)
 	{
 		std::vector<std::string_view> chars{};
 		chars.reserve(_utf8.size());  // ASCII基準で事前確保（必要に応じて縮小）
@@ -52,5 +52,70 @@ namespace gemilib
 		}
 	
 		return chars;
+	}
+
+	// UTF-16 (std::wstring) -> UTF-8 (std::string) 変換
+	inline static std::string WideToUTF8(const std::wstring_view ws)
+	{
+		if (ws.empty())
+		{
+			return {};
+		}
+
+		const int needed = WideCharToMultiByte(
+			CP_UTF8,
+			0,
+			ws.data(),
+			static_cast<int>(ws.size()),
+			nullptr,
+			0,
+			nullptr,
+			nullptr);
+		if (needed <= 0)
+		{
+			return {};
+		}
+
+		std::string result(static_cast<std::size_t>(needed), '\0');
+		WideCharToMultiByte(
+			CP_UTF8,
+			0,
+			ws.data(),
+			static_cast<int>(ws.size()),
+			result.data(),
+			needed,
+			nullptr,
+			nullptr);
+		return result;
+	}
+
+	inline static std::wstring UTF8ToWide(const std::string_view _utf8)
+	{
+		if (_utf8.empty())
+		{
+			return {};
+		}
+
+		const int needed = MultiByteToWideChar(
+			CP_UTF8,
+			0,
+			_utf8.data(),
+			static_cast<int>(_utf8.size()),
+			nullptr,
+			0);
+		if (needed <= 0)
+		{
+			return {};
+		}
+
+		std::wstring wide(static_cast<std::size_t>(needed), L'\0');
+		MultiByteToWideChar(
+			CP_UTF8,
+			0,
+			_utf8.data(),
+			static_cast<int>(_utf8.size()),
+			wide.data(),
+			needed);
+		return wide;
 	}
 }

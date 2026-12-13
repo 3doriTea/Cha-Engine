@@ -767,6 +767,7 @@
     <ClInclude Include="Source\Base\Manager\GameTimeManager.h" />
     <ClInclude Include="Source\Base\Manager\IGameLoopCallable.h" />
     <ClInclude Include="Source\Base\Manager\IManager.h" />
+    <ClInclude Include="Source\Base\Manager\IMEManager\IMEInput.h" />
     <ClInclude Include="Source\Base\Manager\ImGuiManager.h" />
     <ClInclude Include="Source\Base\Manager\IssueManager.h" />
     <ClInclude Include="Source\Base\Manager\LightManager.h" />
@@ -853,7 +854,9 @@
     <ClInclude Include="Source\Game\Network\Protocols\UpdatedPlayers.h" />
     <ClInclude Include="Source\Game\Network\Protocols\UpdatePlayer.h" />
     <ClInclude Include="Source\Game\Network\ProtocolType.h" />
+    <ClInclude Include="Source\Game\NotepadScene\NoteStatusChangedCallback.h" />
     <ClInclude Include="Source\Game\NotepadScene\NoteCursor.h" />
+    <ClInclude Include="Source\Game\NotepadScene\NoteCursorVertical.h" />
     <ClInclude Include="Source\Game\NotepadScene\NoteFrame.h" />
     <ClInclude Include="Source\Game\NotepadScene\NoteInput.h" />
     <ClInclude Include="Source\Game\NotepadScene\NotepadScene.h" />
@@ -894,6 +897,7 @@
     <ClInclude Include="Source\Game\System\AnimationSystem.h" />
     <ClInclude Include="Source\Game\System\CameraSystem.h" />
     <ClInclude Include="Source\Game\System\CameraSystem\CameraMaterialProperty.h" />
+    <ClInclude Include="Source\Game\System\ClipboardSystem.h" />
     <ClInclude Include="Source\Game\System\CursorSystem.h" />
     <ClInclude Include="Source\Game\System\DebugSystems\ImGuiRenderingSystem.h" />
     <ClInclude Include="Source\Game\System\DiscordSystem.h" />
@@ -1171,6 +1175,7 @@
     <ClCompile Include="Source\Base\Manager\Dx11Manager.cpp" />
     <ClCompile Include="Source\Base\Manager\Dx11Manager\BlendStater.cpp" />
     <ClCompile Include="Source\Base\Manager\GameTimeManager.cpp" />
+    <ClCompile Include="Source\Base\Manager\IMEManager\IMEInput.cpp" />
     <ClCompile Include="Source\Base\Manager\ImGuiManager.cpp" />
     <ClCompile Include="Source\Base\Manager\LightManager.cpp" />
     <ClCompile Include="Source\Base\Manager\RawMouseInputManager.cpp" />
@@ -1202,6 +1207,7 @@
     <ClCompile Include="Source\Game\Network\MessageRegistry.cpp" />
     <ClCompile Include="Source\Game\Network\NetworkSessionManager.cpp" />
     <ClCompile Include="Source\Game\NotepadScene\NoteCursor.cpp" />
+    <ClCompile Include="Source\Game\NotepadScene\NoteCursorVertical.cpp" />
     <ClCompile Include="Source\Game\NotepadScene\NoteFrame.cpp" />
     <ClCompile Include="Source\Game\NotepadScene\NoteInput.cpp" />
     <ClCompile Include="Source\Game\NotepadScene\NotepadScene.cpp" />
@@ -1230,6 +1236,7 @@
     <ClCompile Include="Source\Game\System\AbstructInputSystem\PadOnlyUIInput.cpp" />
     <ClCompile Include="Source\Game\System\AnimationSystem.cpp" />
     <ClCompile Include="Source\Game\System\CameraSystem.cpp" />
+    <ClCompile Include="Source\Game\System\ClipboardSystem.cpp" />
     <ClCompile Include="Source\Game\System\CursorSystem.cpp" />
     <ClCompile Include="Source\Game\System\DebugSystems\ImGuiRenderingSystem.cpp" />
     <ClCompile Include="Source\Game\System\DiscordSystem.cpp" />

@@ -15,6 +15,7 @@ struct ImGuiRenderingSystem;
 struct DiscordSystem;
 struct EffectSystem;
 struct IMESystem;
+struct ClipboardSystem;
 struct InputSystem;
 struct OBBRenderSystem;
 struct PadInputSystem;
@@ -77,6 +78,7 @@ namespace cha
 	    DiscordSystem,
 	    EffectSystem,
 	    IMESystem,
+		ClipboardSystem,
 	    InputSystem,
 	    OBBRenderSystem,
 	    PadInputSystem,

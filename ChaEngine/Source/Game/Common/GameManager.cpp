@@ -20,6 +20,7 @@
 #include <Base/Manager/IssueManager.h>
 #include <Base/Manager/SceneManager.h>
 #include <Game/System/IMESystem.h>
+#include <Game/System/ClipboardSystem.h>
 #include <Game/System/PadInputSystem.h>
 #include <Game/System/YzMassSystem.h>
 #include <Game/System/AbstructInputSystem.h>
@@ -53,6 +54,7 @@ void GameManager::Start()
 	GetScene().Instantiate<ImGuiRenderingSystem>();
 
 	GetScene().Instantiate<IMESystem>();
+	GetScene().Instantiate<ClipboardSystem>();
 }
 
 void GameManager::Update()

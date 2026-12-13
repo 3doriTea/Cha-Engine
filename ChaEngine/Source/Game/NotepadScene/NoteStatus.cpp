@@ -89,6 +89,134 @@ namespace
 	}
 }
 
+CallbackId NoteStatus::AddOnContentChanged(ContentChangedCallback _callback)
+{
+	if (!_callback)
+	{
+		return 0;
+	}
+
+	const CallbackId id{ nextCallbackId_++ };
+	onContentChangedCallbacks_.push_back(CallbackEntry<ContentChangedCallback>{ id, std::move(_callback) });
+	return id;
+}
+
+CallbackId NoteStatus::AddOnCursorChanged(CursorChangedCallback _callback)
+{
+	if (!_callback)
+	{
+		return 0;
+	}
+
+	const CallbackId id{ nextCallbackId_++ };
+	onCursorChangedCallbacks_.push_back(CallbackEntry<CursorChangedCallback>{ id, std::move(_callback) });
+	return id;
+}
+
+bool NoteStatus::RemoveOnContentChanged(const CallbackId _id)
+{
+	const auto it = std::remove_if(
+		onContentChangedCallbacks_.begin(),
+		onContentChangedCallbacks_.end(),
+		[_id](const CallbackEntry<ContentChangedCallback>& entry) { return entry.id == _id; });
+
+	if (it == onContentChangedCallbacks_.end())
+	{
+		return false;
+	}
+
+	onContentChangedCallbacks_.erase(it, onContentChangedCallbacks_.end());
+	return true;
+}
+
+bool NoteStatus::RemoveOnCursorChanged(const CallbackId _id)
+{
+	const auto it = std::remove_if(
+		onCursorChangedCallbacks_.begin(),
+		onCursorChangedCallbacks_.end(),
+		[_id](const CallbackEntry<CursorChangedCallback>& entry) { return entry.id == _id; });
+
+	if (it == onCursorChangedCallbacks_.end())
+	{
+		return false;
+	}
+
+	onCursorChangedCallbacks_.erase(it, onCursorChangedCallbacks_.end());
+	return true;
+}
+
+void NoteStatus::ClearOnContentChanged()
+{
+	onContentChangedCallbacks_.clear();
+}
+
+void NoteStatus::ClearOnCursorChanged()
+{
+	onCursorChangedCallbacks_.clear();
+}
+
+void NoteStatus::NotifyContentChanged() const
+{
+	std::vector<ContentChangedCallback> snapshot;
+	snapshot.reserve(onContentChangedCallbacks_.size());
+	for (const auto& entry : onContentChangedCallbacks_)
+	{
+		if (entry.callback)
+		{
+			snapshot.push_back(entry.callback);
+		}
+	}
+
+	for (const auto& cb : snapshot)
+	{
+		cb(content);
+	}
+}
+
+void NoteStatus::NotifyCursorChanged() const
+{
+	std::vector<CursorChangedCallback> snapshot;
+	snapshot.reserve(onCursorChangedCallbacks_.size());
+	for (const auto& entry : onCursorChangedCallbacks_)
+	{
+		if (entry.callback)
+		{
+			snapshot.push_back(entry.callback);
+		}
+	}
+
+	for (const auto& cb : snapshot)
+	{
+		cb(index);
+	}
+}
+
+void NoteStatus::ApplyContentUpdate(
+	const std::string_view _content,
+	const uint32_t _targetCursorIndex,
+	const bool _clearSelection)
+{
+	content = _content;
+	plane = SplitUTF8CodepointsWithIndexAndSize(content);
+	lines = SplitUTF8LinesAndCodepoints(content);
+
+	countsInLine.resize(lines.size());
+	for (std::size_t i = 0; i < lines.size(); ++i)
+	{
+		countsInLine[i] = static_cast<uint32_t>(lines[i].size());
+	}
+
+	SetCursorIndex(_targetCursorIndex);
+	preferredCount_ = count;
+
+	if (_clearSelection)
+	{
+		ClearSelection();
+	}
+
+	NotifyContentChanged();
+}
+
 void NoteStatus::PrepareSelectionBeforeMove()
 {
 	if (!selectExtend_)
@@ -216,30 +344,25 @@ void NoteStatus::ClearSelection()
 	selectionAnchor_ = index;
 }
 
-
 void NoteStatus::SetContent(const std::string_view _content)
 {
-	content = _content;
-	plane = SplitUTF8CodepointsWithIndexAndSize(content);
-	lines = SplitUTF8LinesAndCodepoints(content);
-
-	countsInLine.resize(lines.size());
-	for (std::size_t i = 0; i < lines.size(); ++i)
-	{
-		countsInLine[i] = static_cast<uint32_t>(lines[i].size());
-	}
-
-	SetCursorIndex(index);
-	ClearSelection();
+	ApplyContentUpdate(_content, index, true);
 }
-
 
 void NoteStatus::SetCursorIndex(const uint32_t _index)
 {
 	const uint32_t maxIndex{ static_cast<uint32_t>(plane.size()) };
-	index = std::min(_index, maxIndex);
+	const uint32_t nextIndex{ std::min(_index, maxIndex) };
+	const bool cursorChanged{ nextIndex != index };
+
+	index = nextIndex;
 	line = ConvertToLine(index);
 	count = ConvertToCount(index);
+
+	if (cursorChanged)
+	{
+		NotifyCursorChanged();
+	}
 }
 
 uint32_t NoteStatus::ConvertToLine(const uint32_t _index) const
@@ -320,4 +443,155 @@ std::string NoteStatus::GetLineSubString(const uint32_t _line, const uint32_t _s
 		out.append(lineChars[i]);
 	}
 	return out;
+}
+
+void NoteStatus::EraseRange(const uint32_t _beginChar, const uint32_t _charCount)
+{
+	if (_charCount == 0 || plane.empty())
+	{
+		return;
+	}
+
+	const uint32_t planeSize{ static_cast<uint32_t>(plane.size()) };
+	const uint32_t startChar{ std::min(_beginChar, planeSize) };
+	const uint32_t endChar{ std::min(startChar + _charCount, planeSize) };
+	if (startChar >= endChar)
+	{
+		return;
+	}
+
+	const std::size_t startByte{ static_cast<std::size_t>(std::get<1>(plane[startChar])) };
+	const std::size_t endByte{ (endChar < plane.size())
+		? static_cast<std::size_t>(std::get<1>(plane[endChar]))
+		: content.size() };
+
+	std::string nextContent{ content };
+	nextContent.erase(startByte, endByte - startByte);
+	ApplyContentUpdate(nextContent, startChar, true);
+}
+
+uint32_t NoteStatus::InsertTextAt(const uint32_t _charIndex, const std::string_view _utf8Text)
+{
+	if (_utf8Text.empty())
+	{
+		return std::min(_charIndex, static_cast<uint32_t>(plane.size()));
+	}
+
+	const uint32_t clampedIndex{ std::min(_charIndex, static_cast<uint32_t>(plane.size())) };
+	const std::size_t insertByte{ (clampedIndex < plane.size())
+		? static_cast<std::size_t>(std::get<1>(plane[clampedIndex]))
+		: content.size() };
+
+	std::string nextContent{ content };
+	nextContent.insert(insertByte, _utf8Text);
+
+	const std::size_t insertedCharCount{ SplitUTF8Codepoints(_utf8Text).size() };
+	const uint32_t nextIndex{ clampedIndex + static_cast<uint32_t>(insertedCharCount) };
+
+	ApplyContentUpdate(nextContent, nextIndex, true);
+	return index;
+}
+
+void NoteStatus::InsertTextAtCursor(const std::string_view _utf8Text)
+{
+	if (_utf8Text.empty())
+	{
+		return;
+	}
+
+	uint32_t targetIndex{ index };
+	if (selectedCount > 0)
+	{
+		targetIndex = std::min(selectedBegin, static_cast<uint32_t>(plane.size()));
+		EraseRange(selectedBegin, selectedCount);
+		ClearSelection();
+	}
+
+	InsertTextAt(targetIndex, _utf8Text);
+}
+
+void NoteStatus::Backspace()
+{
+	if (selectedCount > 0)
+	{
+		EraseRange(selectedBegin, selectedCount);
+		ClearSelection();
+		return;
+	}
+
+	if (index > 0 && !plane.empty())
+	{
+		EraseRange(index - 1, 1);
+		ClearSelection();
+	}
+}
+
+void NoteStatus::DeleteForward()
+{
+	if (selectedCount > 0)
+	{
+		EraseRange(selectedBegin, selectedCount);
+		ClearSelection();
+		return;
+	}
+
+	if (index < plane.size() && !plane.empty())
+	{
+		EraseRange(index, 1);
+		ClearSelection();
+	}
+}
+
+void NoteStatus::InsertNewLineAtCursor()
+{
+	InsertTextAtCursor("\n");
+}
+
+std::string_view NoteStatus::GetSelectedText() const noexcept
+{
+	if (!isSelect || selectedCount == 0 || plane.empty())
+	{
+		return {};
+	}
+
+	const uint32_t planeSize{ static_cast<uint32_t>(plane.size()) };
+	const uint32_t startChar{ std::min(selectedBegin, planeSize) };
+	const uint32_t endChar{ std::min(startChar + selectedCount, planeSize) };
+	if (startChar >= endChar)
+	{
+		return {};
+	}
+
+	const std::size_t startByte{ static_cast<std::size_t>(std::get<1>(plane[startChar])) };
+	const std::size_t endByte{ (endChar < plane.size())
+		? static_cast<std::size_t>(std::get<1>(plane[endChar]))
+		: content.size() };
+
+	if (startByte > content.size() || endByte > content.size() || startByte >= endByte)
+	{
+		return {};
+	}
+
+	return std::string_view{ content }.substr(startByte, endByte - startByte);
+}
+
+void NoteStatus::SelectCurrentLine()
+{
+	if (countsInLine.empty() || line >= countsInLine.size())
+	{
+		ClearSelection();
+		return;
+	}
+
+	const uint32_t lineBegin{ ConvertToIndex(line, 0) };
+	const uint32_t lineLength{ countsInLine[line] };
+	const uint32_t lineEnd{ lineBegin + lineLength };
+
+	SetCursorIndex(lineEnd);
+	preferredCount_ = count;
+
+	selectionAnchor_ = lineBegin;
+	selectedBegin = lineBegin;
+	selectedCount = lineLength;
+	isSelect = (selectedCount > 0);
 }

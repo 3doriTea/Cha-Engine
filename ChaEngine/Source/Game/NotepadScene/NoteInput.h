@@ -10,6 +10,7 @@ struct NoteInputData
 	}
 
 	GameObject objStatus{};
+	bool isInsertMode{ false };
 };
 
 /// @brief 入力処理

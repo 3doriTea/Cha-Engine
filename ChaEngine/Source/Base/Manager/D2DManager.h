@@ -76,6 +76,26 @@ namespace cha
 			const std::string_view _text,
 			const Vec2 _maxSize) const;
 
+		/// @brief 末尾の空白（スペース）も含めてテキストのレイアウト情報を取得する
+		/// @param _font フォントリソース
+		/// @param _text テキスト
+		/// @param _maxSize 最大の大きさ
+		/// @return レイアウト情報
+		TextMetricsResult GetMasureTextIncludingSpace(
+			const Resource<ResourceType::Font>& _font,
+			const std::wstring_view _text,
+			const Vec2 _maxSize) const;
+
+		/// @brief 末尾の空白（スペース）も含めてテキストのレイアウト情報を取得する
+		/// @param _font フォントリソース
+		/// @param _text テキスト
+		/// @param _maxSize 最大の大きさ
+		/// @return レイアウト情報
+		TextMetricsResult GetMasureTextIncludingSpace(
+			const Resource<ResourceType::Font>& _font,
+			const std::string_view _text,
+			const Vec2 _maxSize) const;
+
 		/// @brief Direct Write Factoryを参照する
 		/// @tparam Func auto(ComPtr<IDWriteFactory3>&)
 		/// @param _func

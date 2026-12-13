@@ -259,3 +259,60 @@ cha::TextMetricsResult cha::D2DManager::GetMasureText(const Resource<ResourceTyp
 
 	return GetMasureText(_font, wstr, _maxSize);
 }
+
+cha::TextMetricsResult cha::D2DManager::GetMasureTextIncludingSpace(
+	const Resource<ResourceType::Font>& _font,
+	const std::wstring_view _text,
+	const Vec2 _maxSize) const
+{
+	TextMetricsResult result{};
+
+	if (!pDWriteFactory_ || _text.empty() || !_font.Get().pTextFormat)
+	{
+		return result;
+	}
+
+	ComPtr<IDWriteTextLayout> pTextLayout{};
+	HRESULT hResult = pDWriteFactory_->CreateTextLayout(
+		_text.data(),
+		static_cast<UINT32>(_text.size()),
+		_font.Get().pTextFormat.Get(),
+		_maxSize.x,
+		_maxSize.y,
+		pTextLayout.GetAddressOf());
+	if (FAILED(hResult) || !pTextLayout)
+	{
+		VCU_ASSERT(SUCCEEDED(hResult) && "CreateTextLayoutに失敗");
+		return result;
+	}
+
+	DWRITE_TEXT_METRICS metrics{};
+	hResult = pTextLayout->GetMetrics(&metrics);
+	if (SUCCEEDED(hResult))
+	{
+		result.width = metrics.widthIncludingTrailingWhitespace;
+		result.height = metrics.height;
+		result.lineCount = metrics.lineCount;
+	}
+
+	return result;
+}
+
+cha::TextMetricsResult cha::D2DManager::GetMasureTextIncludingSpace(
+	const Resource<ResourceType::Font>& _font,
+	const std::string_view _text,
+	const Vec2 _maxSize) const
+{
+	if (_text.empty())
+	{
+		return {};
+	}
+
+	int neededSize = MultiByteToWideChar(CP_UTF8, 0, _text.data(), static_cast<int>(_text.size()), nullptr, 0);
+
+	std::wstring wstr(neededSize, 0);
+
+	MultiByteToWideChar(CP_UTF8, 0, _text.data(), static_cast<int>(_text.size()), &wstr[0], neededSize);
+
+	return GetMasureTextIncludingSpace(_font, wstr, _maxSize);
+}

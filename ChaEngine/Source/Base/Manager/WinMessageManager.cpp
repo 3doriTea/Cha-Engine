@@ -1,18 +1,8 @@
-
 #include "WinMessageManager.h"
 #include "../../resource.h"
 #include <imgui/imgui_impl_dx11.h>
 
-#include <vector>
-
-#include <imm.h>
-#pragma comment(lib, "imm32.lib")
-
-// 変換中の文字列を保持するグローバル変数（描画用）
-std::wstring g_imeCompText = L"";
-// ゲーム側で管理する入力中テキストのバッファ（グローバル or クラスメンバー）
-std::wstring g_inputText = L"";
-bool g_isTextInputMode = false; // テキスト入力中かどうかのフラグ
+#include <algorithm>
 
 extern IMGUI_IMPL_API LRESULT ImGui_ImplWin32_WndProcHandler(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam);
 
@@ -21,6 +11,15 @@ extern LRESULT CursorRawInputHandler(HWND hWnd, UINT msg, WPARAM wParam, LPARAM 
 cha::WinMessageManager::WinMessageManager(const HINSTANCE _hInstance) :
 	INSTANCE_HANDLE_{ _hInstance }
 {
+	s_instance_ = this;
+}
+
+cha::WinMessageManager::~WinMessageManager()
+{
+	if (s_instance_ == this)
+	{
+		s_instance_ = nullptr;
+	}
 }
 
 bool cha::WinMessageManager::Update()
@@ -39,235 +38,146 @@ bool cha::WinMessageManager::Update()
 	return true;
 }
 
-
-void cha::WinMessageManager::BeginIME()
+cha::WinMessageManager::Registration cha::WinMessageManager::AddHandler(UINT _message, Handler _handler, int _priority)
 {
-	g_isTextInputMode = true;
-}
+	const HandlerId id = nextId_++;
+	Entry entry{ id, _priority, std::move(_handler) };
 
-std::wstring_view cha::WinMessageManager::GetIME()
-{
-	return g_imeCompText;
-}
-
-LRESULT cha::WinMessageManager::WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
-{
-	if (g_isTextInputMode)
+	if (dispatchDepth_ > 0)
 	{
-		switch (message)
-		{
-		case WM_CHAR:
-		{
-			wchar_t ch = static_cast<wchar_t>(wParam);
-			if (ch >= 32) {
-				g_inputText.push_back(ch);
-			}
-			// Backspaceキーの処理なども必要であればここに書く
-			if (ch == L'\b' && !g_inputText.empty()) {
-				g_inputText.pop_back();
-			}
-			return 0; // ImGuiやデフォルトの処理に流さない
-		}
+		// ディスパッチ中にvectorを変更すると反復が壊れるので後回しにする
+		pendingAdds_.emplace_back(_message, std::move(entry));
+	}
+	else
+	{
+		InsertSorted(_message, std::move(entry));
+	}
+	return Registration{ this, id };
+}
 
-		case WM_IME_COMPOSITION:
+void cha::WinMessageManager::RemoveHandler(HandlerId _id)
+{
+	if (_id == INVALID_HANDLER_ID) return;
+
+	// まだ反映されていない追加分
+	std::erase_if(pendingAdds_, [_id](const auto& _p) { return _p.second.id == _id; });
+
+	for (auto& [message, list] : handlers_)
+	{
+		if (dispatchDepth_ > 0)
 		{
-			HIMC hIMC = ImmGetContext(hWnd);
-			if (hIMC)
+			// ハンドラ自身が解除を呼ぶ場合もあるので、実行中は印だけ付ける
+			for (auto& e : list)
 			{
-				if (lParam & GCS_COMPSTR)
+				if (e.id == _id)
 				{
-					LONG size = ImmGetCompositionStringW(hIMC, GCS_COMPSTR, nullptr, 0);
-					if (size > 0)
-					{
-						std::vector<wchar_t> buffer(size / sizeof(wchar_t) + 1);
-						ImmGetCompositionStringW(hIMC, GCS_COMPSTR, buffer.data(), size);
-						g_imeCompText = buffer.data();
-					}
-					else
-					{
-						g_imeCompText = L"";
-					}
+					e.removed = true;
+					needsCleanup_ = true;
 				}
-
-				if (lParam & GCS_RESULTSTR)
-				{
-					LONG size = ImmGetCompositionStringW(hIMC, GCS_RESULTSTR, nullptr, 0);
-					if (size > 0)
-					{
-						std::vector<wchar_t> buffer(size / sizeof(wchar_t) + 1);
-						ImmGetCompositionStringW(hIMC, GCS_RESULTSTR, buffer.data(), size);
-
-						g_inputText += buffer.data();
-						g_imeCompText = L"";
-					}
-				}
-				ImmReleaseContext(hWnd, hIMC);
 			}
-			//return 0; // ImGuiやデフォルトの処理に流さない
 		}
+		else
+		{
+			std::erase_if(list, [_id](const Entry& _e) { return _e.id == _id; });
 		}
 	}
-	// --------------------------------------------------------------------------------
+}
 
-	// 通常時（テキスト入力中でない場合）は従来通りImGuiや生の入力を優先
+void cha::WinMessageManager::InsertSorted(UINT _message, Entry&& _entry)
+{
+	auto& list = handlers_[_message];
+	// 優先度の高い順、同順位は登録順
+	const auto pos = std::find_if(list.begin(), list.end(),
+		[&](const Entry& _e) { return _e.priority < _entry.priority; });
+	list.insert(pos, std::move(_entry));
+}
+
+void cha::WinMessageManager::FlushPending()
+{
+	if (needsCleanup_)
+	{
+		for (auto& [message, list] : handlers_)
+		{
+			std::erase_if(list, [](const Entry& _e) { return _e.removed; });
+		}
+		needsCleanup_ = false;
+	}
+
+	if (!pendingAdds_.empty())
+	{
+		auto adds = std::move(pendingAdds_);
+		pendingAdds_.clear();
+		for (auto& [message, entry] : adds)
+		{
+			InsertSorted(message, std::move(entry));
+		}
+	}
+}
+
+std::optional<LRESULT> cha::WinMessageManager::Dispatch(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
+{
+	const auto it = handlers_.find(message);
+	if (it == handlers_.end())
+	{
+		return std::nullopt;
+	}
+
+	std::optional<LRESULT> result;
+	auto& list = it->second;
+
+	++dispatchDepth_;
+	for (std::size_t i = 0; i < list.size(); ++i)
+	{
+		if (list[i].removed) continue;
+
+		result = list[i].handler(hWnd, message, wParam, lParam);
+		if (result.has_value()) break;
+	}
+	if (--dispatchDepth_ == 0)
+	{
+		FlushPending();
+	}
+
+	return result;
+}
+
+LRESULT CALLBACK cha::WinMessageManager::WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
+{
+	if (s_instance_)
+	{
+		return s_instance_->HandleMessage(hWnd, message, wParam, lParam);
+	}
+	return DefWindowProc(hWnd, message, wParam, lParam);
+}
+
+LRESULT cha::WinMessageManager::HandleMessage(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
+{
+	// 登録されたハンドラ(IMESystemなど)を最優先
+	if (const auto handled = Dispatch(hWnd, message, wParam, lParam))
+	{
+		return *handled;
+	}
+
 	if (ImGui_ImplWin32_WndProcHandler(hWnd, message, wParam, lParam))
 	{
 		return true;
 	}
 
-	if (LRESULT lResult = CursorRawInputHandler(hWnd, message, wParam, lParam))
+	if (const LRESULT lResult = CursorRawInputHandler(hWnd, message, wParam, lParam))
 	{
 		return lResult;
 	}
 
 	switch (message)
 	{
-	case WM_COMMAND:
-		// (省略)
-		break;
-
 	case WM_DESTROY:
+		// 終了時は確実にカーソルを戻す
 		ClipCursor(nullptr);
 		while (ShowCursor(TRUE) < 0);
 		PostQuitMessage(0);
-		break;
-
-	case WM_SETFOCUS:
-		if (g_isTextInputMode)
-		{
-			HIMC hIMC = ImmGetContext(hWnd);
-			if (hIMC)
-			{
-				COMPOSITIONFORM cform{};
-				cform.dwStyle = CFS_POINT;
-				cform.ptCurrentPos.x = 100;
-				cform.ptCurrentPos.y = 200;
-				ImmSetCompositionWindow(hIMC, &cform);
-				ImmReleaseContext(hWnd, hIMC);
-			}
-		}
-		break;
+		return 0;
 
 	default:
 		return DefWindowProc(hWnd, message, wParam, lParam);
 	}
-	return 0;
-
-//	if (ImGui_ImplWin32_WndProcHandler(hWnd, message, wParam, lParam))
-//	{
-//		return true;
-//	}
-//
-//	if (LRESULT lResult = CursorRawInputHandler(hWnd, message, wParam, lParam))
-//	{
-//		return lResult;
-//	}
-//
-//	switch (message)
-//	{
-//	case WM_COMMAND:
-//	{
-//		int wmId = LOWORD(wParam);
-//		// 選択されたメニューの解析:
-//		switch (wmId)
-//		{
-//		default:
-//			return DefWindowProc(hWnd, message, wParam, lParam);
-//		}
-//	}
-//	break;
-//	//case WM_PAINT:
-//	//{
-//	//	PAINTSTRUCT ps;
-//	//	HDC hdc = BeginPaint(hWnd, &ps);
-//	//	// TODO: HDC を使用する描画コードをここに追加してください...
-//	//	EndPaint(hWnd, &ps); 
-//	//break;
-//	case WM_DESTROY:
-//		// 終了時は確実にカーソルを戻す
-//		ClipCursor(nullptr);
-//		while (ShowCursor(TRUE) < 0);
-//		PostQuitMessage(0);
-//		break;
-//
-//#pragma region IME部分
-//
-//	case WM_SETFOCUS:
-//		if (g_isTextInputMode)
-//		{
-//			// IMEの表示位置を入力カーソルの位置に合わせる設定
-//			HIMC hIMC = ImmGetContext(hWnd);
-//			if (hIMC)
-//			{
-//				COMPOSITIONFORM cform;
-//				cform.dwStyle = CFS_POINT;
-//				cform.ptCurrentPos.x = 100; // ゲーム内のテキストボックスのX座標
-//				cform.ptCurrentPos.y = 200; // ゲーム内のテキストボックスのY座標
-//				ImmSetCompositionWindow(hIMC, &cform);
-//				ImmReleaseContext(hWnd, hIMC);
-//			}
-//		}
-//		break;
-//
-//	case WM_IME_COMPOSITION:
-//		if (g_isTextInputMode)
-//		{
-//			HIMC hIMC = ImmGetContext(hWnd);
-//			if (hIMC)
-//			{
-//				// 変換中の文字列（未確定文字列）に変更があった場合
-//				if (lParam & GCS_COMPSTR)
-//				{
-//					// 文字列の長さを取得
-//					LONG size = ImmGetCompositionStringW(hIMC, GCS_COMPSTR, nullptr, 0);
-//					if (size > 0)
-//					{
-//						std::vector<wchar_t> buffer(size / sizeof(wchar_t) + 1);
-//						ImmGetCompositionStringW(hIMC, GCS_COMPSTR, buffer.data(), size);
-//						g_imeCompText = buffer.data(); // 変換中の文字列を更新
-//					}
-//					else
-//					{
-//						g_imeCompText = L"";
-//					}
-//				}
-//
-//				// 文字が確定された場合
-//				if (lParam & GCS_RESULTSTR)
-//				{
-//					LONG size = ImmGetCompositionStringW(hIMC, GCS_RESULTSTR, nullptr, 0);
-//					if (size > 0)
-//					{
-//						std::vector<wchar_t> buffer(size / sizeof(wchar_t) + 1);
-//						ImmGetCompositionStringW(hIMC, GCS_RESULTSTR, buffer.data(), size);
-//
-//						g_inputText += buffer.data(); // 確定文字列を本番バッファに追加
-//						g_imeCompText = L"";         // 変換中バッファをクリア
-//					}
-//				}
-//				ImmReleaseContext(hWnd, hIMC);
-//			}
-//			// DefWindowProcに流すとデフォルトの変な位置に文字が出ちゃうことがあるので防ぐ
-//			return 0;
-//		}
-//		break;
-//
-//	case WM_CHAR:
-//		// IME経由ではなく、直接英語や数字が打たれた場合は通常通り処理
-//		if (g_isTextInputMode)
-//		{
-//			wchar_t ch = static_cast<wchar_t>(wParam);
-//			if (ch >= 32) {
-//				g_inputText.push_back(ch);
-//			}
-//			return 0;
-//		}
-//		break;
-//
-//#pragma endregion
-//
-//	default:
-//		return DefWindowProc(hWnd, message, wParam, lParam);
-//	}
-//	return 0;
 }
