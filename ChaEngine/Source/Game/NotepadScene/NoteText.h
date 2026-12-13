@@ -14,8 +14,15 @@ struct NoteTextData
 
 };
 
-struct NoteText
+struct NoteText : ObjectBase<NoteTextData>
 {
 	/// @brief 開始処理
 	void Start() override;
+	
+	/// @brief 更新処理
+	void Update() override;
+
+	/// @brief テキスト設定する
+	/// @param _content 内容
+	void SetText(const std::string_view _content);
 };

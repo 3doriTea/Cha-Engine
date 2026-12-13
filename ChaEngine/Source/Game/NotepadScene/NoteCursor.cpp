@@ -1,9 +1,10 @@
 #include "pch\pch.h"
 #include "NoteCursor.h"
 
-void NoteCursor::UpdateNote(const TextMetricsResult& _metrics)
+void NoteCursor::SetCursor(const Vec2 _begin, const Vec2 _size)
 {
-	transform.scale = { _metrics.width, _metrics.height };
+	transform.position = _begin;
+	transform.scale = _size;
 }
 
 void NoteCursor::Start()

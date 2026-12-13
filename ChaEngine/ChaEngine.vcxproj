@@ -855,6 +855,7 @@
     <ClInclude Include="Source\Game\Network\ProtocolType.h" />
     <ClInclude Include="Source\Game\NotepadScene\NoteCursor.h" />
     <ClInclude Include="Source\Game\NotepadScene\NoteFrame.h" />
+    <ClInclude Include="Source\Game\NotepadScene\NoteInput.h" />
     <ClInclude Include="Source\Game\NotepadScene\NotepadScene.h" />
     <ClInclude Include="Source\Game\NotepadScene\NoteStatus.h" />
     <ClInclude Include="Source\Game\NotepadScene\NoteText.h" />
@@ -1202,7 +1203,9 @@
     <ClCompile Include="Source\Game\Network\NetworkSessionManager.cpp" />
     <ClCompile Include="Source\Game\NotepadScene\NoteCursor.cpp" />
     <ClCompile Include="Source\Game\NotepadScene\NoteFrame.cpp" />
+    <ClCompile Include="Source\Game\NotepadScene\NoteInput.cpp" />
     <ClCompile Include="Source\Game\NotepadScene\NotepadScene.cpp" />
+    <ClCompile Include="Source\Game\NotepadScene\NoteStatus.cpp" />
     <ClCompile Include="Source\Game\NotepadScene\NoteText.cpp" />
     <ClCompile Include="Source\Game\PlayScene\DebugCamera.cpp" />
     <ClCompile Include="Source\Game\PlayScene\Player.cpp" />

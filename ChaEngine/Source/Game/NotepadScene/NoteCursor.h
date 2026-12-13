@@ -16,9 +16,10 @@ struct NoteCursorData
 
 struct NoteCursor : ObjectBase<NoteCursorData>
 {
-	/// @brief レイアウト更新
-	/// @param _metrics レイアウト
-	void UpdateNote(const TextMetricsResult& _metrics);
+	/// @brief カーソル位置をセット
+	/// @param _begin カーソル開始
+	/// @param _size カーソルサイズ
+	void SetCursor(const Vec2 _begin, const Vec2 _size);
 	/// @brief 開始処理
 	void Start() override;
 	/// @brief 更新処理
