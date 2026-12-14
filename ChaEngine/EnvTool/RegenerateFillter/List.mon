@@ -1,0 +1,40 @@
+List = []({
+	count : 0
+	Add : [elem : "追加する要素"](
+		"要素を追加する"
+		^$"this.(/++ this.count)" = elem
+		elem = _
+	)
+	Remove : [index : "要素番号"](
+		"要素を削除する"
+		i = /+ index 1
+		/loop: (
+			/if />= i this.count then /break:
+			^$"this.(/- i 1)" = ^$"this.(i)"
+			/++ i
+		)
+		/-- this.count
+		^$"this.(this.count)" = _
+		index = _
+	)
+	Pop : [](
+		/-- this.count
+		^$"this.(this.count)" = _
+	)
+	Clear : [](
+		/loop: (
+			/-- this.count
+			^$"this.(this.count)" = _
+			/if /= this.count 0 then /break:
+		)
+	)
+	Each : [callback : "コールバック式"](
+		i = 0
+		/loop this.count (
+			elem = ^$"this.(i)"
+			@callback
+			/++ i
+		)
+		callback = _
+	)
+})

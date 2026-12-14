@@ -1,0 +1,31 @@
+PrintDepth = [depth : "深さ"](
+	/loop /- depth 1 (
+		/output "  "
+	)
+	/output "  -"
+)
+
+Search = [path : "調べるパス" depth : "深さ"]({
+	path : path,
+	depth : depth,
+	@ : [](
+		/print $"this.path=(path)"
+
+		/ls path [](
+			@PrintDepth
+			/print $"(Type) : (Name)"
+
+			/if /= Type "Directory" then (
+				depth = /+ this.depth 1
+				path = $"(this.path)/(Name)"
+				@Search
+			)
+		)
+	)
+})
+
+
+path = "."
+depth = 0
+@Search
+/print "再帰的に列挙終了"
