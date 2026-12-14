@@ -1,5 +1,6 @@
 #include "GameLoop.h"
 
+#include "Core/ComInitializer.h"
 #include "Core/ResourceManagerInstance.h"
 
 #include "Manager/GameTimeManager.h"
@@ -47,9 +48,10 @@ cha::GameLoop::GameLoop(
 void cha::GameLoop::Run(
     const HINSTANCE _hInstance)
 {
-	HRESULT hResult = CoInitializeEx(nullptr, COINIT_MULTITHREADED);
-	VCU_ASSERT(SUCCEEDED(hResult) && "CoInitializeExに失敗");
-	if (FAILED(hResult))
+	// NOTE: Comを自動で初期化、自動で終了してくれる
+	ComInitializer comInitializer{};
+	VCU_ASSERT(comInitializer.Ok() && "CoInitializeExに失敗");
+	if (!comInitializer.Ok())
 	{
 		return;  // 失敗なら即リターン
 	}
@@ -282,6 +284,4 @@ void cha::GameLoop::Run(
 
 	// リソース解放
 	Resrc::Instance().Clear();
-
-	CoUninitialize();
 }

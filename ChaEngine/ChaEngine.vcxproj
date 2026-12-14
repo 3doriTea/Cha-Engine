@@ -696,6 +696,7 @@
     <ClInclude Include="Source\Base\CoreType\Vec3Int.h" />
     <ClInclude Include="Source\Base\CoreType\Vec3T.h" />
     <ClInclude Include="Source\Base\CoreType\XMOperator.h" />
+    <ClInclude Include="Source\Base\Core\ComInitializer.h" />
     <ClInclude Include="Source\Base\Core\Component.h" />
     <ClInclude Include="Source\Base\Core\ComponentBase.h" />
     <ClInclude Include="Source\Base\Core\ComponentPool\ComponentPool.h" />
