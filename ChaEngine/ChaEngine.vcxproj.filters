@@ -925,6 +925,9 @@
     <ClInclude Include="Source\Base\Core\ComInitializer.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
+    <ClInclude Include="Library\gemilib\Dialog.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Library\ufbx\ufbx.c">

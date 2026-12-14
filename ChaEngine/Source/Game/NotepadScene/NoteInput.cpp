@@ -4,6 +4,7 @@
 #include <Game/System/IMESystem.h>
 #include <Game/System/ClipboardSystem.h>
 #include <gemilib/UTF8.h>
+#include <gemilib/Dialog.h>
 
 void NoteInput::Update()
 {
@@ -63,6 +64,56 @@ void NoteInput::Update()
 	const bool pressedCtrl = inputSystem.GetKey(KeyCode::LeftControl) || inputSystem.GetKey(KeyCode::RightControl);
 	if (pressedCtrl)
 	{
+		if (inputSystem.GetKeyDown(KeyCode::O))
+		{
+			gemilib::OpenDialogConfig cfg{};
+			cfg.title = "テキストファイルを開く";
+			cfg.initialPath = ".";
+			cfg.defaultExtension = "txt";
+			cfg.fileMustExist = true;
+
+			const std::vector<fs::path> files = gemilib::ShowOpenFileDialog(cfg);
+			for (const auto& filePath : files)
+			{
+				std::ifstream ifs(filePath, std::ios::binary);
+				if (ifs)
+				{
+					std::ostringstream oss{};
+					oss << ifs.rdbuf();
+					std::string content = oss.str();
+
+					// UTF-8 BOM があれば除去
+					if (content.size() >= 3 &&
+						static_cast<unsigned char>(content[0]) == 0xEF &&
+						static_cast<unsigned char>(content[1]) == 0xBB &&
+						static_cast<unsigned char>(content[2]) == 0xBF)
+					{
+						content.erase(0, 3);
+					}
+
+					status.SetContent(content);
+				}
+			}
+		}
+		if (inputSystem.GetKeyDown(KeyCode::S))
+		{
+			gemilib::SaveDialogConfig cfg{};
+			cfg.title = "テキストファイルの保存";
+			cfg.initialPath = ".";
+			cfg.defaultFileName = "memo.txt";
+			cfg.defaultExtension = "txt";
+
+			if (const auto path = gemilib::ShowSaveFileDialog(cfg))
+			{
+				std::ofstream ofs(*path, std::ios::binary);
+				if (ofs)
+				{
+					/*constexpr unsigned char bom[] = { 0xEF, 0xBB, 0xBF };
+					ofs.write(reinterpret_cast<const char*>(bom), sizeof(bom));*/
+					ofs << status.GetContent();
+				}
+			}
+		}
 		if (inputSystem.GetKeyDown(KeyCode::C))
 		{
 			std::string_view selected = status.GetSelectedText();

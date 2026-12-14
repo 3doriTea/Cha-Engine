@@ -138,6 +138,9 @@ struct NoteStatus : ObjectBase<NoteStatusData>
 	/// @brief 現在の選択範囲の文字列を `std::string_view` で取得する（未選択時は空を返す）
 	std::string_view GetSelectedText() const noexcept;
 
+	/// @brief 現在の文字列を取得する
+	std::string_view GetContent() const noexcept { return content; }
+
 	/// @brief 現在カーソルがある1行全体を選択範囲に設定する
 	void SelectCurrentLine();
 

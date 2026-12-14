@@ -660,6 +660,7 @@
   <ItemGroup>
     <ClInclude Include="Library\DirectXTex\DirectXTex.h" />
     <ClInclude Include="Library\enet\enet.h" />
+    <ClInclude Include="Library\gemilib\Dialog.h" />
     <ClInclude Include="Library\gemilib\UTF8.h" />
     <ClInclude Include="Library\imgui\imconfig.h" />
     <ClInclude Include="Library\imgui\imgui.h" />
