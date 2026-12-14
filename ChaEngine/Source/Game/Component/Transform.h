@@ -135,6 +135,10 @@ struct Transform : ComponentBase<Transform>
 	/// @brief 自分自身のみを更新する
 	void UpdateSelf();
 
+protected:
+	Resource<ResourceType::Material> material{ MaterialResource::InstanceEmpty<TransformMaterialProperty>() };
+
+public:
 	Vec3 position{ Vec3::Zero() };                  ///< 座標
 	Quaternion rotation{ Quaternion::Identity() };  ///< 回転
 	Vec3 scale{ Vec3::One() };                      ///< 拡縮
@@ -145,7 +149,4 @@ struct Transform : ComponentBase<Transform>
 	Mat4x4 localNormal{ Mat4x4::Identity() };  ///< 回転のみローカル行列
 
 	GameObject parent{};  ///< 親のゲームオブジェクト
-
-  protected:
-	Resource<ResourceType::Material> material{ MaterialResource::InstanceEmpty<TransformMaterialProperty>() };
 };

@@ -56,6 +56,9 @@ struct UISystem : SystemObjectBase<UISystem, UISystemData>
 	}
 
   private:
+	/// @brief 座標系の更新
+	void UpdateTranslation();
+
 	/// @brief ワールド座標と紐づける処理の更新
 	void UpdateBindWorld();
 

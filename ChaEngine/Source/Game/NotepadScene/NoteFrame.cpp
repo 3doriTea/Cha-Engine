@@ -11,9 +11,11 @@
 void NoteFrame::Start()
 {
 	objNoteStatus = GetScene().Instantiate<NoteStatus>();
-	objNoteCursor = GetScene().Instantiate<NoteCursor>();
+	objNoteCursorBegin = GetScene().Instantiate<NoteCursor>();
+	objNoteCursorMid = GetScene().Instantiate<NoteCursor>();
+	objNoteCursorEnd = GetScene().Instantiate<NoteCursor>();
 	objNoteCursorVertical = GetScene().Instantiate<NoteCursorVertical>();
-	objNoteText = GetScene().Instantiate<NoteText>();
+	objNoteText = GetScene().Instantiate<NoteText>(this->ToGameObject());
 	objNoteInput = GetScene().Instantiate<NoteInput>(objNoteStatus);
 
 	image.baseColor = Color::WHITE;
@@ -74,50 +76,110 @@ void NoteFrame::Update()
 {
 	NoteStatus& status = Get<NoteStatus>(objNoteStatus);
 	NoteStatusData& statusData = status.Data();
+	const NoteTextData& textData = Get<NoteText>(objNoteText).Data();
 	D2DManager& d2d = Get<D2DManager>();
+
+	auto& cursorBegin = Get<NoteCursor>(objNoteCursorBegin);
+	auto& cursorMid = Get<NoteCursor>(objNoteCursorMid);
+	auto& cursorEnd = Get<NoteCursor>(objNoteCursorEnd);
+
+	auto clearSelectionCursors = [&]()
+	{
+		cursorBegin.SetCursor(Vec2::Zero(), Vec2::Zero());
+		cursorMid.SetCursor(Vec2::Zero(), Vec2::Zero());
+		cursorEnd.SetCursor(Vec2::Zero(), Vec2::Zero());
+	};
 
 	if (statusData.selectedCount > 0 && !statusData.lines.empty())
 	{
+		const uint32_t selBeginIndex{ statusData.selectedBegin };
 		const uint32_t selEndIndex{ statusData.selectedBegin + statusData.selectedCount };
-		const uint32_t startLine{ status.ConvertToLine(statusData.selectedBegin) };
+		const uint32_t startLine{ status.ConvertToLine(selBeginIndex) };
 		const uint32_t endLine{ status.ConvertToLine(selEndIndex) };
 
-		if (startLine == endLine && startLine < statusData.lines.size())
+		if (startLine >= statusData.lines.size() || endLine >= statusData.lines.size())
 		{
+			clearSelectionCursors();
+		}
+		else if (startLine == endLine)
+		{
+			// 単一行内の選択：Begin のみ使用し、Mid / End はクリア
 			const uint32_t lastCharIndex{ selEndIndex - 1u };
-			const auto [startPos, _] = GetRect(statusData.selectedBegin);
+			const auto [startPos, _] = GetRect(selBeginIndex);
 			const auto [__, endPos] = GetRect(lastCharIndex);
 
 			const Vec2 begin{ startPos.x, startPos.y };
 			const Vec2 size{ std::max(0.0f, endPos.x - startPos.x), std::max(0.0f, endPos.y - startPos.y) };
-			Get<NoteCursor>(objNoteCursor).SetCursor(begin, size);
-		}
-		else if (startLine < statusData.lines.size())
-		{
-			const uint32_t lineLen{ static_cast<uint32_t>(statusData.lines[startLine].size()) };
-			const uint32_t startCount{ status.ConvertToCount(statusData.selectedBegin) };
-			const uint32_t clampedStart{ std::min(startCount, lineLen) };
-			const uint32_t selLenInLine{ (lineLen > clampedStart) ? (lineLen - clampedStart) : 0u };
 
-			const NoteTextData& textData = Get<NoteText>(objNoteText).Data();
-			const std::string prefixStr{ status.GetLineSubString(startLine, 0, clampedStart) };
-			const std::string selectedStr{ status.GetLineSubString(startLine, clampedStart, selLenInLine) };
-
-			const TextMetricsResult metricsFront = d2d.GetMasureText(textData.font, prefixStr, transform.scale);
-			const TextMetricsResult metricsInner = d2d.GetMasureText(textData.font, selectedStr, transform.scale);
-
-			const Vec2 begin{ metricsFront.width, static_cast<float>(startLine) * metricsInner.height };
-			const Vec2 size{ metricsInner.width, metricsInner.height };
-			Get<NoteCursor>(objNoteCursor).SetCursor(begin, size);
+			cursorBegin.SetCursor(begin, size);
+			cursorMid.SetCursor(Vec2::Zero(), Vec2::Zero());
+			cursorEnd.SetCursor(Vec2::Zero(), Vec2::Zero());
 		}
 		else
 		{
-			Get<NoteCursor>(objNoteCursor).SetCursor(Vec2::Zero(), Vec2::Zero());
+			// 複数行選択：Begin（開始行の途中〜行末）、Mid（中間行全体）、End（終了行の先頭〜途中）
+			const uint32_t startLineLen{ static_cast<uint32_t>(statusData.lines[startLine].size()) };
+			const uint32_t startCount{ std::min(status.ConvertToCount(selBeginIndex), startLineLen) };
+
+			const uint32_t endLineLen{ static_cast<uint32_t>(statusData.lines[endLine].size()) };
+			const uint32_t endCount{ std::min(status.ConvertToCount(selEndIndex), endLineLen) };
+
+			// 1行の高さを基準文字列から取得
+			const TextMetricsResult baseMetrics = d2d.GetMasureTextIncludingSpace(textData.font, " ", transform.scale);
+			const float lineHeight{ baseMetrics.height };
+			const float newlineMarginWidth{ baseMetrics.width }; // 改行選択の視覚的表現（1スペース分）
+
+			// 1. 開始行（startLine）：startCount から行末（+ 改行分）まで
+			const std::string startPrefixStr{ status.GetLineSubString(startLine, 0, startCount) };
+			const std::string startFullStr{ status.GetLineSubString(startLine, 0, startLineLen) };
+			const float startBeginX{ d2d.GetMasureTextIncludingSpace(textData.font, startPrefixStr, transform.scale).width };
+			const float startEndX{ d2d.GetMasureTextIncludingSpace(textData.font, startFullStr, transform.scale).width + newlineMarginWidth };
+
+			cursorBegin.SetCursor(
+				Vec2{ startBeginX, static_cast<float>(startLine) * lineHeight },
+				Vec2{ std::max(0.0f, startEndX - startBeginX), lineHeight });
+
+			// 2. 中間行（startLine + 1 〜 endLine - 1）：複数行を1つの矩形でカバー
+			if (endLine > startLine + 1u)
+			{
+				const uint32_t midLineCount{ endLine - startLine - 1u };
+				float maxMidWidth{ newlineMarginWidth };
+				for (uint32_t l = startLine + 1u; l < endLine; ++l)
+				{
+					const uint32_t len{ static_cast<uint32_t>(statusData.lines[l].size()) };
+					const std::string lineStr{ status.GetLineSubString(l, 0, len) };
+					const float w{ d2d.GetMasureTextIncludingSpace(textData.font, lineStr, transform.scale).width + newlineMarginWidth };
+					maxMidWidth = std::max(maxMidWidth, w);
+				}
+
+				cursorMid.SetCursor(
+					Vec2{ 0.0f, static_cast<float>(startLine + 1u) * lineHeight },
+					Vec2{ maxMidWidth, static_cast<float>(midLineCount) * lineHeight });
+			}
+			else
+			{
+				cursorMid.SetCursor(Vec2::Zero(), Vec2::Zero());
+			}
+
+			// 3. 終了行（endLine）：行頭（0.0f）から endCount まで
+			if (endCount > 0)
+			{
+				const std::string endPrefixStr{ status.GetLineSubString(endLine, 0, endCount) };
+				const float endWidth{ d2d.GetMasureTextIncludingSpace(textData.font, endPrefixStr, transform.scale).width };
+
+				cursorEnd.SetCursor(
+					Vec2{ 0.0f, static_cast<float>(endLine) * lineHeight },
+					Vec2{ endWidth, lineHeight });
+			}
+			else
+			{
+				cursorEnd.SetCursor(Vec2::Zero(), Vec2::Zero());
+			}
 		}
 	}
 	else
 	{
-		Get<NoteCursor>(objNoteCursor).SetCursor(Vec2::Zero(), Vec2::Zero());
+		clearSelectionCursors();
 	}
 
 	ImGui::Begin("NoteFrame");

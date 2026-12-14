@@ -5,6 +5,25 @@
 
 namespace
 {
+	// 各行が plane 上で占有する文字数（改行区切りの \n 1文字分を含む。最終行は改行なし）
+	uint32_t GetLineSpanInPlane(const std::vector<uint32_t>& countsInLine, const std::size_t lineIdx) noexcept
+	{
+		const uint32_t lineCount{ countsInLine[lineIdx] };
+		const bool hasNewline{ (lineIdx + 1) < countsInLine.size() };
+		return lineCount + (hasNewline ? 1u : 0u);
+	}
+
+	// 1 UTF-8 文字の表示幅を返す（ASCII 1バイトは 1、日本語などのマルチバイト文字は 2）
+	constexpr uint32_t GetCharDisplayWidth(const std::string_view _ch) noexcept
+	{
+		if (_ch.empty())
+		{
+			return 0;
+		}
+		const auto lead = static_cast<unsigned char>(_ch.front());
+		return (lead < 0x80) ? 1u : 2u;
+	}
+
 	// UTF-8 の1コードポイントのバイト長を返す（不正シーケンス時は最低1バイト進める）
 	constexpr std::size_t GetUTF8CharLength(unsigned char lead) noexcept
 	{
@@ -87,6 +106,7 @@ namespace
 
 		return lines;
 	}
+
 }
 
 CallbackId NoteStatus::AddOnContentChanged(ContentChangedCallback _callback)
@@ -201,9 +221,11 @@ void NoteStatus::ApplyContentUpdate(
 	lines = SplitUTF8LinesAndCodepoints(content);
 
 	countsInLine.resize(lines.size());
+	widthsInLine.resize(lines.size());
 	for (std::size_t i = 0; i < lines.size(); ++i)
 	{
 		countsInLine[i] = static_cast<uint32_t>(lines[i].size());
+		widthsInLine[i] = CalcLineWidthUpTo(static_cast<uint32_t>(i), countsInLine[i]);
 	}
 
 	SetCursorIndex(_targetCursorIndex);
@@ -256,12 +278,19 @@ void NoteStatus::MoveUp()
 
 	PrepareSelectionBeforeMove();
 
-	if (!countsInLine.empty() && line > 0)
+	if (!countsInLine.empty())
 	{
-		const uint32_t targetLine{ line - 1 };
-		const uint32_t targetCount{ std::min(preferredCount_, countsInLine[targetLine]) };
-		SetCursorIndex(ConvertToIndex(targetLine, targetCount));
-		count = targetCount;
+		if (line > 0)
+		{
+			const uint32_t targetLine{ line - 1 };
+			const uint32_t targetCount{ FindCharCountByDisplayWidth(targetLine, preferredWidth_) };
+			SetCursorIndex(ConvertToIndex(targetLine, targetCount));
+			count = targetCount;
+		}
+		else
+		{
+			MoveLineHome();
+		}
 	}
 
 	UpdateSelectionAfterMove();
@@ -283,9 +312,13 @@ void NoteStatus::MoveDown()
 		if (line < maxLine)
 		{
 			const uint32_t targetLine{ line + 1 };
-			const uint32_t targetCount{ std::min(preferredCount_, countsInLine[targetLine]) };
+			const uint32_t targetCount{ FindCharCountByDisplayWidth(targetLine, preferredWidth_) };
 			SetCursorIndex(ConvertToIndex(targetLine, targetCount));
 			count = targetCount;
+		}
+		else
+		{
+			MoveLineEnd();
 		}
 	}
 
@@ -308,6 +341,7 @@ void NoteStatus::MoveLeft()
 	}
 
 	preferredCount_ = count;
+	preferredWidth_ = CalcLineWidthUpTo(line, count);
 	UpdateSelectionAfterMove();
 }
 
@@ -328,7 +362,101 @@ void NoteStatus::MoveRight()
 	}
 
 	preferredCount_ = count;
+	preferredWidth_ = CalcLineWidthUpTo(line, count);
 	UpdateSelectionAfterMove();
+}
+
+void NoteStatus::MoveLineHome()
+{
+	if (!selectExtend_ && (isSelect || selectedCount > 0))
+	{
+		ClearSelection();
+		return;
+	}
+
+	PrepareSelectionBeforeMove();
+
+	if (!countsInLine.empty() && line < countsInLine.size())
+	{
+		SetCursorIndex(ConvertToIndex(line, 0u));
+	}
+
+	preferredCount_ = count;
+	preferredWidth_ = CalcLineWidthUpTo(line, count);
+	UpdateSelectionAfterMove();
+}
+
+void NoteStatus::MoveLineEnd()
+{
+	if (!selectExtend_ && (isSelect || selectedCount > 0))
+	{
+		ClearSelection();
+		return;
+	}
+
+	PrepareSelectionBeforeMove();
+
+	if (!countsInLine.empty() && line < countsInLine.size())
+	{
+		const uint32_t lineEndCount{ countsInLine[line] };
+		SetCursorIndex(ConvertToIndex(line, lineEndCount));
+	}
+
+	preferredCount_ = count;
+	preferredWidth_ = CalcLineWidthUpTo(line, count);
+	UpdateSelectionAfterMove();
+}
+
+void NoteStatus::MoveDocumentStart()
+{
+	if (!selectExtend_ && (isSelect || selectedCount > 0))
+	{
+		ClearSelection();
+		return;
+	}
+
+	PrepareSelectionBeforeMove();
+
+	SetCursorIndex(0u);
+	preferredCount_ = count;
+	preferredWidth_ = CalcLineWidthUpTo(line, count);
+	UpdateSelectionAfterMove();
+}
+
+void NoteStatus::MoveDocumentEnd()
+{
+	if (!selectExtend_ && (isSelect || selectedCount > 0))
+	{
+		ClearSelection();
+		return;
+	}
+
+	PrepareSelectionBeforeMove();
+
+	const uint32_t docEndIndex{ static_cast<uint32_t>(plane.size()) };
+	SetCursorIndex(docEndIndex);
+	preferredCount_ = count;
+	preferredWidth_ = CalcLineWidthUpTo(line, count);
+	UpdateSelectionAfterMove();
+}
+
+void NoteStatus::SelectAll()
+{
+	if (plane.empty())
+	{
+		ClearSelection();
+		return;
+	}
+
+	const uint32_t docEndIndex{ static_cast<uint32_t>(plane.size()) };
+	SetCursorIndex(docEndIndex);
+	preferredCount_ = count;
+	preferredWidth_ = CalcLineWidthUpTo(line, count);
+
+	selectionAnchor_ = 0u;
+	selectedBegin = 0u;
+	selectedCount = docEndIndex;
+	isSelect = true;
 }
 
 void NoteStatus::SetSelectExtend(const bool _extend)
@@ -372,15 +500,18 @@ uint32_t NoteStatus::ConvertToLine(const uint32_t _index) const
 		return 0;
 	}
 
-	int32_t remaining{ static_cast<int32_t>(_index) };
+	uint32_t remaining{ _index };
 	for (std::size_t i = 0; i < countsInLine.size(); ++i)
 	{
-		const int32_t lineCount{ static_cast<int32_t>(countsInLine[i]) };
-		if (remaining < lineCount)
+		const uint32_t span{ GetLineSpanInPlane(countsInLine, i) };
+		const uint32_t lineCount{ countsInLine[i] };
+
+		// 行内文字範囲 [0, lineCount] 内ならこの行（改行文字自体もその行末の次の位置として扱う）
+		if (remaining <= lineCount || (i + 1) == countsInLine.size())
 		{
 			return static_cast<uint32_t>(i);
 		}
-		remaining -= lineCount;
+		remaining -= span;
 	}
 
 	return static_cast<uint32_t>(countsInLine.size() - 1);
@@ -393,15 +524,21 @@ uint32_t NoteStatus::ConvertToCount(const uint32_t _index) const
 		return 0;
 	}
 
-	int32_t remaining{ static_cast<int32_t>(_index) };
+	uint32_t remaining{ _index };
 	for (std::size_t i = 0; i < countsInLine.size(); ++i)
 	{
-		const int32_t lineCount{ static_cast<int32_t>(countsInLine[i]) };
-		if (remaining < lineCount)
+		const uint32_t span{ GetLineSpanInPlane(countsInLine, i) };
+		const uint32_t lineCount{ countsInLine[i] };
+
+		if (remaining <= lineCount)
 		{
-			return static_cast<uint32_t>(std::max<int32_t>(0, remaining));
+			return remaining;
 		}
-		remaining -= lineCount;
+		if ((i + 1) == countsInLine.size())
+		{
+			return std::min(remaining, lineCount);
+		}
+		remaining -= span;
 	}
 
 	return countsInLine.back();
@@ -414,15 +551,15 @@ uint32_t NoteStatus::ConvertToIndex(const uint32_t _line, const uint32_t _count)
 		return 0;
 	}
 
-	int32_t totalCount{ 0 };
+	uint32_t totalIndex{ 0 };
 	for (std::size_t i = 0; i < static_cast<std::size_t>(_line); ++i)
 	{
-		totalCount += static_cast<int32_t>(countsInLine[i]);
+		totalIndex += GetLineSpanInPlane(countsInLine, i);
 	}
 
-	const int32_t lineCount{ static_cast<int32_t>(countsInLine[_line]) };
-	const int32_t clampedCount{ std::clamp(static_cast<int32_t>(_count), int32_t{ 0 }, lineCount) };
-	return static_cast<uint32_t>(totalCount + clampedCount);
+	const uint32_t lineCount{ countsInLine[_line] };
+	const uint32_t clampedCount{ std::min(_count, lineCount) };
+	return totalIndex + clampedCount;
 }
 
 std::string NoteStatus::GetLineSubString(const uint32_t _line, const uint32_t _startChar, const uint32_t _charCount) const
@@ -594,4 +731,46 @@ void NoteStatus::SelectCurrentLine()
 	selectedBegin = lineBegin;
 	selectedCount = lineLength;
 	isSelect = (selectedCount > 0);
+}
+
+uint32_t NoteStatus::CalcLineWidthUpTo(const uint32_t _line, const uint32_t _charCount) const
+{
+	if (_line >= lines.size())
+	{
+		return 0;
+	}
+
+	const auto& lineChars = lines[_line];
+	const uint32_t endChar{ std::min(_charCount, static_cast<uint32_t>(lineChars.size())) };
+	uint32_t width{ 0 };
+	for (uint32_t i = 0; i < endChar; ++i)
+	{
+		width += GetCharDisplayWidth(lineChars[i]);
+	}
+	return width;
+}
+
+uint32_t NoteStatus::FindCharCountByDisplayWidth(const uint32_t _line, const uint32_t _targetWidth) const
+{
+	if (_line >= lines.size())
+	{
+		return 0;
+	}
+
+	const auto& lineChars = lines[_line];
+	uint32_t accWidth{ 0 };
+	uint32_t charIdx{ 0 };
+
+	while (charIdx < lineChars.size())
+	{
+		const uint32_t w{ GetCharDisplayWidth(lineChars[charIdx]) };
+		if (accWidth + w > _targetWidth)
+		{
+			break;
+		}
+		accWidth += w;
+		++charIdx;
+	}
+
+	return charIdx;
 }

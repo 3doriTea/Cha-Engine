@@ -30,6 +30,15 @@ void NoteInput::Update()
 	{
 		status.MoveDown();
 	}
+	if (imeSystem.GetText().size() > 0)
+	{
+		status.InsertTextAtCursor(gemilib::WideToUTF8(imeSystem.GetText()));
+		imeSystem.ClearText();
+	}
+	else if (isInsertMode && inputSystem.GetKeyDown(KeyCode::Enter))
+	{
+		status.InsertNewLineAtCursor();
+	}
 	if (inputSystem.GetKeyDown(KeyCode::Back))
 	{
 		status.Backspace();
@@ -91,8 +100,30 @@ void NoteInput::Update()
 				status.InsertTextAtCursor(pasted);
 			}
 		}
+		if (inputSystem.GetKeyDown(KeyCode::Home))
+		{
+			status.MoveDocumentStart();
+		}
+		if (inputSystem.GetKeyDown(KeyCode::End))
+		{
+			status.MoveDocumentEnd();
+		}
+		if (inputSystem.GetKeyDown(KeyCode::A))
+		{
+			status.SelectAll();
+		}
 	}
-
+	else
+	{
+		if (inputSystem.GetKeyDown(KeyCode::Home))
+		{
+			status.MoveLineHome();
+		}
+		if (inputSystem.GetKeyDown(KeyCode::End))
+		{
+			status.MoveLineEnd();
+		}
+	}
 
 	ImGui::Begin("NoteInput");
 
@@ -100,10 +131,4 @@ void NoteInput::Update()
 	ImGui::Text("Text:%s", gemilib::WideToUTF8(imeSystem.GetText()).c_str());
 
 	ImGui::End();
-
-	if (imeSystem.GetText().size() > 0)
-	{
-		status.InsertTextAtCursor(gemilib::WideToUTF8(imeSystem.GetText()));
-		imeSystem.ClearText();
-	}
 }

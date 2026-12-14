@@ -8,7 +8,7 @@
 struct UITransform : ComponentBase<UITransform>
 {
 	inline UITransform() :
-		UITransform{ Vec2::Zero(), Vec2::Zero() }
+		UITransform{ Vec2::Zero(), Vec2::One() }
 	{}
 
 	inline UITransform(const Vec2 _begin, const Vec2 _scale, UILayerOrder _layerOrder = 0) :
@@ -41,16 +41,18 @@ struct UITransform : ComponentBase<UITransform>
 		return material;
 	}
 
+	UILayerOrder layerOrder{ 0 };  ///< レイヤーオーダー
 	Vec2 position{};               ///< 基準点の座標
 	Vec2 scale{};                  ///< 基準点からの大きさ
-	UILayerOrder layerOrder{ 0 };  ///< レイヤーオーダー
 
 	Mat4x4 uiLocal{};  ///< UIローカル行列
 	Mat4x4 uiWorld{};  ///< UIワールド行列
 
 	GameObject parent{};  ///< 親ゲームオブジェクト
 	
+	float angleRad{};  ///< 回転角度
 	bool isOverrideScale{};  ///< スケールも親から引き継ぐか true / false
+	bool isOverrideAngle{};  ///< 回転も親から引き継ぐか true / false
 
 private:
 	Resource<ResourceType::Material> material{ MaterialResource::InstanceEmpty<UITransformMaterialProperty>() };

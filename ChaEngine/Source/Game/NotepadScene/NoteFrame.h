@@ -4,11 +4,13 @@
 
 struct NoteFrameData
 {
-	Component<UITransform> transform{ Vec2{ 0, 0 }, Vec2{ 600, 300 } };
+	Component<UITransform> transform{ Vec2{ 0, 0 }, Vec2{ 900, 700 } };
 	Component<UIImage> image{};
 
 	GameObject objNoteStatus{};  ///< ノートのステータス
-	GameObject objNoteCursor{};  ///< ノートのカーソル
+	GameObject objNoteCursorBegin{};  ///< ノートのカーソル
+	GameObject objNoteCursorMid{};  ///< ノートのカーソル
+	GameObject objNoteCursorEnd{};  ///< ノートのカーソル
 	GameObject objNoteCursorVertical{};  ///< ノートのカーソル
 	GameObject objNoteText{};    ///< ノートで扱うテキスト
 	GameObject objNoteInput{};   ///< ノートで入力

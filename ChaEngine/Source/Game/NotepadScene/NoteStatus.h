@@ -24,6 +24,8 @@ struct NoteStatusData
 	std::vector<std::vector<std::string_view>> lines{};  ///< 行ごとの文字配列
 	std::vector<uint32_t> countsInLine{};  ///< 各行の文字数
 
+	std::vector<uint32_t> widthsInLine{};  ///< 各行の表示幅合計（半角=1, 全角/日本語=2）
+
 	bool isSelect{ false };  ///< 選択範囲が存在するか（selectedCount > 0）
 };
 
@@ -99,6 +101,21 @@ struct NoteStatus : ObjectBase<NoteStatusData>
 	/// @brief カーソルを1文字右へ移動する
 	void MoveRight();
 
+	/// @brief カーソルを現在の行の先頭（0文字目）へ移動する
+	void MoveLineHome();
+
+	/// @brief カーソルを現在の行の末尾へ移動する
+	void MoveLineEnd();
+
+	/// @brief カーソルをドキュメント全体の先頭（0文字目）へ移動する
+	void MoveDocumentStart();
+
+	/// @brief カーソルをドキュメント全体の末尾へ移動する
+	void MoveDocumentEnd();
+
+	/// @brief ドキュメント全体の文字を選択範囲に設定する
+	void SelectAll();
+
 	/// @brief カーソル（総文字インデックス）を更新し、行番号・行内文字番号も同期する
 	/// @param _index 総文字インデックス
 	void SetCursorIndex(const uint32_t _index);
@@ -164,4 +181,13 @@ private:
 
 	/// @brief 登録された全コールバックへカーソル変更を通知する
 	void NotifyCursorChanged() const;
+
+	/// @brief 上下移動時に維持したい行内の希望表示幅（半角=1, 全角/日本語=2）
+	uint32_t preferredWidth_{ 0 };
+
+	/// @brief 指定行・指定文字数までの表示幅合計を返す
+	uint32_t CalcLineWidthUpTo(const uint32_t _line, const uint32_t _charCount) const;
+
+	/// @brief 指定行で希望表示幅に最も近い文字インデックス（行内）を返す
+	uint32_t FindCharCountByDisplayWidth(const uint32_t _line, const uint32_t _targetWidth) const;
 };

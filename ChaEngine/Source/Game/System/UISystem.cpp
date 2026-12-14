@@ -1,4 +1,3 @@
-
 #include "UISystem.h"
 #include <Base/Manager/UIManager.h>
 #include <Base/Manager/D2DManager.h>
@@ -9,6 +8,7 @@
 #include "../Component/UI/UIWorldBinder.h"
 #include "UISystem/SpriteRendererMaterial.h"
 #include "../Common/UICircleImageMaterial.h"
+#include <Game/Utility/Algorithm/TopologicalSort.h>
 
 void UISystem::Start()
 {
@@ -96,9 +96,84 @@ void UISystem::Update()
 	}
 
 	UpdateBindWorld();
+	UpdateTranslation();
 	UpdateText();
 	UpdateRenderer();
 	UpdateRaycast();
+}
+
+void UISystem::UpdateTranslation()
+{
+	auto view = GetView<UITransform>();
+
+	std::unordered_map<uint64_t, size_t> idToIndex{};
+	std::vector<bool> ignoreFlags(view.GetSize(), true);
+	std::vector<std::vector<size_t>> refGraph(view.GetSize(), std::vector<size_t>{});
+
+	view.ForEachWithIndex(
+		[&idToIndex, &ignoreFlags](const size_t _index, IObject& _object, UITransform& _transform)
+	{
+		using namespace DirectX;
+
+		ignoreFlags[_index] = false;  // 無視しない
+		idToIndex[_object.GetId()] = _index;
+
+		// 座標変換行列を計算する
+		_transform.uiWorld = _transform.uiLocal =
+			XMMatrixIdentity() *
+			XMMatrixScalingFromVector(_transform.scale) *
+			XMMatrixRotationZ(_transform.angleRad) *
+			XMMatrixTranslationFromVector(_transform.position);
+	});
+
+	// 依存関係グラフの構築
+	view.ForEachWithIndex(
+		[&idToIndex, &refGraph](const size_t _index, IObject& _object, UITransform& _transform)
+	{
+		if (!_transform.parent.IsEmpty())
+		{
+			uint64_t parentId = _transform.parent.GetId();
+			// 親がView内に存在するかチェック
+			if (idToIndex.contains(parentId))
+			{
+				size_t parentIndex = idToIndex[parentId];
+				refGraph[parentIndex].push_back(_index);
+			}
+		}
+	});
+
+	// トポロジカルソートして参照関係に問題ない順番にする
+	std::vector<size_t> sortedIndices{};
+	Utility::Topological::Sort(refGraph, sortedIndices);
+
+	for (const auto index : sortedIndices)
+	{
+		if (ignoreFlags[index])
+		{
+			continue;
+		}
+		view.AtFast(
+			index,
+			[&idToIndex, &view](IObject& _objectSelf, UITransform& _transformSelf)
+		{
+			if (!_transformSelf.parent.IsEmpty())
+			{
+				uint64_t parentId = _transformSelf.parent.GetId();
+				if (idToIndex.contains(parentId))
+				{
+					size_t parentIndex = idToIndex[parentId];
+
+					view.AtFast(
+						parentIndex,
+						[&_transformSelf](IObject& _objectParent, UITransform& _transformParent)
+					{
+						using namespace DirectX;
+						_transformSelf.uiWorld = _transformSelf.uiLocal * _transformParent.uiWorld;
+					});
+				}
+			}
+		});
+	}
 }
 
 void UISystem::UpdateBindWorld()
@@ -290,7 +365,11 @@ void UISystem::UpdateText()
 		        [this, pTransform, pText]
 		        {
 			        D2DManager& d2d = Get<D2DManager>();
-			        d2d.DrawString(pText->font, pText->content, pTransform->position, pTransform->scale, pText->color);
+					Vec3 scale{};
+					DirectX::XMVECTOR rotate{};
+					Vec3 translate{};
+					DirectX::XMMatrixDecompose(&scale.xm, &rotate, &translate.xm, pTransform->uiWorld);
+					d2d.DrawString(pText->font, pText->content, Vec2{ translate.x, translate.y }, Vec2{ scale.x, scale.y }, pText->color);
 		        },
 		        pTransform->layerOrder.WithUIType(UILayerOrder::UIType_Text),
 		        true);

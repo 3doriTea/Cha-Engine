@@ -3,19 +3,27 @@
 
 struct NoteTextData
 {
+	NoteTextData(const GameObject _objFrame)
+	{
+		transform.parent = _objFrame;
+		transform.isOverrideScale = true;
+	}
+
 	Resource<Font> font{ FontLoadConfig{}
 		.WithFile("Font/NotoSansMonoCJK/NotoSansMonoCJKjp-Regular.otf")
 		.WithFamilyName(L"Noto Sans Mono CJK JP")
 		.WithFontSize(32)
 		.WithFontAlignment(FontAlignment_TopLeft) };
 
-	Component<UITransform> transform{ Vec2{ 0, 0 }, Vec2{ 600, 300 } };
+	Component<UITransform> transform{};
 	Component<UIText> text{ font, Color::FromWebCode(0x000000) };
 
 };
 
 struct NoteText : ObjectBase<NoteTextData>
 {
+	using ObjectBase<NoteTextData>::ObjectBase;
+
 	/// @brief 開始処理
 	void Start() override;
 	
