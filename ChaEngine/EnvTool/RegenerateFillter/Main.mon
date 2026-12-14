@@ -27,5 +27,10 @@ Search = [path : "調べるパス" depth : "深さ"]({
 
 path = "."
 depth = 0
+/out->file "test.xml"
+/print "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+/print "<Project ToolsVersion=\"4.0\" xmlns=\"http://schemas.microsoft.com/developer/msbuild/2003\">"
 @Search
+/print "</Project>"
+/out->std
 /print "再帰的に列挙終了"

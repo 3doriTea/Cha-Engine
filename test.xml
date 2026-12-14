@@ -1,0 +1,1551 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+this.path=.
+  -Directory : .git
+this.path=./.git
+  -File : COMMIT_EDITMSG
+  -File : config
+  -File : description
+  -File : HEAD
+  -Directory : hooks
+this.path=./.git/hooks
+    -File : applypatch-msg.sample
+    -File : commit-msg.sample
+    -File : fsmonitor-watchman.sample
+    -File : post-update.sample
+    -File : pre-applypatch.sample
+    -File : pre-commit.sample
+    -File : pre-merge-commit.sample
+    -File : pre-push.sample
+    -File : pre-rebase.sample
+    -File : pre-receive.sample
+    -File : prepare-commit-msg.sample
+    -File : push-to-checkout.sample
+    -File : sendemail-validate.sample
+    -File : update.sample
+    -File : index
+    -Directory : info
+this.path=./.git/info
+    -File : exclude
+    -Directory : logs
+this.path=./.git/logs
+    -File : HEAD
+    -Directory : refs
+this.path=./.git/logs/refs
+      -Directory : heads
+this.path=./.git/logs/refs/heads
+        -File : master
+        -Directory : remotes
+this.path=./.git/logs/refs/remotes
+        -Directory : origin
+this.path=./.git/logs/refs/remotes/origin
+          -File : HEAD
+          -File : master
+          -File : ms-persist.xml
+          -Directory : objects
+this.path=./.git/objects
+    -Directory : 00
+this.path=./.git/objects/00
+      -File : 3134f015083fff10f79ab1eabe9bb81f09cd61
+      -File : ea88ef934ba663ae9e9ccd1bc2baa9287ca5c4
+      -Directory : 02
+this.path=./.git/objects/02
+      -File : ac3a025ef27f923a8dd99a05894fd7b7738072
+      -Directory : 03
+this.path=./.git/objects/03
+      -File : b125d750c7874a608af230c2b926909bcf2391
+      -File : f37035760f5a227395fb590f4e3befd20f36ad
+      -Directory : 0f
+this.path=./.git/objects/0f
+      -File : 08a055e97746cd16de4b3bf265eadfc4b80c8e
+      -Directory : 10
+this.path=./.git/objects/10
+      -File : 208eee93b54d3b668ee841c6ce37cef6949cf9
+      -Directory : 11
+this.path=./.git/objects/11
+      -File : 91762823fc3e81e6d7227b587a6ab7507e2657
+      -Directory : 12
+this.path=./.git/objects/12
+      -File : 570170a880231963d7cd9adf41916ed0e69765
+      -Directory : 15
+this.path=./.git/objects/15
+      -File : 7e22d011e490f984c0b5208510233dae52431a
+      -Directory : 18
+this.path=./.git/objects/18
+      -File : b50875cc1b89dfd8e4b1d3fed6cd28671866a5
+      -File : ef6798570a4476474f138cf8fe0aa255c62682
+      -Directory : 1a
+this.path=./.git/objects/1a
+      -File : 10c3bdc778ea76e9036b1cbe6088fc1cce2dd7
+      -Directory : 1c
+this.path=./.git/objects/1c
+      -File : 610e780b9b896c2cabe76c4e67bdcf4f5ada46
+      -Directory : 1e
+this.path=./.git/objects/1e
+      -File : 747357839eccfaa0ec6fdfcc46b69929ed5801
+      -Directory : 23
+this.path=./.git/objects/23
+      -File : 6c2cedcca623c0e6a5817956017e0d22461947
+      -Directory : 2f
+this.path=./.git/objects/2f
+      -File : 63840843ca2e49931d4072f44d0d618e920c2d
+      -Directory : 32
+this.path=./.git/objects/32
+      -File : 71de443cc7ad8a1ad7f730f0b6e08e5566507d
+      -File : d520342cc57efdfb217dcf1e32e7c23dd37708
+      -Directory : 37
+this.path=./.git/objects/37
+      -File : a729949db43cbd4654d08897aad200cb40d938
+      -Directory : 39
+this.path=./.git/objects/39
+      -File : f8a5dba512f06fd825d139e5bcdee64f6adb84
+      -Directory : 3a
+this.path=./.git/objects/3a
+      -File : 11e4b41ef7d0670b6d47b464512c5c1d0a13e2
+      -File : 7fc0ea66fd89636aacd8c79a4e392ba3aada53
+      -Directory : 3b
+this.path=./.git/objects/3b
+      -File : 692f189106e5c9ab811e9c40a894b1f1fe7f1f
+      -Directory : 3c
+this.path=./.git/objects/3c
+      -File : 3be6ac75e9eebdd552d3a07b07dfc8ea5cad84
+      -File : 757e60f0c8484e817859b8882fd62a339375ad
+      -Directory : 3d
+this.path=./.git/objects/3d
+      -File : a9dcacb63175dd7b13cc8e7f07b0b0395ce88a
+      -Directory : 40
+this.path=./.git/objects/40
+      -File : 25e9964686bce56f67fab857d80b6d81e7421f
+      -Directory : 42
+this.path=./.git/objects/42
+      -File : e367eb486d6a73af60395fcee749392b09fdf7
+      -Directory : 46
+this.path=./.git/objects/46
+      -File : 3d7312cb1f3164a059b6d0ae1b435735dc45a8
+      -Directory : 4a
+this.path=./.git/objects/4a
+      -File : 927b9dee19aa80c060fc87b2a17e0a0b28a45b
+      -Directory : 4b
+this.path=./.git/objects/4b
+      -File : a3a5efb75f95a5948ef5b03ce37ef19cfb17f5
+      -Directory : 51
+this.path=./.git/objects/51
+      -File : 928ccf295e68f9e4fcd2332512cd09a3d64602
+      -Directory : 52
+this.path=./.git/objects/52
+      -File : 64d5289aaf73852f89c09a70551cd53d9e0aa7
+      -Directory : 53
+this.path=./.git/objects/53
+      -File : 7f9097a4a4860feb6eecdc174098f50c35d7f0
+      -Directory : 54
+this.path=./.git/objects/54
+      -File : 66c799ac22865984be353005de025a3b3befd9
+      -Directory : 55
+this.path=./.git/objects/55
+      -File : ee2ff07dceacd9cf4a6d25c9672716c30521bc
+      -Directory : 57
+this.path=./.git/objects/57
+      -File : 1780fd225d4cf8d0fbe264c7ca4ecf044f7850
+      -Directory : 5b
+this.path=./.git/objects/5b
+      -File : cd11444b31bd79728c2b7c03066c4378f8a0e4
+      -Directory : 5c
+this.path=./.git/objects/5c
+      -File : 46f02573211dcce1dce2f2a8d7584e796bcf21
+      -Directory : 5d
+this.path=./.git/objects/5d
+      -File : 1eaff6acc9b40b40cf5bf22003dcc8a2f64459
+      -Directory : 5f
+this.path=./.git/objects/5f
+      -File : ca199e6365382f94757ed7f1dbe9bb46ed2efd
+      -Directory : 60
+this.path=./.git/objects/60
+      -File : 545fd02a2356d29ca4341a837380241e4120c9
+      -File : 82cc69e1338e811e4909ee0a510b58ebb4334d
+      -Directory : 62
+this.path=./.git/objects/62
+      -File : c1f4bea1c13a29f4fc1c2079f146e768f22f2f
+      -Directory : 65
+this.path=./.git/objects/65
+      -File : 3288ac086ebd6e5f09747f134eae41e2184f88
+      -Directory : 66
+this.path=./.git/objects/66
+      -File : 5e6396e8e17635613d006b68ab34628202927b
+      -Directory : 6a
+this.path=./.git/objects/6a
+      -File : a2d9088e16d8e375e9bdae6c756fcfa714fe4f
+      -Directory : 6f
+this.path=./.git/objects/6f
+      -File : 24eb702d3da405722bf18f6c6b6b3ba197109f
+      -Directory : 79
+this.path=./.git/objects/79
+      -File : 06e735cf2e4648e46f2780099f973205aff2d8
+      -File : e16b40d6e36c1c338dd7ac05be1a362f3d25df
+      -Directory : 7b
+this.path=./.git/objects/7b
+      -File : b734a1fbe3ed966c95c7e1322109a65749400f
+      -Directory : 7e
+this.path=./.git/objects/7e
+      -File : c68e5a5eaa1b2f4a7dfa6e2965f205a184cf3a
+      -Directory : 81
+this.path=./.git/objects/81
+      -File : b8d7843ed163f988e49ab2cc8bd5a36f6dbafc
+      -Directory : 83
+this.path=./.git/objects/83
+      -File : d523744cc7cf7ac111f0d6a4763c932d48b090
+      -File : e424b89d2298af989db7e196cdc9e93dd6d0ef
+      -Directory : 84
+this.path=./.git/objects/84
+      -File : 6a44c20ee711138755b533c7c7606ace7e5c2b
+      -File : ff4b4308b921e13fbd130a0dad39e3b3c4dc2d
+      -Directory : 87
+this.path=./.git/objects/87
+      -File : ddaf77a2afcca8f8d27d3266e1b976163a9fda
+      -Directory : 88
+this.path=./.git/objects/88
+      -File : 082bac8c2f91c7a2f6a9f67cd1ffe8de3ca410
+      -Directory : 8b
+this.path=./.git/objects/8b
+      -File : 0bdf56a3b10fa27f7da84bc785d262f979c055
+      -Directory : 8d
+this.path=./.git/objects/8d
+      -File : 65f0b93a3b0fc0efb7b9e69cbbda1374381516
+      -Directory : 8f
+this.path=./.git/objects/8f
+      -File : 36c2d48b264ac6835e6d1ea5f440b380842e8d
+      -Directory : 91
+this.path=./.git/objects/91
+      -File : 3af8b76986cc8a1076555f1363f3d8d77509b5
+      -File : fb41b67958afa5954f3ab68173077cb408fa7c
+      -Directory : 94
+this.path=./.git/objects/94
+      -File : 5c400736a71805c8ca0a5d7798c690509804de
+      -Directory : 95
+this.path=./.git/objects/95
+      -File : 42993ad95ca59e6095e5545eb0d2e49dd6c784
+      -Directory : 96
+this.path=./.git/objects/96
+      -File : 88f3f122f6cb727576ea49cdbc842071551713
+      -Directory : 97
+this.path=./.git/objects/97
+      -File : f747f32d6095ef7dda2b5075735956f8bb6016
+      -Directory : 99
+this.path=./.git/objects/99
+      -File : 226116a5dc8cef318ce6bcc1b5c2531a49252c
+      -Directory : 9a
+this.path=./.git/objects/9a
+      -File : 999cce1a257b85ac8fc10bf84e23573e31ac29
+      -Directory : 9d
+this.path=./.git/objects/9d
+      -File : 8655c77373df6edf8fab9df1b61604dd433939
+      -Directory : 9e
+this.path=./.git/objects/9e
+      -File : fb253d4c6a5fa156136ace4bdce5394e53555c
+      -Directory : a2
+this.path=./.git/objects/a2
+      -File : b8deef24640d6f134a9be3cc865e41c6b32b1e
+      -Directory : a5
+this.path=./.git/objects/a5
+      -File : deae6e0203846fff2b7ba1fa7f00676b57c419
+      -Directory : a9
+this.path=./.git/objects/a9
+      -File : 0702774b128b6f856425a84b312b45eab065c4
+      -File : 4e9866a7ea00718a70664657f8b8d67c4e183b
+      -File : 62378d86491604023f9f4a0d0f224477d38d13
+      -Directory : ae
+this.path=./.git/objects/ae
+      -File : 17400342c25ca7eabb5770d6b7510571762863
+      -Directory : b3
+this.path=./.git/objects/b3
+      -File : 093a2f34fecae1736776f4da402c64ccc5a7bc
+      -Directory : b4
+this.path=./.git/objects/b4
+      -File : 686409f0d767daa493a4ff462a5382de778053
+      -Directory : b7
+this.path=./.git/objects/b7
+      -File : a9cc9094027fe24fb658094012d4ebe12f361f
+      -Directory : b9
+this.path=./.git/objects/b9
+      -File : 09013ffd617f3414763424df856d35001ccc03
+      -Directory : bc
+this.path=./.git/objects/bc
+      -File : 3dc7b96fb40e9e00f85c338c298d01f8e277a8
+      -File : eebfa10c230c4181cb437d899508e2e10cfae0
+      -Directory : bd
+this.path=./.git/objects/bd
+      -File : f847f316a2c54bb911ee68f241efe719f10783
+      -Directory : be
+this.path=./.git/objects/be
+      -File : b7e692f77e7a272c80c4d12ac5f15f3d14fac1
+      -File : e0f814bf25c905232c7f58a2ab7564c906aa77
+      -Directory : c0
+this.path=./.git/objects/c0
+      -File : d2a4f26d0103c6beb2b7655a07266bb490b046
+      -Directory : c1
+this.path=./.git/objects/c1
+      -File : 3404951e37aec7907686bd87d5abe07b501d1f
+      -Directory : c2
+this.path=./.git/objects/c2
+      -File : a5f9a03c70fb6e823bdbaa06e2cde47bfa06f5
+      -Directory : c7
+this.path=./.git/objects/c7
+      -File : 048bb501fe1faa34c0daee48aebb2893c8fdb0
+      -Directory : c9
+this.path=./.git/objects/c9
+      -File : ae11b954b660cda87c1e6437a5d617273addda
+      -Directory : ca
+this.path=./.git/objects/ca
+      -File : 070263d173ee57fe8444a1edcb25831c2be583
+      -Directory : cb
+this.path=./.git/objects/cb
+      -File : 10e10da940c16ce1ede10652b8e76082178702
+      -Directory : cd
+this.path=./.git/objects/cd
+      -File : dbc29cbc55e1b67266b9671d16165377d6ef27
+      -File : f84e1c2f3508e40ee85747db430bed7be910f9
+      -Directory : d0
+this.path=./.git/objects/d0
+      -File : 3683afcc97cb057b030517d4a143e88fa65b2f
+      -File : 606cbcc1c32adf0ffb3ddfdd0422112d7ad560
+      -File : e0627caf6fd26782a73408ebe3433b5742f2cc
+      -Directory : d2
+this.path=./.git/objects/d2
+      -File : 45bf26ff9d5e1add87c602b22e3086fd91e900
+      -Directory : d7
+this.path=./.git/objects/d7
+      -File : 22bf8f504ca59fd3dc06712d9bf39c8f89f821
+      -Directory : d9
+this.path=./.git/objects/d9
+      -File : f4133062dd379331ea8e7b590a8627ba4f0d60
+      -Directory : da
+this.path=./.git/objects/da
+      -File : 822219c2ea9098582b79bd371b8428692914c0
+      -File : b194bad9465e7c037811a0bae2598c1607ec12
+      -File : d95743d083376f8ed7a41f90323a65b8bebf29
+      -Directory : db
+this.path=./.git/objects/db
+      -File : 36ad33eb02fb02cee90afb792f9218646c2f68
+      -File : 637561f2d20d8c3915efb22f79b472272e582c
+      -Directory : e4
+this.path=./.git/objects/e4
+      -File : 94ac739b48849bdf762b2d7fc0d4f968dd2ffc
+      -Directory : e6
+this.path=./.git/objects/e6
+      -File : a66cfbd70526a70836f394523142536058bf4a
+      -Directory : e8
+this.path=./.git/objects/e8
+      -File : 4b631c5c02f9d6f19118cf4b3f80789335eba6
+      -Directory : e9
+this.path=./.git/objects/e9
+      -File : def10319bcda01ef45d5b5e80b3d61920b8b69
+      -Directory : ee
+this.path=./.git/objects/ee
+      -File : 39fa32d91f8b797b7aff39c5c68ce96852970e
+      -Directory : f1
+this.path=./.git/objects/f1
+      -File : e26ba4453a2848cb18d8bdf52352572bb0b8d4
+      -Directory : f9
+this.path=./.git/objects/f9
+      -File : 92a4cc870bf14180ffbd19dc42352ae227c5c1
+      -Directory : fd
+this.path=./.git/objects/fd
+      -File : e07842caea4f2f6717ac42add824ff436dfda5
+      -Directory : fe
+this.path=./.git/objects/fe
+      -File : 1f413ccb02131db15345b412a8e8a8f6cbae67
+      -Directory : info
+this.path=./.git/objects/info
+      -Directory : pack
+this.path=./.git/objects/pack
+      -File : pack-a3ccf4df3e038a1ed73f01434815b23c73c926d8.idx
+      -File : pack-a3ccf4df3e038a1ed73f01434815b23c73c926d8.pack
+      -File : pack-a3ccf4df3e038a1ed73f01434815b23c73c926d8.rev
+      -File : packed-refs
+      -Directory : refs
+this.path=./.git/refs
+    -Directory : heads
+this.path=./.git/refs/heads
+      -File : master
+      -Directory : remotes
+this.path=./.git/refs/remotes
+      -Directory : origin
+this.path=./.git/refs/remotes/origin
+        -File : HEAD
+        -File : master
+        -Directory : tags
+this.path=./.git/refs/tags
+      -File : .gitattributes
+      -File : .gitignore
+      -Directory : .vs
+this.path=./.vs
+  -Directory : Cha-Engine
+this.path=./.vs/Cha-Engine
+    -Directory : CopilotIndices
+this.path=./.vs/Cha-Engine/CopilotIndices
+      -Directory : 18.13.1094.46751
+this.path=./.vs/Cha-Engine/CopilotIndices/18.13.1094.46751
+        -File : SemanticSymbols.db
+        -Directory : FileContentIndex
+this.path=./.vs/Cha-Engine/FileContentIndex
+      -File : 28adf0bd-00e2-45bb-b7a2-e34dc8530891.vsidx
+      -Directory : v18
+this.path=./.vs/Cha-Engine/v18
+      -File : .wsuo
+      -File : Browse.VC.db
+      -File : DocumentLayout.json
+      -File : workspaceFileList.bin
+      -Directory : Cha-Engine.slnx
+this.path=./.vs/Cha-Engine.slnx
+    -Directory : FileContentIndex
+this.path=./.vs/Cha-Engine.slnx/FileContentIndex
+      -File : 188deb3a-2c0a-4921-b998-b63937418ded.vsidx
+      -File : 793e4448-34ab-43b4-8f91-30e4123bf06f.vsidx
+      -File : 8e69cbef-18a4-4867-ab35-3f45ae490c94.vsidx
+      -File : c33f5852-7d6f-45e5-abd2-4f7f630f7d91.vsidx
+      -File : d252b871-e494-4924-8ada-0c015dd6065e.vsidx
+      -Directory : v18
+this.path=./.vs/Cha-Engine.slnx/v18
+      -File : .suo
+      -File : Browse.VC.db
+      -File : Browse.VC.db-shm
+      -File : Browse.VC.db-wal
+      -File : Browse.VC.opendb
+      -File : DocumentLayout.backup.json
+      -File : DocumentLayout.json
+      -File : fileList.bin
+      -Directory : ipch
+this.path=./.vs/Cha-Engine.slnx/v18/ipch
+        -Directory : AutoPCH
+this.path=./.vs/Cha-Engine.slnx/v18/ipch/AutoPCH
+          -Directory : 4b04c581cd01bf64
+this.path=./.vs/Cha-Engine.slnx/v18/ipch/AutoPCH/4b04c581cd01bf64
+            -File : IMGUI.ipch
+            -Directory : 6e6f146d1b1ae05c
+this.path=./.vs/Cha-Engine.slnx/v18/ipch/AutoPCH/6e6f146d1b1ae05c
+            -File : IMGUI_DEMO.ipch
+            -File : c79125e5393f5d63.ipch
+            -Directory : SymbolIndex
+this.path=./.vs/Cha-Engine.slnx/v18/ipch/SymbolIndex
+          -File : c79125e5393f5d63.ipch
+          -File : Solution.VC.db
+          -File : Solution.VC.db-shm
+          -File : Solution.VC.db-wal
+          -File : ProjectSettings.json
+          -File : slnx.sqlite
+          -File : VSWorkspaceState.json
+          -File : Cha-Engine.slnx
+          -Directory : ChaEngine
+this.path=./ChaEngine
+  -File : .editorconfig
+  -File : .gitignore
+  -File : ChaEngine.vcxproj
+  -File : ChaEngine.vcxproj.filters
+  -File : ChaEngine.vcxproj.user
+  -Directory : EnvTool
+this.path=./ChaEngine/EnvTool
+    -Directory : Mawn
+this.path=./ChaEngine/EnvTool/Mawn
+      -File : LICENSE
+      -File : mawn.exe
+      -Directory : RegenerateFillter
+this.path=./ChaEngine/EnvTool/RegenerateFillter
+      -File : List.mon
+      -File : Main.mon
+      -Directory : Library
+this.path=./ChaEngine/Library
+    -Directory : Debug
+this.path=./ChaEngine/Library/Debug
+      -File : DirectXTex.lib
+      -File : Effekseerd.lib
+      -File : EffekseerRendererDX11d.lib
+      -File : EffekseerSoundDSoundd.lib
+      -File : EffekseerSoundXAudio2d.lib
+      -File : LLGId.lib
+      -Directory : DirectXTex
+this.path=./ChaEngine/Library/DirectXTex
+      -File : DirectXTex.h
+      -File : DirectXTex.inl
+      -File : LICENSE
+      -Directory : dr_lib
+this.path=./ChaEngine/Library/dr_lib
+      -File : dr_mp3.h
+      -File : LICENSE
+      -Directory : Effekseer
+this.path=./ChaEngine/Library/Effekseer
+      -File : Effekseer.h
+      -File : Effekseer.Modules.h
+      -File : Effekseer.SIMD.h
+      -File : EffekseerRendererDX11.h
+      -Directory : enet
+this.path=./ChaEngine/Library/enet
+      -File : enet.c
+      -File : enet.h
+      -Directory : fast-cpp-csv-parser
+this.path=./ChaEngine/Library/fast-cpp-csv-parser
+      -File : csv.h
+      -File : LICENSE.txt
+      -File : README.md
+      -Directory : gemilib
+this.path=./ChaEngine/Library/gemilib
+      -File : Dialog.h
+      -File : UTF8.h
+      -Directory : imgui
+this.path=./ChaEngine/Library/imgui
+      -File : imconfig.h
+      -File : imgui.cpp
+      -File : imgui.h
+      -File : imgui_demo.cpp
+      -File : imgui_draw.cpp
+      -File : imgui_impl_dx11.cpp
+      -File : imgui_impl_dx11.h
+      -File : imgui_impl_win32.cpp
+      -File : imgui_impl_win32.h
+      -File : imgui_internal.h
+      -File : imgui_stdlib.cpp
+      -File : imgui_stdlib.h
+      -File : imgui_tables.cpp
+      -File : imgui_widgets.cpp
+      -File : imstb_rectpack.h
+      -File : imstb_textedit.h
+      -File : imstb_truetype.h
+      -File : LICENSE.txt
+      -Directory : miniaudio
+this.path=./ChaEngine/Library/miniaudio
+      -File : LICENSE.txt
+      -File : miniaudio.h
+      -Directory : nlohmann-json
+this.path=./ChaEngine/Library/nlohmann-json
+      -File : json.hpp
+      -File : json_fwd.hpp
+      -File : LICENSE.MIT
+      -Directory : Release
+this.path=./ChaEngine/Library/Release
+      -File : DirectXTex.lib
+      -File : Effekseer.lib
+      -File : EffekseerRendererDX11.lib
+      -File : EffekseerSoundDSound.lib
+      -File : EffekseerSoundXAudio2.lib
+      -File : LLGI.lib
+      -Directory : ufbx
+this.path=./ChaEngine/Library/ufbx
+      -File : LICENSE
+      -File : ufbx.c
+      -File : ufbx.h
+      -Directory : Out
+this.path=./ChaEngine/Out
+    -File : DebugLine.cso
+    -File : ShadowMap.cso
+    -File : SkyBox.cso
+    -File : Terrain.cso
+    -File : UI.cso
+    -File : UICircleImage.cso
+    -File : Unlit.cso
+    -Directory : Resource
+this.path=./ChaEngine/Resource
+    -File : ChaengineIcon.ico
+    -File : ChaengineIcon.png
+    -Directory : Font
+this.path=./ChaEngine/Resource/Font
+      -Directory : NotoSansMonoCJK
+this.path=./ChaEngine/Resource/Font/NotoSansMonoCJK
+        -File : NotoSansMonoCJKjp-Regular.otf
+        -Directory : YuseiMagic
+this.path=./ChaEngine/Resource/Font/YuseiMagic
+        -File : OFL.txt
+        -File : YuseiMagic-Regular.ttf
+        -File : imgui.ini
+        -Directory : Model
+this.path=./ChaEngine/Resource/Model
+      -Directory : Actor
+this.path=./ChaEngine/Resource/Model/Actor
+        -File : Actor.fbx
+        -File : ActorTexture.png
+        -Directory : TestAlphaCube
+this.path=./ChaEngine/Resource/Model/TestAlphaCube
+        -File : BoxAlpha2.png
+        -File : TestAlphaCube.fbx
+        -Directory : UnitCube
+this.path=./ChaEngine/Resource/Model/UnitCube
+        -File : UnitCube.fbx
+        -File : Resource.rc
+        -Directory : Shader
+this.path=./ChaEngine/Resource/Shader
+      -File : Camera.hlsli
+      -File : DebugLine.hlsl
+      -File : Entity.hlsl
+      -File : EntityEdge.hlsl
+      -Directory : Material
+this.path=./ChaEngine/Resource/Shader/Material
+        -File : DebugOBBMaterial.hlsli
+        -File : FogMaterial.hlsli
+        -File : LightMaterial.hlsli
+        -File : ModelMaterial.hlsli
+        -File : ShadowMapMaterial.hlsli
+        -File : SkyMaterial.hlsli
+        -File : SpriteRendererMaterial.hlsli
+        -File : TerrainMaterial.hlsli
+        -File : TimeMaterial.hlsli
+        -File : UICircleImageMaterial.hlsli
+        -File : UIImageCircleMaterial.hlsli
+        -File : ModelTransform.hlsli
+        -File : ShadowMap.hlsl
+        -File : ShadowMapTexture.hlsli
+        -File : SkyBox.hlsl
+        -File : Terrain.hlsl
+        -File : Toon.hlsl
+        -File : ToonEdge.hlsl
+        -File : Transform.hlsli
+        -File : UI.hlsl
+        -File : UICircleImage.hlsl
+        -File : UIImageCircle.hlsl
+        -File : UITransform.hlsli
+        -File : Unlit.hlsl
+        -File : UnlitFbx.hlsl
+        -Directory : Vertex
+this.path=./ChaEngine/Resource/Shader/Vertex
+        -File : DebugOBBVertex.hlsli
+        -File : ModelVertex.hlsli
+        -File : ShadowMapVertex.hlsli
+        -File : SkyVertex.hlsli
+        -Directory : TerrainImage
+this.path=./ChaEngine/Resource/TerrainImage
+      -File : -0_0.png
+      -Directory : Texture
+this.path=./ChaEngine/Resource/Texture
+      -Directory : SkyBox
+this.path=./ChaEngine/Resource/Texture/SkyBox
+        -Directory : Daylight Box_Pieces
+this.path=./ChaEngine/Resource/Texture/SkyBox/Daylight Box_Pieces
+          -File : Daylight Box_Back.bmp
+          -File : Daylight Box_Bottom.bmp
+          -File : Daylight Box_Front.bmp
+          -File : Daylight Box_Left.bmp
+          -File : Daylight Box_Right.bmp
+          -File : Daylight Box_Top.bmp
+          -Directory : Standard-Cube-Map (1)
+this.path=./ChaEngine/Resource/Texture/SkyBox/Standard-Cube-Map (1)
+          -File : nx.png
+          -File : ny.png
+          -File : nz.png
+          -File : px.png
+          -File : py.png
+          -File : pz.png
+          -Directory : Terrain
+this.path=./ChaEngine/Resource/Texture/Terrain
+        -File : grass_01.png
+        -File : sand.png
+        -Directory : UI
+this.path=./ChaEngine/Resource/UI
+      -Directory : Image
+this.path=./ChaEngine/Resource/UI/Image
+        -File : LobbyText.png
+        -Directory : messageframe_41
+this.path=./ChaEngine/Resource/UI/Image/messageframe_41
+          -Directory : material
+this.path=./ChaEngine/Resource/UI/Image/messageframe_41/material
+            -File : 01.png
+            -File : 02.png
+            -File : 03.png
+            -File : 04.png
+            -File : 05.png
+            -File : 06.png
+            -File : 07.png
+            -File : ëfçﬁóòópãKñÒ.txt
+            -File : Reticle_CrossHair.png
+            -File : TitleText.png
+            -Directory : Source
+this.path=./ChaEngine/Source
+    -File : AllSystem.h
+    -File : AllSystems.cpp
+    -Directory : Base
+this.path=./ChaEngine/Source/Base
+      -File : Base.h
+      -File : BasePch.h
+      -File : ClientConfig.h
+      -Directory : Core
+this.path=./ChaEngine/Source/Base/Core
+        -File : ComInitializer.h
+        -File : Component.h
+        -File : Component.inl
+        -File : ComponentBase.cpp
+        -File : ComponentBase.h
+        -Directory : ComponentPool
+this.path=./ChaEngine/Source/Base/Core/ComponentPool
+          -File : ComponentPool.h
+          -File : ComponentPools.cpp
+          -File : ComponentPools.h
+          -File : ComponentPools.inl
+          -File : IComponentPool.h
+          -File : View.cpp
+          -File : View.h
+          -File : View.inl
+          -File : ComponentRegistry.h
+          -Directory : Dependency
+this.path=./ChaEngine/Source/Base/Core/Dependency
+          -File : DependencyLinker.h
+          -File : DependencyResolver.cpp
+          -File : DependencyResolver.h
+          -File : GameObject.cpp
+          -File : GameObject.h
+          -File : GameObjectCollection.cpp
+          -File : GameObjectCollection.h
+          -File : GameObjectCollection.inl
+          -File : GameObjectElement.h
+          -File : IComponent.h
+          -File : IObject.cpp
+          -File : IObject.h
+          -File : IScene.cpp
+          -File : IScene.h
+          -File : ISystemObject.h
+          -File : Mathf.h
+          -File : NullObject.h
+          -File : NullObjectData.h
+          -File : NullObjectSystem.h
+          -File : ObjectBase.cpp
+          -File : ObjectBase.h
+          -File : ObjectBase.inl
+          -File : PreviousComponentFlag.cpp
+          -File : PreviousComponentFlag.h
+          -File : PreviousComponentRegister.cpp
+          -File : PreviousComponentRegister.h
+          -Directory : Resource
+this.path=./ChaEngine/Source/Base/Core/Resource
+          -File : Audio.cpp
+          -File : Audio.h
+          -File : Font.cpp
+          -File : Font.h
+          -File : IResourceRegistry.h
+          -Directory : Material
+this.path=./ChaEngine/Source/Base/Core/Resource/Material
+            -File : IMaterialProperty.h
+            -File : MaterialProperty.h
+            -File : Material.cpp
+            -File : Material.h
+            -Directory : Model
+this.path=./ChaEngine/Source/Base/Core/Resource/Model
+            -File : AnimationClip.h
+            -File : BoneInfo.h
+            -File : ModelMaterial.cpp
+            -File : ModelMaterial.h
+            -File : ModelParts.h
+            -File : ModelTransformMaterialProperty.h
+            -File : ModelVertex.h
+            -File : Model.cpp
+            -File : Model.h
+            -File : ModelFbx.cpp
+            -File : ModelFbx.h
+            -File : ResourceRegistryBase.cpp
+            -File : ResourceRegistryBase.h
+            -File : ResourceType.h
+            -Directory : Shader
+this.path=./ChaEngine/Source/Base/Core/Resource/Shader
+            -File : RasterizerConfig.h
+            -File : ShaderCompileConfig.h
+            -File : Shader.cpp
+            -File : Shader.h
+            -Directory : ShaderPro
+this.path=./ChaEngine/Source/Base/Core/Resource/ShaderPro
+            -File : IShaderProStep.h
+            -File : ShaderProBuilder.cpp
+            -File : ShaderProBuilder.h
+            -File : ShaderProStepGeometry.cpp
+            -File : ShaderProStepGeometry.h
+            -File : ShaderProStepPixel.cpp
+            -File : ShaderProStepPixel.h
+            -File : ShaderProStepVertex.cpp
+            -File : ShaderProStepVertex.h
+            -File : ShaderPro.cpp
+            -File : ShaderPro.h
+            -File : Surface.h
+            -File : Texture.cpp
+            -File : Texture.h
+            -File : Resource.h
+            -File : Resource.inl
+            -File : ResourceManager.cpp
+            -File : ResourceManager.h
+            -File : ResourceManagerInstance.h
+            -File : ResourceTraits.cpp
+            -File : ResourceTraits.h
+            -File : SceneBase.cpp
+            -File : SceneBase.h
+            -File : SceneBase.inl
+            -File : SystemObjectBase.h
+            -File : SystemRegistry.h
+            -Directory : CoreType
+this.path=./ChaEngine/Source/Base/CoreType
+        -File : Color.h
+        -File : ComponentFlag.h
+        -File : CoreTypeMath.h
+        -File : FixedString.h
+        -File : Float2.h
+        -File : Float4.h
+        -File : Handle.h
+        -File : Int4.h
+        -File : Mat4x4.h
+        -File : Quaternion.h
+        -File : Type4T.h
+        -File : Vec2.h
+        -File : Vec2Int.h
+        -File : Vec2T.h
+        -File : Vec3.h
+        -File : Vec3Int.h
+        -File : Vec3T.h
+        -File : XMOperator.h
+        -Directory : EntryPoint
+this.path=./ChaEngine/Source/Base/EntryPoint
+        -File : EntryPoint.cpp
+        -File : EntryPoint.h
+        -File : GameLoop.cpp
+        -File : GameLoop.h
+        -Directory : Manager
+this.path=./ChaEngine/Source/Base/Manager
+        -Directory : AudioManager
+this.path=./ChaEngine/Source/Base/Manager/AudioManager
+          -File : AudioPlayer.cpp
+          -File : AudioPlayer.h
+          -File : AudioManager.cpp
+          -File : AudioManager.h
+          -Directory : D2DManager
+this.path=./ChaEngine/Source/Base/Manager/D2DManager
+          -File : TextMetricsResult.h
+          -File : D2DManager.cpp
+          -File : D2DManager.h
+          -File : DeltaTime.h
+          -Directory : Dx11Manager
+this.path=./ChaEngine/Source/Base/Manager/Dx11Manager
+          -File : BlendStater.cpp
+          -File : BlendStater.h
+          -File : BlendStateType.h
+          -File : DepthState.h
+          -File : DepthStateType.h
+          -File : Dx11Manager.cpp
+          -File : Dx11Manager.h
+          -File : GameTimeManager.cpp
+          -File : GameTimeManager.h
+          -File : IGameLoopCallable.h
+          -File : IManager.h
+          -Directory : IMEManager
+this.path=./ChaEngine/Source/Base/Manager/IMEManager
+          -File : IMEInput.cpp
+          -File : IMEInput.h
+          -File : ImGuiManager.cpp
+          -File : ImGuiManager.h
+          -File : IssueManager.h
+          -Directory : LightManager
+this.path=./ChaEngine/Source/Base/Manager/LightManager
+          -File : LightMaterial.h
+          -File : LightManager.cpp
+          -File : LightManager.h
+          -Directory : RawMouseInput
+this.path=./ChaEngine/Source/Base/Manager/RawMouseInput
+          -File : MouseCode.h
+          -File : RawMouseInputManager.cpp
+          -File : RawMouseInputManager.h
+          -File : SceneManager.cpp
+          -File : SceneManager.h
+          -File : SceneManager.inl
+          -File : ScreenSize.h
+          -Directory : UIManager
+this.path=./ChaEngine/Source/Base/Manager/UIManager
+          -File : UILayerOrder.h
+          -File : UIRenderElement.h
+          -File : UIManager.cpp
+          -File : UIManager.h
+          -File : WinMessageManager.cpp
+          -File : WinMessageManager.h
+          -File : WinWindowManager.cpp
+          -File : WinWindowManager.h
+          -File : ManagerRegistry.cpp
+          -File : ManagerRegistry.h
+          -Directory : Utility
+this.path=./ChaEngine/Source/Base/Utility
+        -File : HashCombine.h
+        -File : framework.h
+        -Directory : Game
+this.path=./ChaEngine/Source/Game
+      -Directory : BootScene
+this.path=./ChaEngine/Source/Game/BootScene
+        -File : BootScene.cpp
+        -File : BootScene.h
+        -File : BootSceneBackground.cpp
+        -File : BootSceneBackground.h
+        -File : BootSceneLogo.cpp
+        -File : BootSceneLogo.h
+        -Directory : Common
+this.path=./ChaEngine/Source/Game/Common
+        -File : Canvas.cpp
+        -File : Canvas.h
+        -Directory : ChunkLoader
+this.path=./ChaEngine/Source/Game/Common/ChunkLoader
+          -File : IWorldLoader.h
+          -File : EffectObject.cpp
+          -File : EffectObject.h
+          -File : GameManager.cpp
+          -File : GameManager.h
+          -File : PerlinNoise.h
+          -File : SceneType.h
+          -File : ScoreManager.cpp
+          -File : ScoreManager.h
+          -Directory : Sky
+this.path=./ChaEngine/Source/Game/Common/Sky
+          -File : SkyMaterial.h
+          -File : Sky.cpp
+          -File : Sky.h
+          -Directory : Stage
+this.path=./ChaEngine/Source/Game/Common/Stage
+          -File : BlockType.h
+          -File : StageLoader.cpp
+          -File : StageLoader.h
+          -File : StageLoader.inl
+          -Directory : Terrain
+this.path=./ChaEngine/Source/Game/Common/Terrain
+          -File : TerrainMaterial.h
+          -Directory : UI
+this.path=./ChaEngine/Source/Game/Common/UI
+          -Directory : Button
+this.path=./ChaEngine/Source/Game/Common/UI/Button
+            -File : ButtonText.h
+            -File : Button.cpp
+            -File : Button.h
+            -File : Image.cpp
+            -File : Image.h
+            -File : UICircleImageMaterial.h
+            -Directory : Utility
+this.path=./ChaEngine/Source/Game/Common/Utility
+          -File : ISizedBuffer.h
+          -File : SizedBuffer.h
+          -File : VirtualInputManager.cpp
+          -File : VirtualInputManager.h
+          -Directory : Component
+this.path=./ChaEngine/Source/Game/Component
+        -Directory : AI
+this.path=./ChaEngine/Source/Game/Component/AI
+          -File : AIMainState.h
+          -File : AIVillager.h
+          -File : BaseAI.h
+          -File : IAI.h
+          -Directory : DynamicOBB
+this.path=./ChaEngine/Source/Game/Component/DynamicOBB
+          -File : OBBHitInfo.h
+          -File : DynamicOBB.h
+          -File : DynamicTransform.h
+          -Directory : EffectPlayer
+this.path=./ChaEngine/Source/Game/Component/EffectPlayer
+          -File : EffectPlayer.cpp
+          -File : EffectPlayer.h
+          -File : ImTransform.h
+          -File : Name.h
+          -File : OBBRenderer.h
+          -File : RigidBody.h
+          -File : SoundManager.cpp
+          -File : SoundManager.h
+          -File : StaticOBB.h
+          -File : Tag.cpp
+          -File : Tag.h
+          -Directory : Transform
+this.path=./ChaEngine/Source/Game/Component/Transform
+          -File : TransformMaterialProperty.h
+          -File : Transform.cpp
+          -File : Transform.h
+          -File : TransformAnimator.cpp
+          -File : TransformAnimator.h
+          -Directory : UI
+this.path=./ChaEngine/Source/Game/Component/UI
+          -File : UIImage.h
+          -File : UIImageCircle.h
+          -Directory : UIRaycastTarget
+this.path=./ChaEngine/Source/Game/Component/UI/UIRaycastTarget
+            -File : UIRaycastTargetState.h
+            -File : UIRaycastTarget.h
+            -File : UIText.h
+            -Directory : UITransform
+this.path=./ChaEngine/Source/Game/Component/UI/UITransform
+            -File : UITransformMaterial.h
+            -File : UITransform.h
+            -File : UIWorldBinder.h
+            -File : Game.h
+            -Directory : Manager
+this.path=./ChaEngine/Source/Game/Manager
+        -Directory : SessionManager
+this.path=./ChaEngine/Source/Game/Manager/SessionManager
+          -File : InSessionStatus.h
+          -File : SessionManager.cpp
+          -File : SessionManager.h
+          -Directory : Network
+this.path=./ChaEngine/Source/Game/Network
+        -File : ENetSendMode.h
+        -File : ENetTransport.cpp
+        -File : ENetTransport.h
+        -File : INetworkMessage.cpp
+        -File : INetworkMessage.h
+        -File : MessageConverter.cpp
+        -File : MessageConverter.h
+        -File : MessageRegistry.cpp
+        -File : MessageRegistry.h
+        -File : MessageRegistry.inl
+        -File : NetworkReplicationManager.h
+        -File : NetworkSessionManager.cpp
+        -File : NetworkSessionManager.h
+        -File : NetworkSessionManager.inl
+        -Directory : Protocols
+this.path=./ChaEngine/Source/Game/Network/Protocols
+          -File : FinishGame.h
+          -File : JoinOk.h
+          -File : JoinRoom.h
+          -File : LeaveRoom.h
+          -File : LoadedTerrain.h
+          -File : LobbyMembers.h
+          -File : ReadySelf.h
+          -File : ResultInfo.h
+          -File : StartedGame.h
+          -File : StartGame.h
+          -File : UpdatedPlayers.h
+          -File : UpdatePlayer.h
+          -File : ProtocolType.h
+          -Directory : NotepadScene
+this.path=./ChaEngine/Source/Game/NotepadScene
+        -File : NoteCursor.cpp
+        -File : NoteCursor.h
+        -File : NoteCursorVertical.cpp
+        -File : NoteCursorVertical.h
+        -File : NoteFrame.cpp
+        -File : NoteFrame.h
+        -File : NoteInput.cpp
+        -File : NoteInput.h
+        -File : NotepadScene.cpp
+        -File : NotepadScene.h
+        -File : NoteStatus.cpp
+        -File : NoteStatus.h
+        -File : NoteStatusChangedCallback.h
+        -File : NoteText.cpp
+        -File : NoteText.h
+        -Directory : PlayScene
+this.path=./ChaEngine/Source/Game/PlayScene
+        -File : DebugCamera.cpp
+        -File : DebugCamera.h
+        -File : Entity.h
+        -File : IPlayer.h
+        -File : Player.cpp
+        -File : Player.h
+        -Directory : PlayerCamera
+this.path=./ChaEngine/Source/Game/PlayScene/PlayerCamera
+          -File : CameraSpectator.cpp
+          -File : CameraSpectator.h
+          -File : CameraTPS.cpp
+          -File : CameraTPS.h
+          -File : IPlayerCamera.h
+          -File : PlayerCameraCommon.h
+          -File : PlayerCamera.cpp
+          -File : PlayerCamera.h
+          -File : PlayerConfig.cpp
+          -File : PlayerConfig.h
+          -File : PlayerInput.cpp
+          -File : PlayerInput.h
+          -File : PlayerState.h
+          -File : PlayScene.cpp
+          -File : PlayScene.h
+          -File : Stake.cpp
+          -File : Stake.h
+          -Directory : Terrain
+this.path=./ChaEngine/Source/Game/PlayScene/Terrain
+          -File : TerrainCommonResource.h
+          -File : Terrain.cpp
+          -File : Terrain.h
+          -File : TerrainMapChunk.h
+          -File : TerrainMapResolution.h
+          -File : TerrainParts.cpp
+          -File : TerrainParts.h
+          -File : TestAlphaCube.cpp
+          -File : TestAlphaCube.h
+          -Directory : UI
+this.path=./ChaEngine/Source/Game/PlayScene/UI
+          -File : HorizontalGauge.cpp
+          -File : HorizontalGauge.h
+          -Directory : MessageArea
+this.path=./ChaEngine/Source/Game/PlayScene/UI/MessageArea
+            -File : MessageAuthor.cpp
+            -File : MessageAuthor.h
+            -File : MessageText.cpp
+            -File : MessageText.h
+            -File : MessageArea.cpp
+            -File : MessageArea.h
+            -Directory : System
+this.path=./ChaEngine/Source/Game/System
+        -Directory : AbstructInputSystem
+this.path=./ChaEngine/Source/Game/System/AbstructInputSystem
+          -File : IInput.h
+          -File : IPlayerInput.h
+          -File : IUIInput.h
+          -File : NormalPlayerInput.cpp
+          -File : NormalPlayerInput.h
+          -File : NormalUIInput.cpp
+          -File : NormalUIInput.h
+          -File : PadOnlyPlayerInput.cpp
+          -File : PadOnlyPlayerInput.h
+          -File : PadOnlyUIInput.cpp
+          -File : PadOnlyUIInput.h
+          -File : AbstructInputSystem.cpp
+          -File : AbstructInputSystem.h
+          -File : AbstructInputSystem.inl
+          -File : AnimationSystem.cpp
+          -File : AnimationSystem.h
+          -Directory : CameraSystem
+this.path=./ChaEngine/Source/Game/System/CameraSystem
+          -File : CameraMaterialProperty.h
+          -File : CameraSystem.cpp
+          -File : CameraSystem.h
+          -File : ClipboardSystem.cpp
+          -File : ClipboardSystem.h
+          -File : CursorSystem.cpp
+          -File : CursorSystem.h
+          -Directory : DebugSystems
+this.path=./ChaEngine/Source/Game/System/DebugSystems
+          -File : ImGuiRenderingSystem.cpp
+          -File : ImGuiRenderingSystem.h
+          -File : DiscordSystem.cpp
+          -File : DiscordSystem.h
+          -File : EffectSystem.cpp
+          -File : EffectSystem.h
+          -File : IMESystem.cpp
+          -File : IMESystem.h
+          -Directory : InputSystem
+this.path=./ChaEngine/Source/Game/System/InputSystem
+          -File : InputDirectionType.h
+          -File : KeyCode.h
+          -File : MouseCode.h
+          -File : InputSystem.cpp
+          -File : InputSystem.h
+          -Directory : OBBRenderSystem
+this.path=./ChaEngine/Source/Game/System/OBBRenderSystem
+          -File : DebugOBBMaterial.h
+          -File : OBBRenderSystem.cpp
+          -File : OBBRenderSystem.h
+          -File : PadInputSystem.cpp
+          -File : PadInputSystem.h
+          -File : PhysicsSystem.cpp
+          -File : PhysicsSystem.h
+          -Directory : RaycastSystem
+this.path=./ChaEngine/Source/Game/System/RaycastSystem
+          -File : RaycastHitInfo.h
+          -File : RaycastSystem.cpp
+          -File : RaycastSystem.h
+          -File : ShaderCompiler.h
+          -Directory : ShaderTimeSystem
+this.path=./ChaEngine/Source/Game/System/ShaderTimeSystem
+          -File : TimeMaterialProperty.h
+          -File : ShaderTimeSystem.cpp
+          -File : ShaderTimeSystem.h
+          -File : TranslationSystem.cpp
+          -File : TranslationSystem.h
+          -File : UIRaycasterSystem.cpp
+          -File : UIRaycasterSystem.h
+          -Directory : UISystem
+this.path=./ChaEngine/Source/Game/System/UISystem
+          -File : SpriteRendererMaterial.h
+          -File : UISystem.cpp
+          -File : UISystem.h
+          -File : UITranslationSystem.cpp
+          -File : UITranslationSystem.h
+          -File : YzMassSystem.cpp
+          -File : YzMassSystem.h
+          -Directory : Terrain
+this.path=./ChaEngine/Source/Game/Terrain
+        -File : TerrainPlane.cpp
+        -File : TerrainPlane.h
+        -Directory : TestScene
+this.path=./ChaEngine/Source/Game/TestScene
+        -File : LifeChecker.cpp
+        -File : LifeChecker.h
+        -File : SceneTester.cpp
+        -File : SceneTester.h
+        -File : TestScene.cpp
+        -File : TestScene.h
+        -Directory : Utility
+this.path=./ChaEngine/Source/Game/Utility
+        -Directory : Algorithm
+this.path=./ChaEngine/Source/Game/Utility/Algorithm
+          -File : TopologicalSort.cpp
+          -File : TopologicalSort.h
+          -Directory : File
+this.path=./ChaEngine/Source/Game/Utility/File
+          -File : JsonLoader.cpp
+          -File : JsonLoader.h
+          -Directory : Library
+this.path=./ChaEngine/Source/Library
+      -File : Library.h
+      -File : VCUAssert.h
+      -File : VCULog.h
+      -File : VCUWide.h
+      -Directory : pch
+this.path=./ChaEngine/Source/pch
+      -File : pch.cpp
+      -File : pch.h
+      -File : Resource.h
+      -File : targetver.h
+      -File : TheGame.cpp
+      -File : TheGame.h
+      -Directory : x64
+this.path=./ChaEngine/x64
+    -Directory : Debug
+this.path=./ChaEngine/x64/Debug
+      -File : AbstructInputSystem.obj
+      -File : AllSystem.h.obj.dt.d.json
+      -File : AllSystem.h.obj.dt.module.json
+      -File : AllSystem.h.obj.dt.module.json.command
+      -File : AllSystems.obj
+      -File : AnimationSystem.obj
+      -File : Audio.obj
+      -File : AudioManager.obj
+      -File : AudioPlayer.obj
+      -File : BlendStater.obj
+      -File : BootScene.obj
+      -File : BootSceneBackground.obj
+      -File : BootSceneLogo.h.obj.dt.d.json
+      -File : BootSceneLogo.h.obj.dt.module.json
+      -File : BootSceneLogo.h.obj.dt.module.json.command
+      -File : BootSceneLogo.obj
+      -File : Button.h.obj.dt.d.json
+      -File : Button.h.obj.dt.module.json
+      -File : Button.h.obj.dt.module.json.command
+      -File : Button.obj
+      -File : CameraSpectator.obj
+      -File : CameraSystem.obj
+      -File : CameraTPS.obj
+      -File : Canvas.obj
+      -File : ChaEngine.Build.CppClean.log
+      -File : ChaEngine.exe.recipe
+      -File : ChaEngine.iobj
+      -File : ChaEngine.ipdb
+      -File : ChaEngine.log
+      -File : ChaEngine.pch
+      -Directory : ChaEngine.tlog
+this.path=./ChaEngine/x64/Debug/ChaEngine.tlog
+        -File : ChaEngine.lastbuildstate
+        -File : CL.command.1.tlog
+        -File : Cl.items.tlog
+        -File : CL.read.1.tlog
+        -File : CL.write.1.tlog
+        -File : fxc.command.1.tlog
+        -File : link.command.1.tlog
+        -File : link.read.1.tlog
+        -File : link.secondary.1.tlog
+        -File : link.write.1.tlog
+        -File : Microsoft.Build.FXCTask.FXC.read.1.tlog
+        -File : Microsoft.Build.FXCTask.FXC.write.1.tlog
+        -File : rc.command.1.tlog
+        -File : rc.read.1.tlog
+        -File : rc.write.1.tlog
+        -File : ChaEngine.vcxproj.FileListAbsolute.txt
+        -Directory : ChaEngine_MD.tlog
+this.path=./ChaEngine/x64/Debug/ChaEngine_MD.tlog
+        -File : ClipboardSystem.cpp.obj.dt.d.json
+        -File : ClipboardSystem.cpp.obj.dt.module.json
+        -File : ClipboardSystem.cpp.obj.dt.module.json.command
+        -File : ClipboardSystem.h.obj.dt.d.json
+        -File : ClipboardSystem.h.obj.dt.module.json
+        -File : ClipboardSystem.h.obj.dt.module.json.command
+        -File : ClipboardSystem.obj
+        -File : ComInitializer.h.obj.dt.d.json
+        -File : ComInitializer.h.obj.dt.module.json
+        -File : ComInitializer.h.obj.dt.module.json.command
+        -File : ComponentBase.obj
+        -File : ComponentPools.obj
+        -File : ContentChangedCallback.h.obj.dt.d.json
+        -File : ContentChangedCallback.h.obj.dt.module.json
+        -File : ContentChangedCallback.h.obj.dt.module.json.command
+        -File : CursorSystem.obj
+        -File : D2DManager.cpp.obj.dt.d.json
+        -File : D2DManager.cpp.obj.dt.module.json
+        -File : D2DManager.cpp.obj.dt.module.json.command
+        -File : D2DManager.h.obj.dt.d.json
+        -File : D2DManager.h.obj.dt.module.json
+        -File : D2DManager.h.obj.dt.module.json.command
+        -File : D2DManager.obj
+        -File : DebugCamera.obj
+        -File : DependencyResolver.obj
+        -File : Dialog.h.obj.dt.d.json
+        -File : Dialog.h.obj.dt.module.json
+        -File : Dialog.h.obj.dt.module.json.command
+        -File : DiscordSystem.obj
+        -File : Dx11Manager.obj
+        -File : EffectObject.obj
+        -File : EffectPlayer.obj
+        -File : EffectSystem.obj
+        -File : enet.obj
+        -File : ENetTransport.obj
+        -File : EntryPoint.cpp.obj.dt.d.json
+        -File : EntryPoint.cpp.obj.dt.module.json
+        -File : EntryPoint.cpp.obj.dt.module.json.command
+        -File : EntryPoint.obj
+        -File : Font.obj
+        -File : GameLoop.cpp.obj.dt.d.json
+        -File : GameLoop.cpp.obj.dt.module.json
+        -File : GameLoop.cpp.obj.dt.module.json.command
+        -File : GameLoop.h.obj.dt.d.json
+        -File : GameLoop.h.obj.dt.module.json
+        -File : GameLoop.h.obj.dt.module.json.command
+        -File : GameLoop.obj
+        -File : GameManager.cpp.obj.dt.d.json
+        -File : GameManager.cpp.obj.dt.module.json
+        -File : GameManager.cpp.obj.dt.module.json.command
+        -File : GameManager.h.obj.dt.d.json
+        -File : GameManager.h.obj.dt.module.json
+        -File : GameManager.h.obj.dt.module.json.command
+        -File : GameManager.obj
+        -File : GameObject.obj
+        -File : GameObjectCollection.obj
+        -File : GameTimeManager.obj
+        -File : HorizontalGauge.obj
+        -File : Image.obj
+        -File : IMEInput.cpp.obj.dt.d.json
+        -File : IMEInput.cpp.obj.dt.module.json
+        -File : IMEInput.cpp.obj.dt.module.json.command
+        -File : IMEInput.h.obj.dt.d.json
+        -File : IMEInput.h.obj.dt.module.json
+        -File : IMEInput.h.obj.dt.module.json.command
+        -File : IMEInput.obj
+        -File : IMESystem.cpp.obj.dt.d.json
+        -File : IMESystem.cpp.obj.dt.module.json
+        -File : IMESystem.cpp.obj.dt.module.json.command
+        -File : IMESystem.h.obj.dt.d.json
+        -File : IMESystem.h.obj.dt.module.json
+        -File : IMESystem.h.obj.dt.module.json.command
+        -File : IMESystem.obj
+        -File : imgui.cpp.obj.dt.d.json
+        -File : imgui.cpp.obj.dt.module.json
+        -File : imgui.cpp.obj.dt.module.json.command
+        -File : imgui.obj
+        -File : ImGuiManager.cpp.obj.dt.d.json
+        -File : ImGuiManager.cpp.obj.dt.module.json
+        -File : ImGuiManager.cpp.obj.dt.module.json.command
+        -File : ImGuiManager.h.obj.dt.d.json
+        -File : ImGuiManager.h.obj.dt.module.json
+        -File : ImGuiManager.h.obj.dt.module.json.command
+        -File : ImGuiManager.obj
+        -File : ImGuiRenderingSystem.obj
+        -File : imgui_demo.obj
+        -File : imgui_draw.obj
+        -File : imgui_impl_dx11.obj
+        -File : imgui_impl_win32.obj
+        -File : imgui_stdlib.obj
+        -File : imgui_tables.obj
+        -File : imgui_widgets.obj
+        -File : INetworkMessage.obj
+        -File : InputSystem.obj
+        -File : IObject.obj
+        -File : IScene.obj
+        -File : JsonLoader.obj
+        -File : KeyCode.h.obj.dt.d.json
+        -File : KeyCode.h.obj.dt.module.json
+        -File : KeyCode.h.obj.dt.module.json.command
+        -File : LifeChecker.obj
+        -File : LightManager.obj
+        -File : ManagerRegistry.obj
+        -File : Mat4x4.h.obj.dt.d.json
+        -File : Mat4x4.h.obj.dt.module.json
+        -File : Mat4x4.h.obj.dt.module.json.command
+        -File : Material.obj
+        -File : MessageArea.obj
+        -File : MessageAuthor.obj
+        -File : MessageConverter.obj
+        -File : MessageRegistry.obj
+        -File : MessageText.obj
+        -Directory : microsoft
+this.path=./ChaEngine/x64/Debug/microsoft
+        -Directory : STL
+this.path=./ChaEngine/x64/Debug/microsoft/STL
+          -File : Model.obj
+          -File : ModelFbx.obj
+          -File : ModelMaterial.obj
+          -File : NetworkSessionManager.obj
+          -File : NormalPlayerInput.obj
+          -File : NormalUIInput.obj
+          -File : NoteCursor.cpp.obj.dt.d.json
+          -File : NoteCursor.cpp.obj.dt.module.json
+          -File : NoteCursor.cpp.obj.dt.module.json.command
+          -File : NoteCursor.h.obj.dt.d.json
+          -File : NoteCursor.h.obj.dt.module.json
+          -File : NoteCursor.h.obj.dt.module.json.command
+          -File : NoteCursor.obj
+          -File : NoteCursorVertical.cpp.obj.dt.d.json
+          -File : NoteCursorVertical.cpp.obj.dt.module.json
+          -File : NoteCursorVertical.cpp.obj.dt.module.json.command
+          -File : NoteCursorVertical.h.obj.dt.d.json
+          -File : NoteCursorVertical.h.obj.dt.module.json
+          -File : NoteCursorVertical.h.obj.dt.module.json.command
+          -File : NoteCursorVertical.obj
+          -File : NoteFrame.cpp.obj.dt.d.json
+          -File : NoteFrame.cpp.obj.dt.module.json
+          -File : NoteFrame.cpp.obj.dt.module.json.command
+          -File : NoteFrame.h.obj.dt.d.json
+          -File : NoteFrame.h.obj.dt.module.json
+          -File : NoteFrame.h.obj.dt.module.json.command
+          -File : NoteFrame.obj
+          -File : NoteInput.cpp.obj.dt.d.json
+          -File : NoteInput.cpp.obj.dt.module.json
+          -File : NoteInput.cpp.obj.dt.module.json.command
+          -File : NoteInput.h.obj.dt.d.json
+          -File : NoteInput.h.obj.dt.module.json
+          -File : NoteInput.h.obj.dt.module.json.command
+          -File : NoteInput.obj
+          -File : NotepadScene.cpp.obj.dt.d.json
+          -File : NotepadScene.cpp.obj.dt.module.json
+          -File : NotepadScene.cpp.obj.dt.module.json.command
+          -File : NotepadScene.obj
+          -File : NoteStatus.cpp.obj.dt.d.json
+          -File : NoteStatus.cpp.obj.dt.module.json
+          -File : NoteStatus.cpp.obj.dt.module.json.command
+          -File : NoteStatus.h.obj.dt.d.json
+          -File : NoteStatus.h.obj.dt.module.json
+          -File : NoteStatus.h.obj.dt.module.json.command
+          -File : NoteStatus.obj
+          -File : NoteStatusChangedCallback.h.obj.dt.d.json
+          -File : NoteStatusChangedCallback.h.obj.dt.module.json
+          -File : NoteStatusChangedCallback.h.obj.dt.module.json.command
+          -File : NoteText.cpp.obj.dt.d.json
+          -File : NoteText.cpp.obj.dt.module.json
+          -File : NoteText.cpp.obj.dt.module.json.command
+          -File : NoteText.h.obj.dt.d.json
+          -File : NoteText.h.obj.dt.module.json
+          -File : NoteText.h.obj.dt.module.json.command
+          -File : NoteText.obj
+          -File : OBBRenderSystem.obj
+          -File : ObjectBase.obj
+          -File : PadInputSystem.obj
+          -File : PadOnlyPlayerInput.obj
+          -File : PadOnlyUIInput.obj
+          -File : pch.obj
+          -File : PhysicsSystem.obj
+          -File : Player.obj
+          -File : PlayerCamera.obj
+          -File : PlayerConfig.obj
+          -File : PlayerInput.obj
+          -File : PlayScene.obj
+          -File : PreviousComponentFlag.obj
+          -File : PreviousComponentRegister.obj
+          -File : Quaternion.h.obj.dt.d.json
+          -File : Quaternion.h.obj.dt.module.json
+          -File : Quaternion.h.obj.dt.module.json.command
+          -File : RawMouseInputManager.obj
+          -File : RaycastSystem.obj
+          -File : Resource.inl.obj.dt.d.json
+          -File : Resource.inl.obj.dt.module.json
+          -File : Resource.inl.obj.dt.module.json.command
+          -File : Resource.res
+          -File : ResourceManager.h.obj.dt.d.json
+          -File : ResourceManager.h.obj.dt.module.json
+          -File : ResourceManager.h.obj.dt.module.json.command
+          -File : ResourceManager.obj
+          -File : ResourceRegistryBase.obj
+          -File : ResourceTraits.obj
+          -File : SceneBase.obj
+          -File : SceneManager.cpp.obj.dt.d.json
+          -File : SceneManager.cpp.obj.dt.module.json
+          -File : SceneManager.cpp.obj.dt.module.json.command
+          -File : SceneManager.obj
+          -File : SceneTester.obj
+          -File : ScoreManager.obj
+          -File : SessionManager.obj
+          -File : Shader.obj
+          -File : ShaderPro.obj
+          -File : ShaderProBuilder.obj
+          -File : ShaderProStepGeometry.obj
+          -File : ShaderProStepPixel.obj
+          -File : ShaderProStepVertex.obj
+          -File : ShaderTimeSystem.obj
+          -File : Sky.obj
+          -File : SoundManager.obj
+          -File : SpriteRendererMaterial.h.obj.dt.d.json
+          -File : SpriteRendererMaterial.h.obj.dt.module.json
+          -File : SpriteRendererMaterial.h.obj.dt.module.json.command
+          -File : StageLoader.obj
+          -File : Stake.obj
+          -File : Tag.obj
+          -File : Terrain.obj
+          -File : TerrainParts.obj
+          -File : TerrainPlane.obj
+          -File : TestAlphaCube.obj
+          -File : TestScene.obj
+          -File : TextMetricsResult.h.obj.dt.d.json
+          -File : TextMetricsResult.h.obj.dt.module.json
+          -File : TextMetricsResult.h.obj.dt.module.json.command
+          -File : Texture.obj
+          -File : TheGame.obj
+          -File : TopologicalSort.obj
+          -File : Transform.cpp.obj.dt.d.json
+          -File : Transform.cpp.obj.dt.module.json
+          -File : Transform.cpp.obj.dt.module.json.command
+          -File : Transform.h.obj.dt.d.json
+          -File : Transform.h.obj.dt.module.json
+          -File : Transform.h.obj.dt.module.json.command
+          -File : Transform.obj
+          -File : TransformAnimator.obj
+          -File : TranslationSystem.cpp.obj.dt.d.json
+          -File : TranslationSystem.cpp.obj.dt.module.json
+          -File : TranslationSystem.cpp.obj.dt.module.json.command
+          -File : TranslationSystem.h.obj.dt.d.json
+          -File : TranslationSystem.h.obj.dt.module.json
+          -File : TranslationSystem.h.obj.dt.module.json.command
+          -File : TranslationSystem.obj
+          -File : ufbx.obj
+          -File : UIImage.h.obj.dt.d.json
+          -File : UIImage.h.obj.dt.module.json
+          -File : UIImage.h.obj.dt.module.json.command
+          -File : UIManager.cpp.obj.dt.d.json
+          -File : UIManager.cpp.obj.dt.module.json
+          -File : UIManager.cpp.obj.dt.module.json.command
+          -File : UIManager.obj
+          -File : UIRaycasterSystem.cpp.obj.dt.d.json
+          -File : UIRaycasterSystem.cpp.obj.dt.module.json
+          -File : UIRaycasterSystem.cpp.obj.dt.module.json.command
+          -File : UIRaycasterSystem.h.obj.dt.d.json
+          -File : UIRaycasterSystem.h.obj.dt.module.json
+          -File : UIRaycasterSystem.h.obj.dt.module.json.command
+          -File : UIRaycasterSystem.obj
+          -File : UIRaycastTarget.h.obj.dt.d.json
+          -File : UIRaycastTarget.h.obj.dt.module.json
+          -File : UIRaycastTarget.h.obj.dt.module.json.command
+          -File : UISystem.cpp.obj.dt.d.json
+          -File : UISystem.cpp.obj.dt.module.json
+          -File : UISystem.cpp.obj.dt.module.json.command
+          -File : UISystem.h.obj.dt.d.json
+          -File : UISystem.h.obj.dt.module.json
+          -File : UISystem.h.obj.dt.module.json.command
+          -File : UISystem.obj
+          -File : UITransform.h.obj.dt.d.json
+          -File : UITransform.h.obj.dt.module.json
+          -File : UITransform.h.obj.dt.module.json.command
+          -File : UITranslationSystem.obj
+          -File : UTF8.h.obj.dt.d.json
+          -File : UTF8.h.obj.dt.module.json
+          -File : UTF8.h.obj.dt.module.json.command
+          -File : vc145.pdb
+          -File : Vec3T.h.obj.dt.d.json
+          -File : Vec3T.h.obj.dt.module.json
+          -File : Vec3T.h.obj.dt.module.json.command
+          -File : vector.obj.dt.d.json
+          -File : vector.obj.dt.module.json
+          -File : vector.obj.dt.module.json.command
+          -File : View.obj
+          -File : VirtualInputManager.obj
+          -File : WinMessageManager.cpp.obj.dt.d.json
+          -File : WinMessageManager.cpp.obj.dt.module.json
+          -File : WinMessageManager.cpp.obj.dt.module.json.command
+          -File : WinMessageManager.h.obj.dt.d.json
+          -File : WinMessageManager.h.obj.dt.module.json
+          -File : WinMessageManager.h.obj.dt.module.json.command
+          -File : WinMessageManager.obj
+          -File : WinWindowManager.obj
+          -File : xmemory.obj.dt.d.json
+          -File : xmemory.obj.dt.module.json
+          -File : xmemory.obj.dt.module.json.command
+          -File : YzMassSystem.obj
+          -File : README.md
+          -File : test.xml
+          -Directory : x64
+this.path=./x64
+  -Directory : Debug
+this.path=./x64/Debug
+    -File : ChaEngine.exe
+    -File : ChaEngine.pdb
+</Project>

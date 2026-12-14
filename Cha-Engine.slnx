@@ -3,5 +3,8 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Folder Name="/ソリューション項目/">
+    <File Path="README.md" />
+  </Folder>
   <Project Path="ChaEngine/ChaEngine.vcxproj" Id="7a0c2102-db6f-4380-a0a3-46edcc20ab86" />
 </Solution>
