@@ -6,6 +6,7 @@ this.path=./.git
   -File : COMMIT_EDITMSG
   -File : config
   -File : description
+  -File : FETCH_HEAD
   -File : HEAD
   -Directory : hooks
 this.path=./.git/hooks
@@ -44,322 +45,544 @@ this.path=./.git/logs/refs/remotes/origin
           -File : ms-persist.xml
           -Directory : objects
 this.path=./.git/objects
-    -Directory : 00
-this.path=./.git/objects/00
-      -File : 3134f015083fff10f79ab1eabe9bb81f09cd61
-      -File : ea88ef934ba663ae9e9ccd1bc2baa9287ca5c4
+    -Directory : 01
+this.path=./.git/objects/01
+      -File : 6454d563e395a1579a5f3417678bb59e3039b3
       -Directory : 02
 this.path=./.git/objects/02
-      -File : ac3a025ef27f923a8dd99a05894fd7b7738072
-      -Directory : 03
-this.path=./.git/objects/03
-      -File : b125d750c7874a608af230c2b926909bcf2391
-      -File : f37035760f5a227395fb590f4e3befd20f36ad
+      -File : b6864a6ebfebe238d247637351dbcac8bae9ff
+      -Directory : 04
+this.path=./.git/objects/04
+      -File : d4f1765d6eff2de5edf5e83cb8683ec7708530
+      -Directory : 06
+this.path=./.git/objects/06
+      -File : 530cd216fdb61a953ebe9eaace858d5b7a6cdd
+      -File : aa80006e1a9b08b0f1fc259722e50851900c04
+      -File : e44a9e744b27ae4c9aa48dc9a0459672e9113f
+      -Directory : 07
+this.path=./.git/objects/07
+      -File : 1b61ae693389621e7fa4e8548f700fe60c8b16
+      -File : 38e265774e14255eea5ea5ad0a656be818d95a
+      -Directory : 09
+this.path=./.git/objects/09
+      -File : 2ebbf469c02b7a582e64abe7deabce05194000
+      -File : 7d7a27159d5b6a37ca11be44245b3f3efb80d4
+      -Directory : 0b
+this.path=./.git/objects/0b
+      -File : 21673200caceed960ef90fe7a88b9e10f7a22e
+      -File : 738ef6fa661294ac13b1f8e07b9b94cc21540c
+      -File : f25cf60c2c173c04e307f6c7d06d5010776506
+      -Directory : 0d
+this.path=./.git/objects/0d
+      -File : 41faa712c1d051e670d761f051b240b16c2b43
+      -Directory : 0e
+this.path=./.git/objects/0e
+      -File : f2613b14630d3d697b1b50471d63cf5395cd01
       -Directory : 0f
 this.path=./.git/objects/0f
-      -File : 08a055e97746cd16de4b3bf265eadfc4b80c8e
+      -File : 10f8165089c90b96b8d91f30e43618d1668e49
       -Directory : 10
 this.path=./.git/objects/10
-      -File : 208eee93b54d3b668ee841c6ce37cef6949cf9
+      -File : 69dedea8e0bbc59eebe669254967955ec5b4ac
+      -File : 6edaf9a27efc0de13a50ebf9f26074e6d4d7fb
       -Directory : 11
 this.path=./.git/objects/11
-      -File : 91762823fc3e81e6d7227b587a6ab7507e2657
-      -Directory : 12
-this.path=./.git/objects/12
-      -File : 570170a880231963d7cd9adf41916ed0e69765
+      -File : c2de21ca833c403359834cf7cf2d70d1be77d7
+      -File : e6a585e46414dc95ae943adb3f356403fec789
+      -Directory : 13
+this.path=./.git/objects/13
+      -File : ab116f0c46bcee290d4f34e79f22b2085cf94f
+      -Directory : 14
+this.path=./.git/objects/14
+      -File : f8e8ccec9fb513d90dbb144a0a098aef510e7d
       -Directory : 15
 this.path=./.git/objects/15
-      -File : 7e22d011e490f984c0b5208510233dae52431a
-      -Directory : 18
-this.path=./.git/objects/18
-      -File : b50875cc1b89dfd8e4b1d3fed6cd28671866a5
-      -File : ef6798570a4476474f138cf8fe0aa255c62682
+      -File : ea907e593b9bf81855507b887279de22b60179
+      -Directory : 16
+this.path=./.git/objects/16
+      -File : dfbdfda2b761d1ec2ed57266dbdc777349ad25
+      -Directory : 17
+this.path=./.git/objects/17
+      -File : 1c534815e336e62d6a7982b1485abb70331263
+      -Directory : 19
+this.path=./.git/objects/19
+      -File : 6fccc8e968255db03f0ad005647173ca82315e
       -Directory : 1a
 this.path=./.git/objects/1a
-      -File : 10c3bdc778ea76e9036b1cbe6088fc1cce2dd7
-      -Directory : 1c
-this.path=./.git/objects/1c
-      -File : 610e780b9b896c2cabe76c4e67bdcf4f5ada46
-      -Directory : 1e
-this.path=./.git/objects/1e
-      -File : 747357839eccfaa0ec6fdfcc46b69929ed5801
-      -Directory : 23
-this.path=./.git/objects/23
-      -File : 6c2cedcca623c0e6a5817956017e0d22461947
+      -File : 084fe9b57d1aa5085aa8699b083626edd7a9b9
+      -Directory : 1b
+this.path=./.git/objects/1b
+      -File : 2e7cd22a3826be6bb961e3cb38a0018a5e769d
+      -File : ea1bb32f1e35139a5e7eee3d6c0d5d3fb9b8c7
+      -Directory : 1d
+this.path=./.git/objects/1d
+      -File : ea90bb4d4932c519e523794f5d629a5e46ae9d
+      -Directory : 21
+this.path=./.git/objects/21
+      -File : a485913bde20600db26c8ffa5ae1c765caef40
+      -File : d5e34e6fe1281d6b0bd294f744aa37c3f4af4e
+      -Directory : 22
+this.path=./.git/objects/22
+      -File : 19d8e36870cfd5d0ac27a63f46a656489ed576
+      -File : 355cff609db481a87fc54edec3b8768a74afcf
+      -Directory : 25
+this.path=./.git/objects/25
+      -File : 927d8cd6ff62b14ea0e779bc89cbf4ec2f7b9f
+      -Directory : 27
+this.path=./.git/objects/27
+      -File : 987a540d0f770afb93d66879040d2efcc656a9
+      -Directory : 29
+this.path=./.git/objects/29
+      -File : da6965de9a0c70d3e95a19e4263cd2fdb5201e
+      -Directory : 2a
+this.path=./.git/objects/2a
+      -File : 976f9f5d6f4b7382a39bee833d36cc163046d7
+      -Directory : 2c
+this.path=./.git/objects/2c
+      -File : 8a87ff9bf106864aafbaff909946dff956132f
       -Directory : 2f
 this.path=./.git/objects/2f
-      -File : 63840843ca2e49931d4072f44d0d618e920c2d
+      -File : 9ed478a3424859fb3791d80c7341f29fbd974d
+      -Directory : 30
+this.path=./.git/objects/30
+      -File : 7f506913835e332a4f645d5a657819423e431f
       -Directory : 32
 this.path=./.git/objects/32
-      -File : 71de443cc7ad8a1ad7f730f0b6e08e5566507d
-      -File : d520342cc57efdfb217dcf1e32e7c23dd37708
+      -File : 923c6d04d2736821ea1b8691e17e04ecac7918
+      -Directory : 33
+this.path=./.git/objects/33
+      -File : 1bd1f240f61263f126e6a48dd39d81f57622ac
+      -File : c31c4ed401a5755d37c7b7472cdfdeab80e981
+      -File : f73dfa08acb5b56f6b86d00fc8f4fb4e648495
+      -Directory : 34
+this.path=./.git/objects/34
+      -File : 0fdd2ce1eea9ced0b5f2eed1c73bdfefe8f076
       -Directory : 37
 this.path=./.git/objects/37
-      -File : a729949db43cbd4654d08897aad200cb40d938
-      -Directory : 39
-this.path=./.git/objects/39
-      -File : f8a5dba512f06fd825d139e5bcdee64f6adb84
+      -File : cbac30caec62a668bc38629d5cfc760889fac2
       -Directory : 3a
 this.path=./.git/objects/3a
-      -File : 11e4b41ef7d0670b6d47b464512c5c1d0a13e2
-      -File : 7fc0ea66fd89636aacd8c79a4e392ba3aada53
-      -Directory : 3b
-this.path=./.git/objects/3b
-      -File : 692f189106e5c9ab811e9c40a894b1f1fe7f1f
-      -Directory : 3c
-this.path=./.git/objects/3c
-      -File : 3be6ac75e9eebdd552d3a07b07dfc8ea5cad84
-      -File : 757e60f0c8484e817859b8882fd62a339375ad
-      -Directory : 3d
-this.path=./.git/objects/3d
-      -File : a9dcacb63175dd7b13cc8e7f07b0b0395ce88a
+      -File : 26dbb220783275f6b590a4ae79d803724c7712
+      -File : f030155f523e23959dfb428f88242e5edc6898
+      -Directory : 3f
+this.path=./.git/objects/3f
+      -File : 0bf4bd7085ec6aee8bb581d208c6f2efdc9a1c
       -Directory : 40
 this.path=./.git/objects/40
-      -File : 25e9964686bce56f67fab857d80b6d81e7421f
-      -Directory : 42
-this.path=./.git/objects/42
-      -File : e367eb486d6a73af60395fcee749392b09fdf7
-      -Directory : 46
-this.path=./.git/objects/46
-      -File : 3d7312cb1f3164a059b6d0ae1b435735dc45a8
-      -Directory : 4a
-this.path=./.git/objects/4a
-      -File : 927b9dee19aa80c060fc87b2a17e0a0b28a45b
-      -Directory : 4b
-this.path=./.git/objects/4b
-      -File : a3a5efb75f95a5948ef5b03ce37ef19cfb17f5
-      -Directory : 51
-this.path=./.git/objects/51
-      -File : 928ccf295e68f9e4fcd2332512cd09a3d64602
-      -Directory : 52
-this.path=./.git/objects/52
-      -File : 64d5289aaf73852f89c09a70551cd53d9e0aa7
+      -File : 07f50bb2085c964b12dd4ec77f32d555f894b0
+      -File : 8c483fedda9604a6d1b851ddee12e23b78c7db
+      -Directory : 41
+this.path=./.git/objects/41
+      -File : 62164ee8a0c34fa9c3769572ca65dd9e71bdd9
+      -File : 66fd3050c6467171ed8285679ef87278413d9f
+      -Directory : 45
+this.path=./.git/objects/45
+      -File : 4c3e8e0ec3f02273f3d493b146a8696dd974d2
+      -Directory : 47
+this.path=./.git/objects/47
+      -File : 2e42f648946dcd072fd41414addb56ae5ed646
+      -Directory : 48
+this.path=./.git/objects/48
+      -File : 6f09955bc31453291b71f6678026907562b94d
+      -File : b069953be4bda6b0343beca7cbc89be513726e
+      -Directory : 49
+this.path=./.git/objects/49
+      -File : db64d427156b98f7a0752156f163b9257e8a01
+      -Directory : 4e
+this.path=./.git/objects/4e
+      -File : d6f8f8fa6858d577678e855b602dfa27268fbd
+      -File : f7c5b3ce39b192293eb0ad345b05c63a84b991
+      -File : ff6ee1488543d767dae65666da48743d1f4c02
+      -Directory : 4f
+this.path=./.git/objects/4f
+      -File : 42a76b610023120caba17785879ef77912caa8
+      -File : 8e0896485f98bbaf70f08fb0fc57e352d616db
+      -File : e04b7c4c2d6acce4ff8b5dcd5416cdcbfafe18
+      -Directory : 50
+this.path=./.git/objects/50
+      -File : bb71d080e323e2b0ef50b26a8dacf0c9ecb866
       -Directory : 53
 this.path=./.git/objects/53
-      -File : 7f9097a4a4860feb6eecdc174098f50c35d7f0
-      -Directory : 54
-this.path=./.git/objects/54
-      -File : 66c799ac22865984be353005de025a3b3befd9
+      -File : 05fb0ad02dd61da3556e74b49220d5f62e7847
       -Directory : 55
 this.path=./.git/objects/55
-      -File : ee2ff07dceacd9cf4a6d25c9672716c30521bc
-      -Directory : 57
-this.path=./.git/objects/57
-      -File : 1780fd225d4cf8d0fbe264c7ca4ecf044f7850
+      -File : 5ba62b67eb131a2f3e4ca0cba8d7e53374889e
+      -File : cb95d79c0a036f8826f13a807eed515e388265
+      -Directory : 58
+this.path=./.git/objects/58
+      -File : 269ae6177f3b8f8a1518f8178049aa19f3f2fe
+      -Directory : 59
+this.path=./.git/objects/59
+      -File : 45350b9108ac32f541757e1e8ef79729d1372e
+      -File : 563b78fcec0c30363b2aac02596a0aa3ce86f8
+      -File : 80f3dd0dbbbbc7c76632ef3a8c0fced1dff902
+      -File : caf2576ec8e615bcab095483c964bd1cd8fdd2
       -Directory : 5b
 this.path=./.git/objects/5b
-      -File : cd11444b31bd79728c2b7c03066c4378f8a0e4
+      -File : 8c821627c62274897ec407a81b87bbbc877f26
+      -File : ea6c734c8a9b7e7f621d863b0facb78f83a5b4
       -Directory : 5c
 this.path=./.git/objects/5c
-      -File : 46f02573211dcce1dce2f2a8d7584e796bcf21
+      -File : 62383a13f34d070b58895be938ad5d7bc378ad
       -Directory : 5d
 this.path=./.git/objects/5d
-      -File : 1eaff6acc9b40b40cf5bf22003dcc8a2f64459
-      -Directory : 5f
-this.path=./.git/objects/5f
-      -File : ca199e6365382f94757ed7f1dbe9bb46ed2efd
-      -Directory : 60
-this.path=./.git/objects/60
-      -File : 545fd02a2356d29ca4341a837380241e4120c9
-      -File : 82cc69e1338e811e4909ee0a510b58ebb4334d
-      -Directory : 62
-this.path=./.git/objects/62
-      -File : c1f4bea1c13a29f4fc1c2079f146e768f22f2f
+      -File : 66c7a855d0f96bc67999c44d659adf3e436b0f
+      -File : c1ad32f4980ad303fe531e35e4fe0b95929eb2
+      -Directory : 5e
+this.path=./.git/objects/5e
+      -File : 369f5234e5589aab697896ac36d14e9871fdbc
+      -File : 8af836c7335a28e38e04306ab2644bcf4fdc5f
+      -Directory : 61
+this.path=./.git/objects/61
+      -File : 016e18e933327203cecb428a9d7857a6b6f813
+      -Directory : 64
+this.path=./.git/objects/64
+      -File : 01d51d524ed4a7e6ea6792970a36408d5dc1fe
       -Directory : 65
 this.path=./.git/objects/65
-      -File : 3288ac086ebd6e5f09747f134eae41e2184f88
-      -Directory : 66
-this.path=./.git/objects/66
-      -File : 5e6396e8e17635613d006b68ab34628202927b
-      -Directory : 6a
-this.path=./.git/objects/6a
-      -File : a2d9088e16d8e375e9bdae6c756fcfa714fe4f
+      -File : 18a4c004914e51a6621b6ecaa070408a05b356
+      -File : ceec0c3bb1f6aaafb64b84330e9b141c9f0fa6
+      -Directory : 67
+this.path=./.git/objects/67
+      -File : 74cec0983d10ab95e4ba6e6e409a9b27522e3f
+      -Directory : 6b
+this.path=./.git/objects/6b
+      -File : bd09afdc754a90945a336a42d4a3fa69b98e1e
+      -Directory : 6d
+this.path=./.git/objects/6d
+      -File : 150e52528ed06d272705f258e7d71116348493
       -Directory : 6f
 this.path=./.git/objects/6f
-      -File : 24eb702d3da405722bf18f6c6b6b3ba197109f
-      -Directory : 79
-this.path=./.git/objects/79
-      -File : 06e735cf2e4648e46f2780099f973205aff2d8
-      -File : e16b40d6e36c1c338dd7ac05be1a362f3d25df
+      -File : 740e7c3bb37cd195cbccb79630529090396de7
+      -File : b758d6a4fa8f497d0c1d24db3ac6873d5a48a1
+      -Directory : 73
+this.path=./.git/objects/73
+      -File : ffba4ab9c1f3fd9768178eac1891d0c2a77364
+      -Directory : 75
+this.path=./.git/objects/75
+      -File : 322a5298dc4a0e49e3ebbfa5d3c981278cc747
+      -Directory : 76
+this.path=./.git/objects/76
+      -File : 71070b6bcbfbb3c334a844b535e2c8bca6a9dd
+      -File : 7f2d9ac9508d66946ddd0db8ae6f5a205c0ca3
+      -File : fb1195cb987a9845dcc15a3a7f633a9aee8b17
+      -Directory : 77
+this.path=./.git/objects/77
+      -File : 4fc7eb5b3d1898ce50ec0a36a370bf71ea4898
+      -Directory : 78
+this.path=./.git/objects/78
+      -File : af7bf754407947d1c631794feec5e1c7c6ce7a
+      -Directory : 7a
+this.path=./.git/objects/7a
+      -File : 2cbd0d0045d406a6a9728940365e849c653d8a
       -Directory : 7b
 this.path=./.git/objects/7b
-      -File : b734a1fbe3ed966c95c7e1322109a65749400f
+      -File : 740af9271d32c6ad8da89561bec003c0a3952a
+      -Directory : 7c
+this.path=./.git/objects/7c
+      -File : 06dadc0aa56fc8c27f321512023d04bc8a95bb
+      -File : 7b236c11b9d169fc4e7180982a5fa26d50216d
+      -File : 8603250e581e961657cbcf88f319494fe5aba1
+      -Directory : 7d
+this.path=./.git/objects/7d
+      -File : 6d88e34bd729d46732cbf47423ca1a8dcfb83b
       -Directory : 7e
 this.path=./.git/objects/7e
-      -File : c68e5a5eaa1b2f4a7dfa6e2965f205a184cf3a
+      -File : 23d63463b398cbcd6111430eb1512579347c9b
+      -Directory : 7f
+this.path=./.git/objects/7f
+      -File : 8d3501f2700755ca199611ed72350f40c950d6
       -Directory : 81
 this.path=./.git/objects/81
-      -File : b8d7843ed163f988e49ab2cc8bd5a36f6dbafc
+      -File : b47450ca1c60d21fbae913d27d0d061c77a582
+      -File : d3d74d93028ebc82c6f74d77fa4fc005dda9a5
+      -Directory : 82
+this.path=./.git/objects/82
+      -File : cb6ee1ab23eeb2f22404d4259adc236465069d
       -Directory : 83
 this.path=./.git/objects/83
-      -File : d523744cc7cf7ac111f0d6a4763c932d48b090
-      -File : e424b89d2298af989db7e196cdc9e93dd6d0ef
-      -Directory : 84
-this.path=./.git/objects/84
-      -File : 6a44c20ee711138755b533c7c7606ace7e5c2b
-      -File : ff4b4308b921e13fbd130a0dad39e3b3c4dc2d
+      -File : 6d32e57b2eebb4a5156ac33fbbb8bc121b071a
+      -File : ba07a0bd34c85d3a8c4dedfa184b97180e4e4d
+      -File : d1759b6b1dab5ffc99b679628cb59bcce8f91a
+      -File : e022f3f56d798c50d27687824b2a0dadcfb921
+      -Directory : 85
+this.path=./.git/objects/85
+      -File : 35d61359130b5da5c646382fc2186a37968174
       -Directory : 87
 this.path=./.git/objects/87
-      -File : ddaf77a2afcca8f8d27d3266e1b976163a9fda
-      -Directory : 88
-this.path=./.git/objects/88
-      -File : 082bac8c2f91c7a2f6a9f67cd1ffe8de3ca410
+      -File : 291aead957405c37105f71d1803e14bc67c579
+      -File : 2b10b31993890246f3aedae449c5ce50702c36
+      -Directory : 89
+this.path=./.git/objects/89
+      -File : 379b748877314da4785b5667f8129b45d8f83c
       -Directory : 8b
 this.path=./.git/objects/8b
-      -File : 0bdf56a3b10fa27f7da84bc785d262f979c055
-      -Directory : 8d
-this.path=./.git/objects/8d
-      -File : 65f0b93a3b0fc0efb7b9e69cbbda1374381516
+      -File : 4e0789acead5e79f886a65a7be5b5d86c763e4
       -Directory : 8f
 this.path=./.git/objects/8f
-      -File : 36c2d48b264ac6835e6d1ea5f440b380842e8d
-      -Directory : 91
-this.path=./.git/objects/91
-      -File : 3af8b76986cc8a1076555f1363f3d8d77509b5
-      -File : fb41b67958afa5954f3ab68173077cb408fa7c
+      -File : 6ff50f899c89c92067170136fb55610fab56c9
+      -Directory : 90
+this.path=./.git/objects/90
+      -File : 1fe6beb83f1fa410d39c8a0b824e4f7b769171
+      -File : 57255cf4b18a38f29935385b5c05c297e09132
+      -Directory : 93
+this.path=./.git/objects/93
+      -File : 4da0abf4bf1b39e80e1d7a5a750dd21079a3fe
+      -File : 8adf7f8c2812b4e947e284b6a3c38131faa79d
+      -File : 8b560b8e5fe4414f9ffe64491671a8bab7f279
       -Directory : 94
 this.path=./.git/objects/94
-      -File : 5c400736a71805c8ca0a5d7798c690509804de
+      -File : 7fa88ebb2de2a40b80d583d9ae74a7170e58ad
       -Directory : 95
 this.path=./.git/objects/95
-      -File : 42993ad95ca59e6095e5545eb0d2e49dd6c784
+      -File : c581b45c3266d33f220be82cd312dbcd5a19e1
       -Directory : 96
 this.path=./.git/objects/96
-      -File : 88f3f122f6cb727576ea49cdbc842071551713
+      -File : fea8b2bc3118d7ecc4f68ad6721d425e1ee208
       -Directory : 97
 this.path=./.git/objects/97
-      -File : f747f32d6095ef7dda2b5075735956f8bb6016
-      -Directory : 99
-this.path=./.git/objects/99
-      -File : 226116a5dc8cef318ce6bcc1b5c2531a49252c
+      -File : 173cd09e09dcc115410591b06f25307feee056
+      -File : a07ccd318d78b7fa49cb60a5b9c0023747d1c9
+      -Directory : 98
+this.path=./.git/objects/98
+      -File : 1aa50e77fb411e6ae7b692e337d4553b6705b0
       -Directory : 9a
 this.path=./.git/objects/9a
-      -File : 999cce1a257b85ac8fc10bf84e23573e31ac29
+      -File : 1919a3d3ea2602ddb0cd1745fd50e48c48a70e
+      -Directory : 9c
+this.path=./.git/objects/9c
+      -File : 2ca883272bb5c1cba554ce4e4b34e63a240c61
+      -File : a04e17b8fd2f91dab5247697b60d8ddae731a9
+      -File : dc2ae340d7c3d856a38d136fd7a1b4d5a6d1b6
       -Directory : 9d
 this.path=./.git/objects/9d
-      -File : 8655c77373df6edf8fab9df1b61604dd433939
+      -File : 1b1fc11906d7ddee22a13e1245cb5cf9180da1
+      -File : 652e842c05dc38bf81c5c02456daecae9a2afa
       -Directory : 9e
 this.path=./.git/objects/9e
-      -File : fb253d4c6a5fa156136ace4bdce5394e53555c
-      -Directory : a2
-this.path=./.git/objects/a2
-      -File : b8deef24640d6f134a9be3cc865e41c6b32b1e
+      -File : 27302f2f86f52cb24b52ac7a9099eba2188aff
+      -Directory : a0
+this.path=./.git/objects/a0
+      -File : 2aa0b1d94e24c9d02a51cd320ac52f831c5ec6
+      -File : 5f42296090226801e5b5a0b103a6c65495456e
+      -File : 9cf5648218cd582885b8a5793ea36fec09ca81
+      -Directory : a3
+this.path=./.git/objects/a3
+      -File : 6f8d91eadddd23cdefeef0d3eeb961ad4413af
+      -Directory : a4
+this.path=./.git/objects/a4
+      -File : 0257bfe2ef3be067595cb8aa7ec98801c39a04
+      -File : 96936e5984d15ae31c2b402851b6ec10932bb1
       -Directory : a5
 this.path=./.git/objects/a5
-      -File : deae6e0203846fff2b7ba1fa7f00676b57c419
+      -File : 17f000db8335113fa9df9f934cae040ce244b7
+      -Directory : a6
+this.path=./.git/objects/a6
+      -File : 31ae40f066076e41f2f655ffd2891b41ca3772
+      -File : b61bf3103184ba22fe0df39996557e4116ca04
       -Directory : a9
 this.path=./.git/objects/a9
-      -File : 0702774b128b6f856425a84b312b45eab065c4
-      -File : 4e9866a7ea00718a70664657f8b8d67c4e183b
-      -File : 62378d86491604023f9f4a0d0f224477d38d13
-      -Directory : ae
-this.path=./.git/objects/ae
-      -File : 17400342c25ca7eabb5770d6b7510571762863
+      -File : cd6d3ba8d7fdcc5543465672489b84b663e08b
+      -Directory : ab
+this.path=./.git/objects/ab
+      -File : a4e92cf9fd2e0fb982783ca5ba4224e613fa1a
+      -Directory : ac
+this.path=./.git/objects/ac
+      -File : 3441b9e1ab4dc65a596078d87dfedbf1c0edae
+      -Directory : af
+this.path=./.git/objects/af
+      -File : e51b5a69ac0b3a5a0a16543ac90811ef660515
+      -Directory : b1
+this.path=./.git/objects/b1
+      -File : f6e6aa6f81fae918874bf823ddba235425e2a0
       -Directory : b3
 this.path=./.git/objects/b3
-      -File : 093a2f34fecae1736776f4da402c64ccc5a7bc
+      -File : 4f081f2ea024f16422f65b0f5af165f94c8632
       -Directory : b4
 this.path=./.git/objects/b4
-      -File : 686409f0d767daa493a4ff462a5382de778053
-      -Directory : b7
-this.path=./.git/objects/b7
-      -File : a9cc9094027fe24fb658094012d4ebe12f361f
+      -File : 1e31d81687e4022d664b36be7caf113253de19
+      -File : 632f099d0c1a280e94460bd1508df8919c4db7
+      -Directory : b5
+this.path=./.git/objects/b5
+      -File : d66761583f4d4b7e344f8c5ddba31d0b58694a
+      -File : e6da19252473803d11f0207d1f3c3923f88215
+      -Directory : b6
+this.path=./.git/objects/b6
+      -File : 2ddfadd1ebcdc85a39210be245d39e78b07ecd
+      -File : 8b317737cf4504a6bac10c4a032a6673a7912c
       -Directory : b9
 this.path=./.git/objects/b9
-      -File : 09013ffd617f3414763424df856d35001ccc03
+      -File : a8687d39ed8af9f14ec1b2aaa11b19e608089e
+      -Directory : bb
+this.path=./.git/objects/bb
+      -File : 93f0d0ecd5633411ade71c1bae19340378e9d7
       -Directory : bc
 this.path=./.git/objects/bc
-      -File : 3dc7b96fb40e9e00f85c338c298d01f8e277a8
-      -File : eebfa10c230c4181cb437d899508e2e10cfae0
+      -File : 3ab18a01cb32bd4b300030ad74c7c651d64a45
+      -File : c748f3f3a4eab34df032077086d1787434e703
       -Directory : bd
 this.path=./.git/objects/bd
-      -File : f847f316a2c54bb911ee68f241efe719f10783
-      -Directory : be
-this.path=./.git/objects/be
-      -File : b7e692f77e7a272c80c4d12ac5f15f3d14fac1
-      -File : e0f814bf25c905232c7f58a2ab7564c906aa77
+      -File : 259851a2956063ca382a2025b9608d603f9f6e
+      -Directory : bf
+this.path=./.git/objects/bf
+      -File : 0779c6fd195edf1fa109b5f7ef9b460740be9d
+      -File : 60d2f4b2fee682df7012a275e6f2ddb11482f8
       -Directory : c0
 this.path=./.git/objects/c0
-      -File : d2a4f26d0103c6beb2b7655a07266bb490b046
-      -Directory : c1
-this.path=./.git/objects/c1
-      -File : 3404951e37aec7907686bd87d5abe07b501d1f
+      -File : c95b48e89fb3abec5d7fc609278edf80aef76b
       -Directory : c2
 this.path=./.git/objects/c2
-      -File : a5f9a03c70fb6e823bdbaa06e2cde47bfa06f5
-      -Directory : c7
-this.path=./.git/objects/c7
-      -File : 048bb501fe1faa34c0daee48aebb2893c8fdb0
+      -File : 9f964dcd86fa843f93752e8c545b0abe040cb5
+      -Directory : c3
+this.path=./.git/objects/c3
+      -File : 723d10493373877c44e8c6a0d2977f54d551a0
+      -Directory : c5
+this.path=./.git/objects/c5
+      -File : aafa3729c51c3e1dcfd81aaa9cff26349fbbf8
       -Directory : c9
 this.path=./.git/objects/c9
-      -File : ae11b954b660cda87c1e6437a5d617273addda
+      -File : 048b08a014358ff51aa66c457f2f3e4d8d66ea
       -Directory : ca
 this.path=./.git/objects/ca
-      -File : 070263d173ee57fe8444a1edcb25831c2be583
+      -File : b98a14a0367be5128c223b4462298decc82139
       -Directory : cb
 this.path=./.git/objects/cb
-      -File : 10e10da940c16ce1ede10652b8e76082178702
+      -File : 43e8d9ea1a7e2623d9e19b23802284eb9ba751
+      -Directory : cc
+this.path=./.git/objects/cc
+      -File : 77508421cccbe3fc5c85aa98dc9f3da282b68a
       -Directory : cd
 this.path=./.git/objects/cd
-      -File : dbc29cbc55e1b67266b9671d16165377d6ef27
-      -File : f84e1c2f3508e40ee85747db430bed7be910f9
+      -File : fafa686d8cfb3b402c9a55d38b2b048b34fe20
+      -Directory : ce
+this.path=./.git/objects/ce
+      -File : 1b978ec82f7b4cee58475531130d4af6cd00ba
       -Directory : d0
 this.path=./.git/objects/d0
-      -File : 3683afcc97cb057b030517d4a143e88fa65b2f
-      -File : 606cbcc1c32adf0ffb3ddfdd0422112d7ad560
-      -File : e0627caf6fd26782a73408ebe3433b5742f2cc
-      -Directory : d2
-this.path=./.git/objects/d2
-      -File : 45bf26ff9d5e1add87c602b22e3086fd91e900
+      -File : 7748bea12ddf554e36505ff5cbfc8072dc43b7
+      -Directory : d1
+this.path=./.git/objects/d1
+      -File : a3295b1d11cf07bd4fed40e394b79c91367a18
+      -Directory : d4
+this.path=./.git/objects/d4
+      -File : 166b4f70f32c9e971254f679ad296c0f60c0f7
+      -Directory : d5
+this.path=./.git/objects/d5
+      -File : 0aac41420a2433997e96531c5f1ea357f67fa8
+      -Directory : d6
+this.path=./.git/objects/d6
+      -File : 6dd262d53195796ef949e5412bd02edd73b844
       -Directory : d7
 this.path=./.git/objects/d7
-      -File : 22bf8f504ca59fd3dc06712d9bf39c8f89f821
-      -Directory : d9
-this.path=./.git/objects/d9
-      -File : f4133062dd379331ea8e7b590a8627ba4f0d60
+      -File : 852e8c0278b62aca18c8d3ba7481cfb50fa241
+      -File : ddd59301bedec937b8a26a23fde4311501126d
+      -Directory : d8
+this.path=./.git/objects/d8
+      -File : 222c6040e521830b3e2986ff8b562be7fbb544
       -Directory : da
 this.path=./.git/objects/da
-      -File : 822219c2ea9098582b79bd371b8428692914c0
-      -File : b194bad9465e7c037811a0bae2598c1607ec12
-      -File : d95743d083376f8ed7a41f90323a65b8bebf29
+      -File : 603a96be217c7a8ca2542b351a5a95d3c30c78
       -Directory : db
 this.path=./.git/objects/db
-      -File : 36ad33eb02fb02cee90afb792f9218646c2f68
-      -File : 637561f2d20d8c3915efb22f79b472272e582c
+      -File : b17b8d6db34a66c4b3e5a1f368023ea5725eca
+      -File : f7226347134f4229aab188b4c5f6711c89cf11
+      -Directory : df
+this.path=./.git/objects/df
+      -File : 1082e3c32ed8072e2f57a6a0db4811e1b9af46
+      -Directory : e0
+this.path=./.git/objects/e0
+      -File : 28b128103a124c859d68b4d50fec6b2272521c
+      -Directory : e3
+this.path=./.git/objects/e3
+      -File : a4f1d9b0924eefec2c1d9e02e2339f10a3b686
+      -File : dfb8a9c5564e3a8d122eec81c0d4f04bc8b9e6
       -Directory : e4
 this.path=./.git/objects/e4
-      -File : 94ac739b48849bdf762b2d7fc0d4f968dd2ffc
+      -File : 43baeb76d8a21f454d1ce2329afeb1d27169ee
+      -Directory : e5
+this.path=./.git/objects/e5
+      -File : 5f73d4c6cd9554f9b4f01e99f3bf53aa6d456d
+      -File : ab6d5d57212851c80b9c9b08528f2ff3aaef2f
       -Directory : e6
 this.path=./.git/objects/e6
-      -File : a66cfbd70526a70836f394523142536058bf4a
+      -File : ac28f7c3c8a178d93e20116f6be380d1cf27b3
       -Directory : e8
 this.path=./.git/objects/e8
-      -File : 4b631c5c02f9d6f19118cf4b3f80789335eba6
-      -Directory : e9
-this.path=./.git/objects/e9
-      -File : def10319bcda01ef45d5b5e80b3d61920b8b69
-      -Directory : ee
-this.path=./.git/objects/ee
-      -File : 39fa32d91f8b797b7aff39c5c68ce96852970e
+      -File : 67bc44e8d38cff04b90309ffa670245554a91a
+      -File : 876d16113bc9b00b3e1fbe7f2c4513ea5bd4c0
+      -Directory : ea
+this.path=./.git/objects/ea
+      -File : fce3502aefe3f5dbb8239cc2634a21a31c5743
+      -Directory : eb
+this.path=./.git/objects/eb
+      -File : 7d9d3943f69b78fca14831dfebc27aba0cdb2c
+      -File : fd5a2c607da6e32a04e0e28c1997039501e87d
+      -Directory : ed
+this.path=./.git/objects/ed
+      -File : cac2155ff167a37cad400b8a1455cf18d75e01
+      -Directory : f0
+this.path=./.git/objects/f0
+      -File : 01a2c45e2f813c3f5b1577cb7c91c6b2019511
+      -File : 16476d9869dbf9b8fbf2563aeb364b2c362ad3
       -Directory : f1
 this.path=./.git/objects/f1
-      -File : e26ba4453a2848cb18d8bdf52352572bb0b8d4
+      -File : 3052c8c522f73a75eb2048910e2ed62a0c49b3
+      -File : 67204efcda6d5086725413847f3f0c25ce71f6
+      -Directory : f2
+this.path=./.git/objects/f2
+      -File : 4543ed759840bf978219c120a3b24e27d549e5
+      -File : c67df3ada03e99bfb7118efef9b63dac66b272
+      -Directory : f4
+this.path=./.git/objects/f4
+      -File : 74b8e967fdeb8dc6022f47c54f7be8308ea4e7
+      -Directory : f5
+this.path=./.git/objects/f5
+      -File : 5b7024bfcb2aec4266bcea25e94f97eb0ef729
+      -File : 8046d7121c6caca3c1fb5d277dce990d27c8b6
+      -File : a3ac2e01be7efd8a9f3c96864685305b0d2742
+      -Directory : f6
+this.path=./.git/objects/f6
+      -File : 5eae9f6b7a1ccb12b5be6337b61b466f506896
+      -Directory : f7
+this.path=./.git/objects/f7
+      -File : 987ab101b1da1a74bd2154a37b582ef5392442
+      -Directory : f8
+this.path=./.git/objects/f8
+      -File : b4d7bdc3b8c1c62369ba365ac64b8e28506ea9
+      -File : f2021b0a3fd15dbaf90f5068fb5fc45ae6a74a
       -Directory : f9
 this.path=./.git/objects/f9
-      -File : 92a4cc870bf14180ffbd19dc42352ae227c5c1
+      -File : 61a0e4ee6bce76b994930182a08ebeba9ff498
+      -File : f6b03be8dc6334f5af91772b5539dc41178d36
+      -Directory : fa
+this.path=./.git/objects/fa
+      -File : 27ccff7426eaa7edc0333a06b6dcf990d3827f
+      -Directory : fc
+this.path=./.git/objects/fc
+      -File : 18b06c99b660f87ee2340902592b763673bedb
+      -File : 7089fc1548b6b5308afa74b710077cb68c1a7b
+      -File : ab40f3446c720e5ecb5695c305e6723fc49c92
       -Directory : fd
 this.path=./.git/objects/fd
-      -File : e07842caea4f2f6717ac42add824ff436dfda5
+      -File : f542c5f4e989b9c1d2e72055fae02d045fb6c3
       -Directory : fe
 this.path=./.git/objects/fe
-      -File : 1f413ccb02131db15345b412a8e8a8f6cbae67
+      -File : d12c801fa7f102c471a6013a8a5dcab0139149
+      -Directory : ff
+this.path=./.git/objects/ff
+      -File : 4c3744b1f8a753e541de5b6090bce8d0831cdc
+      -File : 4e750b25bf6ef92f1291a835a2b779ed23a5af
       -Directory : info
 this.path=./.git/objects/info
       -Directory : pack
 this.path=./.git/objects/pack
-      -File : pack-a3ccf4df3e038a1ed73f01434815b23c73c926d8.idx
-      -File : pack-a3ccf4df3e038a1ed73f01434815b23c73c926d8.pack
-      -File : pack-a3ccf4df3e038a1ed73f01434815b23c73c926d8.rev
+      -File : pack-1d593ddd423b850f27dde21be44e4831652f5fcb.idx
+      -File : pack-1d593ddd423b850f27dde21be44e4831652f5fcb.pack
+      -File : pack-1d593ddd423b850f27dde21be44e4831652f5fcb.rev
+      -File : pack-829b285dd4224c7681e512608d5fe279aedbfc48.idx
+      -File : pack-829b285dd4224c7681e512608d5fe279aedbfc48.pack
+      -File : pack-829b285dd4224c7681e512608d5fe279aedbfc48.rev
+      -File : ORIG_HEAD
       -File : packed-refs
       -Directory : refs
 this.path=./.git/refs
@@ -380,32 +603,28 @@ this.path=./.git/refs/tags
 this.path=./.vs
   -Directory : Cha-Engine
 this.path=./.vs/Cha-Engine
-    -Directory : CopilotIndices
-this.path=./.vs/Cha-Engine/CopilotIndices
-      -Directory : 18.13.1094.46751
-this.path=./.vs/Cha-Engine/CopilotIndices/18.13.1094.46751
-        -File : SemanticSymbols.db
-        -Directory : FileContentIndex
-this.path=./.vs/Cha-Engine/FileContentIndex
-      -File : 28adf0bd-00e2-45bb-b7a2-e34dc8530891.vsidx
-      -Directory : v18
+    -Directory : v18
 this.path=./.vs/Cha-Engine/v18
-      -File : .wsuo
-      -File : Browse.VC.db
-      -File : DocumentLayout.json
       -File : workspaceFileList.bin
       -Directory : Cha-Engine.slnx
 this.path=./.vs/Cha-Engine.slnx
-    -Directory : FileContentIndex
+    -Directory : copilot-chat
+this.path=./.vs/Cha-Engine.slnx/copilot-chat
+      -Directory : 573f900c
+this.path=./.vs/Cha-Engine.slnx/copilot-chat/573f900c
+        -Directory : sessions
+this.path=./.vs/Cha-Engine.slnx/copilot-chat/573f900c/sessions
+          -Directory : FileContentIndex
 this.path=./.vs/Cha-Engine.slnx/FileContentIndex
-      -File : 188deb3a-2c0a-4921-b998-b63937418ded.vsidx
-      -File : 793e4448-34ab-43b4-8f91-30e4123bf06f.vsidx
-      -File : 8e69cbef-18a4-4867-ab35-3f45ae490c94.vsidx
-      -File : c33f5852-7d6f-45e5-abd2-4f7f630f7d91.vsidx
-      -File : d252b871-e494-4924-8ada-0c015dd6065e.vsidx
+      -File : 54b17c4d-e97a-4849-bcd2-aa4facadc9df.vsidx
+      -File : 62a27b13-23b3-498f-a24b-653ba2d6208c.vsidx
+      -File : 6cf92160-01b5-4c16-a352-541e097a16d5.vsidx
+      -File : 94cdfab3-eaef-4775-a28e-260cc240f728.vsidx
+      -File : ac42c52b-e7b9-489e-82d4-c165eafe0c3e.vsidx
       -Directory : v18
 this.path=./.vs/Cha-Engine.slnx/v18
       -File : .suo
+      -File : .wsuo
       -File : Browse.VC.db
       -File : Browse.VC.db-shm
       -File : Browse.VC.db-wal
@@ -413,28 +632,26 @@ this.path=./.vs/Cha-Engine.slnx/v18
       -File : DocumentLayout.backup.json
       -File : DocumentLayout.json
       -File : fileList.bin
+      -File : HierarchyCache.v1.txt
       -Directory : ipch
 this.path=./.vs/Cha-Engine.slnx/v18/ipch
+        -File : 79e5d72cbcd90a52.ipch
         -Directory : AutoPCH
 this.path=./.vs/Cha-Engine.slnx/v18/ipch/AutoPCH
-          -Directory : 4b04c581cd01bf64
-this.path=./.vs/Cha-Engine.slnx/v18/ipch/AutoPCH/4b04c581cd01bf64
+          -Directory : 3395b4998cc7647d
+this.path=./.vs/Cha-Engine.slnx/v18/ipch/AutoPCH/3395b4998cc7647d
             -File : IMGUI.ipch
-            -Directory : 6e6f146d1b1ae05c
-this.path=./.vs/Cha-Engine.slnx/v18/ipch/AutoPCH/6e6f146d1b1ae05c
-            -File : IMGUI_DEMO.ipch
-            -File : c79125e5393f5d63.ipch
-            -Directory : SymbolIndex
-this.path=./.vs/Cha-Engine.slnx/v18/ipch/SymbolIndex
-          -File : c79125e5393f5d63.ipch
-          -File : Solution.VC.db
-          -File : Solution.VC.db-shm
-          -File : Solution.VC.db-wal
-          -File : ProjectSettings.json
-          -File : slnx.sqlite
-          -File : VSWorkspaceState.json
-          -File : Cha-Engine.slnx
-          -Directory : ChaEngine
+            -Directory : b42c9e73d9f88ab6
+this.path=./.vs/Cha-Engine.slnx/v18/ipch/AutoPCH/b42c9e73d9f88ab6
+            -File : IMGUI_DRAW.ipch
+            -Directory : e16632861685d51f
+this.path=./.vs/Cha-Engine.slnx/v18/ipch/AutoPCH/e16632861685d51f
+            -File : IMGUI_WIDGETS.ipch
+            -File : ProjectSettings.json
+            -File : slnx.sqlite
+            -File : VSWorkspaceState.json
+            -File : Cha-Engine.slnx
+            -Directory : ChaEngine
 this.path=./ChaEngine
   -File : .editorconfig
   -File : .gitignore
@@ -1189,9 +1406,6 @@ this.path=./ChaEngine/x64
     -Directory : Debug
 this.path=./ChaEngine/x64/Debug
       -File : AbstructInputSystem.obj
-      -File : AllSystem.h.obj.dt.d.json
-      -File : AllSystem.h.obj.dt.module.json
-      -File : AllSystem.h.obj.dt.module.json.command
       -File : AllSystems.obj
       -File : AnimationSystem.obj
       -File : Audio.obj
@@ -1200,19 +1414,12 @@ this.path=./ChaEngine/x64/Debug
       -File : BlendStater.obj
       -File : BootScene.obj
       -File : BootSceneBackground.obj
-      -File : BootSceneLogo.h.obj.dt.d.json
-      -File : BootSceneLogo.h.obj.dt.module.json
-      -File : BootSceneLogo.h.obj.dt.module.json.command
       -File : BootSceneLogo.obj
-      -File : Button.h.obj.dt.d.json
-      -File : Button.h.obj.dt.module.json
-      -File : Button.h.obj.dt.module.json.command
       -File : Button.obj
       -File : CameraSpectator.obj
       -File : CameraSystem.obj
       -File : CameraTPS.obj
       -File : Canvas.obj
-      -File : ChaEngine.Build.CppClean.log
       -File : ChaEngine.exe.recipe
       -File : ChaEngine.iobj
       -File : ChaEngine.ipdb
@@ -1235,37 +1442,14 @@ this.path=./ChaEngine/x64/Debug/ChaEngine.tlog
         -File : rc.command.1.tlog
         -File : rc.read.1.tlog
         -File : rc.write.1.tlog
-        -File : ChaEngine.vcxproj.FileListAbsolute.txt
         -Directory : ChaEngine_MD.tlog
 this.path=./ChaEngine/x64/Debug/ChaEngine_MD.tlog
-        -File : ClipboardSystem.cpp.obj.dt.d.json
-        -File : ClipboardSystem.cpp.obj.dt.module.json
-        -File : ClipboardSystem.cpp.obj.dt.module.json.command
-        -File : ClipboardSystem.h.obj.dt.d.json
-        -File : ClipboardSystem.h.obj.dt.module.json
-        -File : ClipboardSystem.h.obj.dt.module.json.command
-        -File : ClipboardSystem.obj
-        -File : ComInitializer.h.obj.dt.d.json
-        -File : ComInitializer.h.obj.dt.module.json
-        -File : ComInitializer.h.obj.dt.module.json.command
         -File : ComponentBase.obj
         -File : ComponentPools.obj
-        -File : ContentChangedCallback.h.obj.dt.d.json
-        -File : ContentChangedCallback.h.obj.dt.module.json
-        -File : ContentChangedCallback.h.obj.dt.module.json.command
         -File : CursorSystem.obj
-        -File : D2DManager.cpp.obj.dt.d.json
-        -File : D2DManager.cpp.obj.dt.module.json
-        -File : D2DManager.cpp.obj.dt.module.json.command
-        -File : D2DManager.h.obj.dt.d.json
-        -File : D2DManager.h.obj.dt.module.json
-        -File : D2DManager.h.obj.dt.module.json.command
         -File : D2DManager.obj
         -File : DebugCamera.obj
         -File : DependencyResolver.obj
-        -File : Dialog.h.obj.dt.d.json
-        -File : Dialog.h.obj.dt.module.json
-        -File : Dialog.h.obj.dt.module.json.command
         -File : DiscordSystem.obj
         -File : Dx11Manager.obj
         -File : EffectObject.obj
@@ -1273,54 +1457,17 @@ this.path=./ChaEngine/x64/Debug/ChaEngine_MD.tlog
         -File : EffectSystem.obj
         -File : enet.obj
         -File : ENetTransport.obj
-        -File : EntryPoint.cpp.obj.dt.d.json
-        -File : EntryPoint.cpp.obj.dt.module.json
-        -File : EntryPoint.cpp.obj.dt.module.json.command
         -File : EntryPoint.obj
         -File : Font.obj
-        -File : GameLoop.cpp.obj.dt.d.json
-        -File : GameLoop.cpp.obj.dt.module.json
-        -File : GameLoop.cpp.obj.dt.module.json.command
-        -File : GameLoop.h.obj.dt.d.json
-        -File : GameLoop.h.obj.dt.module.json
-        -File : GameLoop.h.obj.dt.module.json.command
         -File : GameLoop.obj
-        -File : GameManager.cpp.obj.dt.d.json
-        -File : GameManager.cpp.obj.dt.module.json
-        -File : GameManager.cpp.obj.dt.module.json.command
-        -File : GameManager.h.obj.dt.d.json
-        -File : GameManager.h.obj.dt.module.json
-        -File : GameManager.h.obj.dt.module.json.command
         -File : GameManager.obj
         -File : GameObject.obj
         -File : GameObjectCollection.obj
         -File : GameTimeManager.obj
         -File : HorizontalGauge.obj
         -File : Image.obj
-        -File : IMEInput.cpp.obj.dt.d.json
-        -File : IMEInput.cpp.obj.dt.module.json
-        -File : IMEInput.cpp.obj.dt.module.json.command
-        -File : IMEInput.h.obj.dt.d.json
-        -File : IMEInput.h.obj.dt.module.json
-        -File : IMEInput.h.obj.dt.module.json.command
-        -File : IMEInput.obj
-        -File : IMESystem.cpp.obj.dt.d.json
-        -File : IMESystem.cpp.obj.dt.module.json
-        -File : IMESystem.cpp.obj.dt.module.json.command
-        -File : IMESystem.h.obj.dt.d.json
-        -File : IMESystem.h.obj.dt.module.json
-        -File : IMESystem.h.obj.dt.module.json.command
         -File : IMESystem.obj
-        -File : imgui.cpp.obj.dt.d.json
-        -File : imgui.cpp.obj.dt.module.json
-        -File : imgui.cpp.obj.dt.module.json.command
         -File : imgui.obj
-        -File : ImGuiManager.cpp.obj.dt.d.json
-        -File : ImGuiManager.cpp.obj.dt.module.json
-        -File : ImGuiManager.cpp.obj.dt.module.json.command
-        -File : ImGuiManager.h.obj.dt.d.json
-        -File : ImGuiManager.h.obj.dt.module.json
-        -File : ImGuiManager.h.obj.dt.module.json.command
         -File : ImGuiManager.obj
         -File : ImGuiRenderingSystem.obj
         -File : imgui_demo.obj
@@ -1335,15 +1482,9 @@ this.path=./ChaEngine/x64/Debug/ChaEngine_MD.tlog
         -File : IObject.obj
         -File : IScene.obj
         -File : JsonLoader.obj
-        -File : KeyCode.h.obj.dt.d.json
-        -File : KeyCode.h.obj.dt.module.json
-        -File : KeyCode.h.obj.dt.module.json.command
         -File : LifeChecker.obj
         -File : LightManager.obj
         -File : ManagerRegistry.obj
-        -File : Mat4x4.h.obj.dt.d.json
-        -File : Mat4x4.h.obj.dt.module.json
-        -File : Mat4x4.h.obj.dt.module.json.command
         -File : Material.obj
         -File : MessageArea.obj
         -File : MessageAuthor.obj
@@ -1360,55 +1501,9 @@ this.path=./ChaEngine/x64/Debug/microsoft/STL
           -File : NetworkSessionManager.obj
           -File : NormalPlayerInput.obj
           -File : NormalUIInput.obj
-          -File : NoteCursor.cpp.obj.dt.d.json
-          -File : NoteCursor.cpp.obj.dt.module.json
-          -File : NoteCursor.cpp.obj.dt.module.json.command
-          -File : NoteCursor.h.obj.dt.d.json
-          -File : NoteCursor.h.obj.dt.module.json
-          -File : NoteCursor.h.obj.dt.module.json.command
           -File : NoteCursor.obj
-          -File : NoteCursorVertical.cpp.obj.dt.d.json
-          -File : NoteCursorVertical.cpp.obj.dt.module.json
-          -File : NoteCursorVertical.cpp.obj.dt.module.json.command
-          -File : NoteCursorVertical.h.obj.dt.d.json
-          -File : NoteCursorVertical.h.obj.dt.module.json
-          -File : NoteCursorVertical.h.obj.dt.module.json.command
-          -File : NoteCursorVertical.obj
-          -File : NoteFrame.cpp.obj.dt.d.json
-          -File : NoteFrame.cpp.obj.dt.module.json
-          -File : NoteFrame.cpp.obj.dt.module.json.command
-          -File : NoteFrame.h.obj.dt.d.json
-          -File : NoteFrame.h.obj.dt.module.json
-          -File : NoteFrame.h.obj.dt.module.json.command
           -File : NoteFrame.obj
-          -File : NoteInput.cpp.obj.dt.d.json
-          -File : NoteInput.cpp.obj.dt.module.json
-          -File : NoteInput.cpp.obj.dt.module.json.command
-          -File : NoteInput.h.obj.dt.d.json
-          -File : NoteInput.h.obj.dt.module.json
-          -File : NoteInput.h.obj.dt.module.json.command
-          -File : NoteInput.obj
-          -File : NotepadScene.cpp.obj.dt.d.json
-          -File : NotepadScene.cpp.obj.dt.module.json
-          -File : NotepadScene.cpp.obj.dt.module.json.command
           -File : NotepadScene.obj
-          -File : NoteStatus.cpp.obj.dt.d.json
-          -File : NoteStatus.cpp.obj.dt.module.json
-          -File : NoteStatus.cpp.obj.dt.module.json.command
-          -File : NoteStatus.h.obj.dt.d.json
-          -File : NoteStatus.h.obj.dt.module.json
-          -File : NoteStatus.h.obj.dt.module.json.command
-          -File : NoteStatus.obj
-          -File : NoteStatusChangedCallback.h.obj.dt.d.json
-          -File : NoteStatusChangedCallback.h.obj.dt.module.json
-          -File : NoteStatusChangedCallback.h.obj.dt.module.json.command
-          -File : NoteText.cpp.obj.dt.d.json
-          -File : NoteText.cpp.obj.dt.module.json
-          -File : NoteText.cpp.obj.dt.module.json.command
-          -File : NoteText.h.obj.dt.d.json
-          -File : NoteText.h.obj.dt.module.json
-          -File : NoteText.h.obj.dt.module.json.command
-          -File : NoteText.obj
           -File : OBBRenderSystem.obj
           -File : ObjectBase.obj
           -File : PadInputSystem.obj
@@ -1423,25 +1518,13 @@ this.path=./ChaEngine/x64/Debug/microsoft/STL
           -File : PlayScene.obj
           -File : PreviousComponentFlag.obj
           -File : PreviousComponentRegister.obj
-          -File : Quaternion.h.obj.dt.d.json
-          -File : Quaternion.h.obj.dt.module.json
-          -File : Quaternion.h.obj.dt.module.json.command
           -File : RawMouseInputManager.obj
           -File : RaycastSystem.obj
-          -File : Resource.inl.obj.dt.d.json
-          -File : Resource.inl.obj.dt.module.json
-          -File : Resource.inl.obj.dt.module.json.command
           -File : Resource.res
-          -File : ResourceManager.h.obj.dt.d.json
-          -File : ResourceManager.h.obj.dt.module.json
-          -File : ResourceManager.h.obj.dt.module.json.command
           -File : ResourceManager.obj
           -File : ResourceRegistryBase.obj
           -File : ResourceTraits.obj
           -File : SceneBase.obj
-          -File : SceneManager.cpp.obj.dt.d.json
-          -File : SceneManager.cpp.obj.dt.module.json
-          -File : SceneManager.cpp.obj.dt.module.json.command
           -File : SceneManager.obj
           -File : SceneTester.obj
           -File : ScoreManager.obj
@@ -1455,9 +1538,6 @@ this.path=./ChaEngine/x64/Debug/microsoft/STL
           -File : ShaderTimeSystem.obj
           -File : Sky.obj
           -File : SoundManager.obj
-          -File : SpriteRendererMaterial.h.obj.dt.d.json
-          -File : SpriteRendererMaterial.h.obj.dt.module.json
-          -File : SpriteRendererMaterial.h.obj.dt.module.json.command
           -File : StageLoader.obj
           -File : Stake.obj
           -File : Tag.obj
@@ -1466,79 +1546,22 @@ this.path=./ChaEngine/x64/Debug/microsoft/STL
           -File : TerrainPlane.obj
           -File : TestAlphaCube.obj
           -File : TestScene.obj
-          -File : TextMetricsResult.h.obj.dt.d.json
-          -File : TextMetricsResult.h.obj.dt.module.json
-          -File : TextMetricsResult.h.obj.dt.module.json.command
           -File : Texture.obj
           -File : TheGame.obj
           -File : TopologicalSort.obj
-          -File : Transform.cpp.obj.dt.d.json
-          -File : Transform.cpp.obj.dt.module.json
-          -File : Transform.cpp.obj.dt.module.json.command
-          -File : Transform.h.obj.dt.d.json
-          -File : Transform.h.obj.dt.module.json
-          -File : Transform.h.obj.dt.module.json.command
           -File : Transform.obj
           -File : TransformAnimator.obj
-          -File : TranslationSystem.cpp.obj.dt.d.json
-          -File : TranslationSystem.cpp.obj.dt.module.json
-          -File : TranslationSystem.cpp.obj.dt.module.json.command
-          -File : TranslationSystem.h.obj.dt.d.json
-          -File : TranslationSystem.h.obj.dt.module.json
-          -File : TranslationSystem.h.obj.dt.module.json.command
           -File : TranslationSystem.obj
           -File : ufbx.obj
-          -File : UIImage.h.obj.dt.d.json
-          -File : UIImage.h.obj.dt.module.json
-          -File : UIImage.h.obj.dt.module.json.command
-          -File : UIManager.cpp.obj.dt.d.json
-          -File : UIManager.cpp.obj.dt.module.json
-          -File : UIManager.cpp.obj.dt.module.json.command
           -File : UIManager.obj
-          -File : UIRaycasterSystem.cpp.obj.dt.d.json
-          -File : UIRaycasterSystem.cpp.obj.dt.module.json
-          -File : UIRaycasterSystem.cpp.obj.dt.module.json.command
-          -File : UIRaycasterSystem.h.obj.dt.d.json
-          -File : UIRaycasterSystem.h.obj.dt.module.json
-          -File : UIRaycasterSystem.h.obj.dt.module.json.command
           -File : UIRaycasterSystem.obj
-          -File : UIRaycastTarget.h.obj.dt.d.json
-          -File : UIRaycastTarget.h.obj.dt.module.json
-          -File : UIRaycastTarget.h.obj.dt.module.json.command
-          -File : UISystem.cpp.obj.dt.d.json
-          -File : UISystem.cpp.obj.dt.module.json
-          -File : UISystem.cpp.obj.dt.module.json.command
-          -File : UISystem.h.obj.dt.d.json
-          -File : UISystem.h.obj.dt.module.json
-          -File : UISystem.h.obj.dt.module.json.command
           -File : UISystem.obj
-          -File : UITransform.h.obj.dt.d.json
-          -File : UITransform.h.obj.dt.module.json
-          -File : UITransform.h.obj.dt.module.json.command
           -File : UITranslationSystem.obj
-          -File : UTF8.h.obj.dt.d.json
-          -File : UTF8.h.obj.dt.module.json
-          -File : UTF8.h.obj.dt.module.json.command
           -File : vc145.pdb
-          -File : Vec3T.h.obj.dt.d.json
-          -File : Vec3T.h.obj.dt.module.json
-          -File : Vec3T.h.obj.dt.module.json.command
-          -File : vector.obj.dt.d.json
-          -File : vector.obj.dt.module.json
-          -File : vector.obj.dt.module.json.command
           -File : View.obj
           -File : VirtualInputManager.obj
-          -File : WinMessageManager.cpp.obj.dt.d.json
-          -File : WinMessageManager.cpp.obj.dt.module.json
-          -File : WinMessageManager.cpp.obj.dt.module.json.command
-          -File : WinMessageManager.h.obj.dt.d.json
-          -File : WinMessageManager.h.obj.dt.module.json
-          -File : WinMessageManager.h.obj.dt.module.json.command
           -File : WinMessageManager.obj
           -File : WinWindowManager.obj
-          -File : xmemory.obj.dt.d.json
-          -File : xmemory.obj.dt.module.json
-          -File : xmemory.obj.dt.module.json.command
           -File : YzMassSystem.obj
           -File : README.md
           -File : test.xml

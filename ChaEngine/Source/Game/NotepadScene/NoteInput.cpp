@@ -6,6 +6,7 @@
 #include <gemilib/UTF8.h>
 #include <gemilib/Dialog.h>
 
+
 void NoteInput::Update()
 {
 	NoteStatus& status = Get<NoteStatus>(objStatus);
@@ -14,6 +15,9 @@ void NoteInput::Update()
 
 	const bool pressedShift = inputSystem.GetKey(KeyCode::LeftShift) || inputSystem.GetKey(KeyCode::RightShift);
 	status.SetSelectExtend(pressedShift);
+
+	// コントロールを押しているときの処理
+	const bool pressedCtrl = inputSystem.GetKey(KeyCode::LeftControl) || inputSystem.GetKey(KeyCode::RightControl);
 
 	if (inputSystem.GetKeyDown(KeyCode::Left) || (!isInsertMode && inputSystem.GetKeyDown(KeyCode::H)))
 	{
@@ -38,7 +42,14 @@ void NoteInput::Update()
 	}
 	else if (isInsertMode && inputSystem.GetKeyDown(KeyCode::Enter))
 	{
-		status.InsertNewLineAtCursor();
+		if (pressedCtrl)
+		{
+			//status.InsertNewLineAtCursorBack()
+		}
+		else
+		{
+			status.InsertNewLineAtCursor();
+		}
 	}
 	if (inputSystem.GetKeyDown(KeyCode::Back))
 	{
@@ -60,8 +71,6 @@ void NoteInput::Update()
 		imeSystem.EndInput();
 	}
 	
-	// コントロールを押しているときの処理
-	const bool pressedCtrl = inputSystem.GetKey(KeyCode::LeftControl) || inputSystem.GetKey(KeyCode::RightControl);
 	if (pressedCtrl)
 	{
 		if (inputSystem.GetKeyDown(KeyCode::O))
@@ -150,6 +159,16 @@ void NoteInput::Update()
 			{
 				status.InsertTextAtCursor(pasted);
 			}
+		}
+		if (inputSystem.GetKeyDown(KeyCode::D))
+		{
+			/*status.SelectCurrentLine();
+			std::string_view lineText = status.GetSelectedText();
+			status.ClearSelection();
+			status.MoveLineEnd();
+			status.InsertNewLineAtCursor();
+
+			status.InsertTextAtCursor(lineText);*/
 		}
 		if (inputSystem.GetKeyDown(KeyCode::Home))
 		{
