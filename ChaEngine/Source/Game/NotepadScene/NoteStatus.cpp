@@ -733,6 +733,52 @@ void NoteStatus::SelectCurrentLine()
 	isSelect = (selectedCount > 0);
 }
 
+
+void NoteStatus::InsertNewLineAboveCursor()
+{
+	ClearSelection();
+	const uint32_t lineBegin{ ConvertToIndex(line, 0u) };
+	InsertTextAt(lineBegin, "\n");
+	// 挿入した改行の前（新しくできた上の空行の先頭）にカーソルを置く
+	SetCursorIndex(lineBegin);
+	preferredCount_ = count;
+	preferredWidth_ = CalcLineWidthUpTo(line, count);
+}
+
+void NoteStatus::DuplicateSelectionOrLine()
+{
+	if (isSelect && selectedCount > 0)
+	{
+		// InsertTextAt 内で content が再確保される前に std::string へコピーする
+		const std::string selectedCopy{ GetSelectedText() };
+		const uint32_t insertPos{ std::min(selectedBegin + selectedCount, static_cast<uint32_t>(plane.size())) };
+		InsertTextAt(insertPos, selectedCopy);
+		return;
+	}
+
+	if (countsInLine.empty() || line >= countsInLine.size())
+	{
+		return;
+	}
+
+	const uint32_t currentCount{ count };
+	const uint32_t lineLength{ countsInLine[line] };
+	const uint32_t lineEndIndex{ ConvertToIndex(line, lineLength) };
+	const std::string lineText{ GetLineSubString(line, 0u, lineLength) };
+
+	std::string insertStr{ "\n" };
+	insertStr += lineText;
+
+	InsertTextAt(lineEndIndex, insertStr);
+
+	// 複製された下の行の元の列位置にカーソルを合わせる
+	const uint32_t duplicatedLine{ line };
+	SetCursorIndex(ConvertToIndex(duplicatedLine, currentCount));
+	preferredCount_ = count;
+	preferredWidth_ = CalcLineWidthUpTo(line, count);
+}
+
+
 uint32_t NoteStatus::CalcLineWidthUpTo(const uint32_t _line, const uint32_t _charCount) const
 {
 	if (_line >= lines.size())

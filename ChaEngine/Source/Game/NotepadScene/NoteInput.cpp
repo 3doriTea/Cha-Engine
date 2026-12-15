@@ -44,7 +44,7 @@ void NoteInput::Update()
 	{
 		if (pressedCtrl)
 		{
-			//status.InsertNewLineAtCursorBack()
+			status.InsertNewLineAboveCursor();
 		}
 		else
 		{
@@ -162,13 +162,7 @@ void NoteInput::Update()
 		}
 		if (inputSystem.GetKeyDown(KeyCode::D))
 		{
-			/*status.SelectCurrentLine();
-			std::string_view lineText = status.GetSelectedText();
-			status.ClearSelection();
-			status.MoveLineEnd();
-			status.InsertNewLineAtCursor();
-
-			status.InsertTextAtCursor(lineText);*/
+			status.DuplicateSelectionOrLine();
 		}
 		if (inputSystem.GetKeyDown(KeyCode::Home))
 		{

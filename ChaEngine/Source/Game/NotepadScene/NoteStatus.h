@@ -144,6 +144,13 @@ struct NoteStatus : ObjectBase<NoteStatusData>
 	/// @brief 現在カーソルがある1行全体を選択範囲に設定する
 	void SelectCurrentLine();
 
+	/// @brief 現在のカーソル行の1つ上の行に改行を挿入し、カーソルを新しい空行へ移動する
+	void InsertNewLineAboveCursor();
+
+	/// @brief 選択中なら選択文字列を直後に複製し、未選択なら現在のカーソル行を1行下に複製する
+	void DuplicateSelectionOrLine();
+
+
 private:
 	template<typename T>
 	struct CallbackEntry
