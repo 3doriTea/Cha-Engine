@@ -13,31 +13,20 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="ヘッダー ファイル\HEEEEED">
+      <UniqueIdentifier>{8d44b7c0-9846-407c-b79a-7aa13808aa31}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Other">
+      <UniqueIdentifier>{8b0e0a8d-9833-42d7-92b7-cff8be4c79e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scenes">
+      <UniqueIdentifier>{9cc521aa-f9e5-4219-b9d3-bcd01551cfc6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scenes\PlayScene">
+      <UniqueIdentifier>{840ad0c1-cb0f-4d5a-8d1b-4cc509a75164}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
-    <None Include=".editorconfig" />
-    <None Include="Resource\Shader\Camera.hlsli" />
-    <None Include="Resource\Shader\ModelTransform.hlsli" />
-    <None Include="Resource\Shader\ShadowMapTexture.hlsli" />
-    <None Include="Resource\Shader\Transform.hlsli" />
-    <None Include="Resource\Shader\UITransform.hlsli" />
-    <None Include="Resource\Shader\Vertex\DebugOBBVertex.hlsli" />
-    <None Include="Resource\Shader\Vertex\ModelVertex.hlsli" />
-    <None Include="Resource\Shader\Vertex\ShadowMapVertex.hlsli" />
-    <None Include="Resource\Shader\Vertex\SkyVertex.hlsli" />
-    <None Include="Resource\Shader\Material\DebugOBBMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\LightMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\ModelMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\ShadowMapMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\SkyMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\SpriteRendererMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\TerrainMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\TimeMaterial.hlsli" />
-    <None Include="Library\nlohmann-json\LICENSE.MIT" />
-    <None Include="Library\ufbx\LICENSE" />
-    <None Include="Resource\Model\Actor\Actor.fbx" />
-    <None Include="Resource\Model\TestAlphaCube\TestAlphaCube.fbx" />
-    <None Include="Resource\Model\UnitCube\UnitCube.fbx" />
     <None Include="Source\Base\Core\ComponentPool\ComponentPools.inl">
       <Filter>ヘッダー ファイル</Filter>
     </None>
@@ -71,14 +60,95 @@
     <None Include="Source\Game\Network\NetworkSessionManager.inl">
       <Filter>ヘッダー ファイル</Filter>
     </None>
-    <None Include=".gitignore" />
     <None Include="Library\DirectXTex\DirectXTex.inl">
       <Filter>ヘッダー ファイル</Filter>
     </None>
-    <None Include="Library\DirectXTex\LICENSE" />
-    <None Include="Resource\Shader\Material\UICircleImageMaterial.hlsli" />
     <None Include="Source\Game\System\AbstructInputSystem.inl">
       <Filter>ヘッダー ファイル</Filter>
+    </None>
+    <None Include=".editorconfig">
+      <Filter>Other</Filter>
+    </None>
+    <None Include=".gitignore">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Model\Actor\Actor.fbx">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Camera.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Material\DebugOBBMaterial.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Vertex\DebugOBBVertex.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Library\ufbx\LICENSE">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Library\DirectXTex\LICENSE">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Library\nlohmann-json\LICENSE.MIT">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Material\LightMaterial.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="EnvTool\RegenerateFillter\Listda.mon">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="EnvTool\RegenerateFillter\Main.mon">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Material\ModelMaterial.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\ModelTransform.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Vertex\ModelVertex.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Material\ShadowMapMaterial.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\ShadowMapTexture.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Vertex\ShadowMapVertex.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Material\SkyMaterial.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Vertex\SkyVertex.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Material\SpriteRendererMaterial.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Material\TerrainMaterial.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Model\TestAlphaCube\TestAlphaCube.fbx">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Material\TimeMaterial.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Transform.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\Material\UICircleImageMaterial.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Shader\UITransform.hlsli">
+      <Filter>Other</Filter>
+    </None>
+    <None Include="Resource\Model\UnitCube\UnitCube.fbx">
+      <Filter>Other</Filter>
     </None>
   </ItemGroup>
   <ItemGroup>
@@ -871,9 +941,6 @@
     <ClInclude Include="Source\Game\NotepadScene\NoteText.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source\Game\System\AbstructInputSystem.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
     <ClInclude Include="Source\Game\System\AbstructInputSystem\IInput.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
@@ -927,6 +994,9 @@
     </ClInclude>
     <ClInclude Include="Library\gemilib\Dialog.h">
       <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Game\System\AbstructInputSystem.h">
+      <Filter>ヘッダー ファイル\HEEEEED</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -1339,13 +1409,27 @@
     </ResourceCompile>
   </ItemGroup>
   <ItemGroup>
-    <FxCompile Include="Resource\Shader\DebugLine.hlsl" />
-    <FxCompile Include="Resource\Shader\ShadowMap.hlsl" />
-    <FxCompile Include="Resource\Shader\SkyBox.hlsl" />
-    <FxCompile Include="Resource\Shader\Terrain.hlsl" />
-    <FxCompile Include="Resource\Shader\UI.hlsl" />
-    <FxCompile Include="Resource\Shader\Unlit.hlsl" />
-    <FxCompile Include="Resource\Shader\UICircleImage.hlsl" />
+    <FxCompile Include="Resource\Shader\DebugLine.hlsl">
+      <Filter>Other</Filter>
+    </FxCompile>
+    <FxCompile Include="Resource\Shader\ShadowMap.hlsl">
+      <Filter>Other</Filter>
+    </FxCompile>
+    <FxCompile Include="Resource\Shader\SkyBox.hlsl">
+      <Filter>Other</Filter>
+    </FxCompile>
+    <FxCompile Include="Resource\Shader\Terrain.hlsl">
+      <Filter>Other</Filter>
+    </FxCompile>
+    <FxCompile Include="Resource\Shader\UI.hlsl">
+      <Filter>Other</Filter>
+    </FxCompile>
+    <FxCompile Include="Resource\Shader\UICircleImage.hlsl">
+      <Filter>Other</Filter>
+    </FxCompile>
+    <FxCompile Include="Resource\Shader\Unlit.hlsl">
+      <Filter>Other</Filter>
+    </FxCompile>
   </ItemGroup>
   <ItemGroup>
     <Image Include="Resource\ChaengineIcon.ico">
@@ -1437,16 +1521,30 @@
     </Image>
   </ItemGroup>
   <ItemGroup>
-    <Text Include="Library\miniaudio\LICENSE.txt" />
-    <Text Include="Library\imgui\LICENSE.txt" />
-    <Text Include="Resource\UI\Image\messageframe_41\素材利用規約.txt" />
-    <Text Include="Resource\Font\YuseiMagic\OFL.txt" />
+    <Text Include="Library\imgui\LICENSE.txt">
+      <Filter>Other</Filter>
+    </Text>
+    <Text Include="Library\miniaudio\LICENSE.txt">
+      <Filter>Other</Filter>
+    </Text>
+    <Text Include="Resource\Font\YuseiMagic\OFL.txt">
+      <Filter>Other</Filter>
+    </Text>
+    <Text Include="Resource\UI\Image\messageframe_41\素材利用規約.txt">
+      <Filter>Other</Filter>
+    </Text>
   </ItemGroup>
   <ItemGroup>
-    <Font Include="Resource\Font\YuseiMagic\YuseiMagic-Regular.ttf" />
+    <Library Include="Library\Debug\DirectXTex.lib">
+      <Filter>Other</Filter>
+    </Library>
+    <Library Include="Library\Release\DirectXTex.lib">
+      <Filter>Other</Filter>
+    </Library>
   </ItemGroup>
   <ItemGroup>
-    <Library Include="Library\Debug\DirectXTex.lib" />
-    <Library Include="Library\Release\DirectXTex.lib" />
+    <Font Include="Resource\Font\YuseiMagic\YuseiMagic-Regular.ttf">
+      <Filter>Other</Filter>
+    </Font>
   </ItemGroup>
 </Project>

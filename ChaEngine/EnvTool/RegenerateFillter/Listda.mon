@@ -1,0 +1,73 @@
+[
+	version = "1.0.1" : "ライブラリのバージョン"
+	author = "3doriTea" : "制作者"
+	github = "3doriTea" : "GitHubユーザー名"
+	copyright = "Copyright (c) 2026 3doriTea" : "コピーライト"
+]({
+	List : [](
+		"リストオブジェクト"
+	{
+		count : 0
+		Count : []( "要素数" this.count )
+		Push : [elem : "追加する要素"](
+			"要素を追加する"
+			^$"this.(/++ this.count)" = elem
+		)
+		Remove : [index : "要素番号"](
+			"要素を削除する"
+
+			/if /or
+				(/< index 0)
+				(/<= this.count index)
+			then (
+				/return false	
+			)
+
+			i = /+ index 1
+			/loop: (
+				/if />= i this.count then /break:
+				^$"this.(/- i 1)" = ^$"this.(i)"
+				/++ i
+			)
+			/-- this.count
+			^$"this.(this.count)" = _
+			i = _
+			true
+		)
+		Pop : [](
+			"末尾を削除"
+			/if /<= this.count 0 then (
+				this.count = 0
+				/return false
+			)
+			/-- this.count
+			^$"this.(this.count)" = _
+			true
+		)
+		Clear : [](
+			"全要素を削除"
+			/if /<= this.count 0 then (
+				this.count = 0
+				/return false
+			)
+
+			/loop: (
+				/-- this.count
+				^$"this.(this.count)" = _
+				/if /= this.count 0 then /break:
+			)
+			true
+		)
+		ForEach : [callback : "コールバック式"](
+			"全要素を参照"
+			i = 0
+			/loop this.count (
+				elem = ^$"this.(i)"
+				index = i
+				@callback
+				/++ i
+			)
+			i = _
+		)
+	})
+})

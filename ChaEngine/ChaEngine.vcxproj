@@ -619,6 +619,8 @@
   <ItemGroup>
     <None Include=".editorconfig" />
     <None Include=".gitignore" />
+    <None Include="EnvTool\RegenerateFillter\Listda.mon" />
+    <None Include="EnvTool\RegenerateFillter\Main.mon" />
     <None Include="Library\DirectXTex\DirectXTex.inl" />
     <None Include="Library\DirectXTex\LICENSE" />
     <None Include="Library\nlohmann-json\LICENSE.MIT" />

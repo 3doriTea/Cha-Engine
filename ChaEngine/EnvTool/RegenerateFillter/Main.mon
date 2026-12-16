@@ -1,3 +1,4 @@
+/import "Listda.mon"
 
 PrintDepth = [depth : "深さ"](
 	/loop /- depth 1 (
@@ -11,7 +12,6 @@ Search = [path : "調べるパス" depth : "深さ"]({
 	depth : depth,
 	@ : [](
 		/ls path [](
-			@PrintDepth
 			/if /= Type "Directory" then (
 				depth = /+ this.depth 1
 				path = $"(this.path)/(Name)"
@@ -21,13 +21,76 @@ Search = [path : "調べるパス" depth : "深さ"]({
 	)
 })
 
+BeginItemGroup = [](
+	"アイテムグループを開始する"
+	/print "  <ItemGroup>"
+)
+EndItemGroup = [](
+	"アイテムグループを終了する"
+	/print "  </ItemGroup>"
+)
 
-path = "."
+fillterNames = @List
+
+sceneNames = @List
+
+sceneNames.0 = "PlayScene"
+sceneNames.0 = "TitleScene"
+
+path = "../"
 depth = 0
-/out->file "test.xml"
+/out->file "out/test.xml"
 /print "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
 /print "<Project ToolsVersion=\"4.0\" xmlns=\"http://schemas.microsoft.com/developer/msbuild/2003\">"
-@Search
+
+@BeginItemGroup
+/print
+$"    <Filter Include=\"未分類のSourceファイル\">
+      <UniqueIdentifier>(/genguid)</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include=\"未分類のHeaderファイル\">
+      <UniqueIdentifier>(/genguid)</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include=\"未分類のResourceファイル\">
+      <UniqueIdentifier>(/genguid)</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>"
+@EndItemGroup
+
+@BeginItemGroup
+
+MakeFilter = [path : "調べるパス"]({
+	path : path,
+	@ : [](
+		/ls path [](
+			path = $"(this.path)/(Name)"
+			/if /= Type "Directory" then (
+				@MakeFilter
+			) else /if /= "../../Source/" /substr path 0 13 then (
+				localFileName = /substr path 6 0
+				fillterName =
+					/substr (localFileName) 0 /- (/length localFileName) (/length Extension)
+				elem = fillterName
+				@fillterNames.Push
+				/print
+$"    <ClInclude Include=\"(localFileName)\">
+      <Filter>(fillterName)</Filter>
+    </ClInclude>"
+			)
+		)
+	)
+})
+
+path = "../.."
+@MakeFilter
+
+@EndItemGroup
+
 /print "</Project>"
 /out->std
+
+/
+
 /print "再帰的に列挙終了"
