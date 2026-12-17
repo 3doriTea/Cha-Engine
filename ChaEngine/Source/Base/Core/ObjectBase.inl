@@ -63,7 +63,7 @@ namespace cha
 	template<typename SceneT>
 	inline SceneT& ObjectBase<DataT>::GetScene() const
 	{
-		return ManagerRegistry::Ref<SceneManager>().GetCurrentScene();
+		return static_cast<SceneT&>(ManagerRegistry::Ref<SceneManager>().GetCurrentScene());
 	}
 
 	template<typename DataT>

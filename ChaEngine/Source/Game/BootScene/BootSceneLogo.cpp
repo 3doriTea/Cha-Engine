@@ -1,5 +1,6 @@
 #include "BootSceneLogo.h"
 #include <Game/NotepadScene/NotepadScene.h>
+#include <Game/SeaScene/SeaScene.h>
 
 void BootSceneLogo::Start()
 {
@@ -19,7 +20,8 @@ void BootSceneLogo::Update()
 	if (last <= 0.0f)
 	{
 		// ロゴの表示が終わったためシーン遷移する
-		Get<SceneManager>().Move<NotepadScene>();
+		//Get<SceneManager>().Move<NotepadScene>();
+		Get<SceneManager>().Move<SeaScene>();
 		return;
 	}
 

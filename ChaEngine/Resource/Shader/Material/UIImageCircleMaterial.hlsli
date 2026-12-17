@@ -6,4 +6,8 @@ cbuffer UIImageCircleMaterial : register(b6)
     // z: 円の開始角度(ラジアン)
     // w: 円の終了角度(ラジアン)
     float4 UIImageCircleMaterial_MinRadius_MaxRadius_BeginAngleRad_SizeAngleRad;
+    
+    // xy: UVオフセット
+    // zw: 予約
+    float4 UIImageCircleMaterial_UVOffset;
 }

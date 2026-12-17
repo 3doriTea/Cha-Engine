@@ -99,10 +99,23 @@ float4 PS(VSOutput input) : SV_Target0
 		}
 	}
 
+	// UVオフセットを適用
+	float2 mapUV = input.uv
+    + UIImageCircleMaterial_UVOffset.xy;
+
+// マップ外は透明
+	if (mapUV.x < 0.0f || mapUV.x > 1.0f ||
+    mapUV.y < 0.0f || mapUV.y > 1.0f)
+	{
+		return float4(0.0f, 0.0f, 0.0f, 0.0f);
+	}
+
 	float4 diffuse;
+
 	if (SpriteRendererMaterial_HasTexture.x)
 	{
-		diffuse = g_texture.Sample(g_sampler, input.uv);
+		diffuse = g_texture.Sample(g_sampler, mapUV);
+
 		diffuse.rgb *= SpriteRendererMaterial_BaseColor.rgb;
 		diffuse.a *= SpriteRendererMaterial_BaseColor.a;
 	}
@@ -110,6 +123,7 @@ float4 PS(VSOutput input) : SV_Target0
 	{
 		diffuse = SpriteRendererMaterial_BaseColor;
 	}
+
 	diffuse += SpriteRendererMaterial_AddColor;
 
 	return diffuse;

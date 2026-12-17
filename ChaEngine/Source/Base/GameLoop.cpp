@@ -14,6 +14,7 @@
 #include "Manager/IssueManager.h"
 #include "Manager/ImGuiManager.h"
 #include "Manager/LightManager.h"
+#include "Manager/FogManager.h"
 #include "Manager/RawMouseInputManager.h"
 #include "Manager/UIManager.h"
 #include "Manager/D2DManager.h"
@@ -112,6 +113,7 @@ void cha::GameLoop::Run(
 	}
 
 	LightManager& lightManager = ManagerRegistry::Add<LightManager>(dx11Manager);
+	FogManager& fogManager = ManagerRegistry::Add<FogManager>(dx11Manager);
 
 	UIManager& uiManager = ManagerRegistry::Add<UIManager>();
 
@@ -218,6 +220,9 @@ void cha::GameLoop::Run(
 
 		// ライトの更新
 		lightManager.Update();
+
+		// 霧の更新
+		fogManager.Update();
 
 		audioManager.LateUpdate(ManagerRegistry::Ref<DeltaTime>());
 #pragma endregion

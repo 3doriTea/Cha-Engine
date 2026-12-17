@@ -770,6 +770,8 @@
     <ClInclude Include="Source\Base\Manager\Dx11Manager\BlendStateType.h" />
     <ClInclude Include="Source\Base\Manager\Dx11Manager\DepthState.h" />
     <ClInclude Include="Source\Base\Manager\Dx11Manager\DepthStateType.h" />
+    <ClInclude Include="Source\Base\Manager\FogManager.h" />
+    <ClInclude Include="Source\Base\Manager\FogManager\FogMaterial.h" />
     <ClInclude Include="Source\Base\Manager\GameTimeManager.h" />
     <ClInclude Include="Source\Base\Manager\IGameLoopCallable.h" />
     <ClInclude Include="Source\Base\Manager\IManager.h" />
@@ -799,6 +801,7 @@
     <ClInclude Include="Source\Game\Common\PerlinNoise.h" />
     <ClInclude Include="Source\Game\Common\SceneType.h" />
     <ClInclude Include="Source\Game\Common\ScoreManager.h" />
+    <ClInclude Include="Source\Game\Common\Sea.h" />
     <ClInclude Include="Source\Game\Common\Sky.h" />
     <ClInclude Include="Source\Game\Common\Sky\SkyMaterial.h" />
     <ClInclude Include="Source\Game\Common\Stage\BlockType.h" />
@@ -892,6 +895,7 @@
     <ClInclude Include="Source\Game\PlayScene\UI\MessageArea.h" />
     <ClInclude Include="Source\Game\PlayScene\UI\MessageArea\MessageAuthor.h" />
     <ClInclude Include="Source\Game\PlayScene\UI\MessageArea\MessageText.h" />
+    <ClInclude Include="Source\Game\SeaScene\SeaScene.h" />
     <ClInclude Include="Source\Game\System\AbstructInputSystem.h" />
     <ClInclude Include="Source\Game\System\AbstructInputSystem\IInput.h" />
     <ClInclude Include="Source\Game\System\AbstructInputSystem\IPlayerInput.h" />
@@ -1180,6 +1184,7 @@
     <ClCompile Include="Source\Base\Manager\D2DManager.cpp" />
     <ClCompile Include="Source\Base\Manager\Dx11Manager.cpp" />
     <ClCompile Include="Source\Base\Manager\Dx11Manager\BlendStater.cpp" />
+    <ClCompile Include="Source\Base\Manager\FogManager.cpp" />
     <ClCompile Include="Source\Base\Manager\GameTimeManager.cpp" />
     <ClCompile Include="Source\Base\Manager\IMEManager\IMEInput.cpp" />
     <ClCompile Include="Source\Base\Manager\ImGuiManager.cpp" />
@@ -1196,6 +1201,7 @@
     <ClCompile Include="Source\Game\Common\EffectObject.cpp" />
     <ClCompile Include="Source\Game\Common\GameManager.cpp" />
     <ClCompile Include="Source\Game\Common\ScoreManager.cpp" />
+    <ClCompile Include="Source\Game\Common\Sea.cpp" />
     <ClCompile Include="Source\Game\Common\Sky.cpp" />
     <ClCompile Include="Source\Game\Common\Stage\StageLoader.cpp" />
     <ClCompile Include="Source\Game\Common\UI\Button.cpp" />
@@ -1235,6 +1241,7 @@
     <ClCompile Include="Source\Game\PlayScene\UI\MessageArea.cpp" />
     <ClCompile Include="Source\Game\PlayScene\UI\MessageArea\MessageAuthor.cpp" />
     <ClCompile Include="Source\Game\PlayScene\UI\MessageArea\MessageText.cpp" />
+    <ClCompile Include="Source\Game\SeaScene\SeaScene.cpp" />
     <ClCompile Include="Source\Game\System\AbstructInputSystem.cpp" />
     <ClCompile Include="Source\Game\System\AbstructInputSystem\NormalPlayerInput.cpp" />
     <ClCompile Include="Source\Game\System\AbstructInputSystem\NormalUIInput.cpp" />

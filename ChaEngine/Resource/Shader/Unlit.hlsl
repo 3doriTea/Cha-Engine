@@ -1,6 +1,7 @@
 #include "Camera.hlsli"
 #include "Transform.hlsli"
 #include "Material/ModelMaterial.hlsli"
+#include "Material/FogMaterial.hlsli"
 #include "ModelTransform.hlsli"
 #include "Vertex/ModelVertex.hlsli"
 
@@ -127,5 +128,8 @@ float4 PS(VSOutput input) : SV_Target0
 	{
 		diffuseColor = ModelMaterial_BaseColor;
 	}
+
+	diffuseColor.rgb = RenderFog(diffuseColor.rgb, input.worldPos, Camera_Position.xyz);
+	diffuseColor.rgb += ModelMaterial_AddColor.rgb;
 	return diffuseColor;
 }
