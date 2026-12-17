@@ -2,38 +2,54 @@
 
 
 FindProjectNames = [](
-    projectName = @List
+    projects = @List
     result = /ls "./" [](
-        /if /and
-            (/= Type "File")
-            (/= Extension ".vcxproj")
-        then (
-            elem = /substr Name 0 (/- (/length Name) (/length Extension))
-            @projectName.Add
+        /if /= Type "File" then (
+            /if /= Extension ".vcxproj" then (
+                elem = {
+                    name : /substr Name 0 (/- (/length Name) (/length Extension))
+                    path : FullPath
+                    Dir : "./"
+                }
+                @projects.Push
+            )
         )
     )
     
     /ls "./" [](
         /if /= Type "Directory" then (
             path = $"./(Name)"
+            dirFullPath = FullPath
             result = /ls path [](
                 /if /and
                     (/= Type "File")
                     (/= Extension ".vcxproj")
                 then (
-                    elem = /substr Name 0 (/- (/length Name) (/length Extension))
-                    @projectName.Add
+                    elem = {
+                        Name : /substr Name 0 (/- (/length Name) (/length Extension))
+                        Path : FullPath
+                        Dir : dirFullPath
+                    }
+                    @projects.Push
                 )
             )
         )
     )
 )
 
-@GetProjectName
+@FindProjectNames
 
-/print projectName
+/if /= @projects.Count 0 then (
+    /print "vcxprojファイルが見つかりませんでした。"
+    /return:
+) else /if />= @projects.Count 2 then (
+    /print "vcxprojファイルが複数見つかりました。"
+    /return:
+)
 
-/return:
+TargetProject = projects.0
+
+/print $"ターゲットプロジェクト: (TargetProject.Name)"
 
 PrintDepth = [depth : "深さ"](
     /loop /- depth 1 (
@@ -65,21 +81,29 @@ EndItemGroup = [](
     /print "  </ItemGroup>"
 )
 
+
+
+path = "../"
+depth = 0
+
+TargetFillterFilePath = $"(TargetProject.Dir)/(TargetProject.Name).vcxproj.filters"
+/print $"ファイルパス: (TargetFillterFilePath)"
+
 fillterNames = @List
-
-
 sceneNames = @List
 
 sceneNames.0 = "PlayScene"
 sceneNames.0 = "TitleScene"
 
-path = "../"
-depth = 0
-/out->file "ChaEngine/Out/test.xml"
+path = "."
+@PreScanFilter
+
+/out->file TargetFillterFilePath
 /print "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
 /print "<Project ToolsVersion=\"4.0\" xmlns=\"http://schemas.microsoft.com/developer/msbuild/2003\">"
 
 @BeginItemGroup
+
 /print
 $"    <Filter Include=\"未分類のSourceファイル\">
       <UniqueIdentifier>(/genguid)</UniqueIdentifier>
@@ -92,10 +116,59 @@ $"    <Filter Include=\"未分類のSourceファイル\">
     <Filter Include=\"未分類のResourceファイル\">
       <UniqueIdentifier>(/genguid)</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include=\"Source\">
+      <UniqueIdentifier>(/genguid)</UniqueIdentifier>
     </Filter>"
+
+callback = [](
+    /print
+$"    <Filter Include=\"(elem)\">
+      <UniqueIdentifier>(/genguid)</UniqueIdentifier>
+    </Filter>"
+)
+@fillterNames.ForEach
+
 @EndItemGroup
 
+
 @BeginItemGroup
+
+path = "."
+@MakeFilter
+
+@EndItemGroup
+
+
+/print "</Project>"
+/out->std
+
+/out->file "ChaEngine/Out/test.xml"
+/print /load TargetFillterFilePath
+/out->std
+
+/print "再帰的に列挙終了"
+
+PreScanFilter = [
+    path : "調べるパス"
+    fillterNames : "生成するフィルター名リスト"
+]({
+    path : path,
+    @ : [](
+        /ls path [](
+            path = $"(this.path)/(Name)"
+            /if /= Type "Directory" then (
+                @PreScanFilter
+            ) else /if /= "./ChaEngine/Source/" /substr path 0 19 then (
+                localFileName = /substr path 12 0
+                fillterName =
+                    /substr (localFileName) 0 /- (/length localFileName) (/length Extension)
+                elem = /replaceAll fillterName "/" "\\"
+                @fillterNames.Push
+            )
+        )
+    )
+})
 
 MakeFilter = [path : "調べるパス"]({
     path : path,
@@ -108,7 +181,7 @@ MakeFilter = [path : "調べるパス"]({
                 localFileName = /substr path 12 0
                 fillterName =
                     /substr (localFileName) 0 /- (/length localFileName) (/length Extension)
-                elem = fillterName
+                elem = /replaceAll fillterName "/" "\\"
                 @fillterNames.Push
                 /print
 $"    <ClInclude Include=\"(localFileName)\">
@@ -118,13 +191,3 @@ $"    <ClInclude Include=\"(localFileName)\">
         )
     )
 })
-
-path = "."
-@MakeFilter
-
-@EndItemGroup
-
-/print "</Project>"
-/out->std
-
-/print "再帰的に列挙終了"

@@ -617,35 +617,7 @@
     </FxCompile>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <None Include=".editorconfig" />
-    <None Include=".gitignore" />
-    <None Include="EnvTool\RegenerateFillter\Listda.mon" />
-    <None Include="EnvTool\RegenerateFillter\Main.mon" />
     <None Include="Library\DirectXTex\DirectXTex.inl" />
-    <None Include="Library\DirectXTex\LICENSE" />
-    <None Include="Library\nlohmann-json\LICENSE.MIT" />
-    <None Include="Library\ufbx\LICENSE" />
-    <None Include="Resource\Model\Actor\Actor.fbx" />
-    <None Include="Resource\Model\TestAlphaCube\TestAlphaCube.fbx" />
-    <None Include="Resource\Model\UnitCube\UnitCube.fbx" />
-    <None Include="Resource\Shader\Camera.hlsli" />
-    <None Include="Resource\Shader\Material\DebugOBBMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\LightMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\ModelMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\ShadowMapMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\SkyMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\SpriteRendererMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\TerrainMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\TimeMaterial.hlsli" />
-    <None Include="Resource\Shader\Material\UICircleImageMaterial.hlsli" />
-    <None Include="Resource\Shader\ModelTransform.hlsli" />
-    <None Include="Resource\Shader\ShadowMapTexture.hlsli" />
-    <None Include="Resource\Shader\Transform.hlsli" />
-    <None Include="Resource\Shader\UITransform.hlsli" />
-    <None Include="Resource\Shader\Vertex\DebugOBBVertex.hlsli" />
-    <None Include="Resource\Shader\Vertex\ModelVertex.hlsli" />
-    <None Include="Resource\Shader\Vertex\ShadowMapVertex.hlsli" />
-    <None Include="Resource\Shader\Vertex\SkyVertex.hlsli" />
     <None Include="Source\Base\Core\Component.inl" />
     <None Include="Source\Base\Core\ComponentPool\ComponentPools.inl" />
     <None Include="Source\Base\Core\ComponentPool\View.inl" />
@@ -1286,15 +1258,6 @@
     <ResourceCompile Include="Resource\Resource.rc" />
   </ItemGroup>
   <ItemGroup>
-    <FxCompile Include="Resource\Shader\DebugLine.hlsl" />
-    <FxCompile Include="Resource\Shader\ShadowMap.hlsl" />
-    <FxCompile Include="Resource\Shader\SkyBox.hlsl" />
-    <FxCompile Include="Resource\Shader\Terrain.hlsl" />
-    <FxCompile Include="Resource\Shader\UI.hlsl" />
-    <FxCompile Include="Resource\Shader\UICircleImage.hlsl" />
-    <FxCompile Include="Resource\Shader\Unlit.hlsl" />
-  </ItemGroup>
-  <ItemGroup>
     <Image Include="Resource\ChaengineIcon.ico" />
     <Image Include="Resource\ChaengineIcon.png" />
     <Image Include="Resource\Model\Actor\ActorTexture.png" />
@@ -1324,19 +1287,6 @@
     <Image Include="Resource\UI\Image\messageframe_41\material\07.png" />
     <Image Include="Resource\UI\Image\Reticle_CrossHair.png" />
     <Image Include="Resource\UI\Image\TitleText.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <Text Include="Library\imgui\LICENSE.txt" />
-    <Text Include="Library\miniaudio\LICENSE.txt" />
-    <Text Include="Resource\Font\YuseiMagic\OFL.txt" />
-    <Text Include="Resource\UI\Image\messageframe_41\素材利用規約.txt" />
-  </ItemGroup>
-  <ItemGroup>
-    <Font Include="Resource\Font\YuseiMagic\YuseiMagic-Regular.ttf" />
-  </ItemGroup>
-  <ItemGroup>
-    <Library Include="Library\Debug\DirectXTex.lib" />
-    <Library Include="Library\Release\DirectXTex.lib" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets" />
