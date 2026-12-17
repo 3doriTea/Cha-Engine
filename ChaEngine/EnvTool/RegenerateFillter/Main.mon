@@ -1,36 +1,72 @@
 /import "Listda.mon"
 
+
+FindProjectNames = [](
+    projectName = @List
+    result = /ls "./" [](
+        /if /and
+            (/= Type "File")
+            (/= Extension ".vcxproj")
+        then (
+            elem = /substr Name 0 (/- (/length Name) (/length Extension))
+            @projectName.Add
+        )
+    )
+    
+    /ls "./" [](
+        /if /= Type "Directory" then (
+            path = $"./(Name)"
+            result = /ls path [](
+                /if /and
+                    (/= Type "File")
+                    (/= Extension ".vcxproj")
+                then (
+                    elem = /substr Name 0 (/- (/length Name) (/length Extension))
+                    @projectName.Add
+                )
+            )
+        )
+    )
+)
+
+@GetProjectName
+
+/print projectName
+
+/return:
+
 PrintDepth = [depth : "深さ"](
-	/loop /- depth 1 (
-		/output "  "
-	)
-	/output "  -"
+    /loop /- depth 1 (
+        /output "  "
+    )
+    /output "  -"
 )
 
 Search = [path : "調べるパス" depth : "深さ"]({
-	path : path,
-	depth : depth,
-	@ : [](
-		/ls path [](
-			/if /= Type "Directory" then (
-				depth = /+ this.depth 1
-				path = $"(this.path)/(Name)"
-				@Search
-			)
-		)
-	)
+    path : path,
+    depth : depth,
+    @ : [](
+        /ls path [](
+            /if /= Type "Directory" then (
+                depth = /+ this.depth 1
+                path = $"(this.path)/(Name)"
+                @Search
+            )
+        )
+    )
 })
 
 BeginItemGroup = [](
-	"アイテムグループを開始する"
-	/print "  <ItemGroup>"
+    "アイテムグループを開始する"
+    /print "  <ItemGroup>"
 )
 EndItemGroup = [](
-	"アイテムグループを終了する"
-	/print "  </ItemGroup>"
+    "アイテムグループを終了する"
+    /print "  </ItemGroup>"
 )
 
 fillterNames = @List
+
 
 sceneNames = @List
 
@@ -39,7 +75,7 @@ sceneNames.0 = "TitleScene"
 
 path = "../"
 depth = 0
-/out->file "out/test.xml"
+/out->file "ChaEngine/Out/test.xml"
 /print "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
 /print "<Project ToolsVersion=\"4.0\" xmlns=\"http://schemas.microsoft.com/developer/msbuild/2003\">"
 
@@ -62,35 +98,33 @@ $"    <Filter Include=\"未分類のSourceファイル\">
 @BeginItemGroup
 
 MakeFilter = [path : "調べるパス"]({
-	path : path,
-	@ : [](
-		/ls path [](
-			path = $"(this.path)/(Name)"
-			/if /= Type "Directory" then (
-				@MakeFilter
-			) else /if /= "../../Source/" /substr path 0 13 then (
-				localFileName = /substr path 6 0
-				fillterName =
-					/substr (localFileName) 0 /- (/length localFileName) (/length Extension)
-				elem = fillterName
-				@fillterNames.Push
-				/print
+    path : path,
+    @ : [](
+        /ls path [](
+            path = $"(this.path)/(Name)"
+            /if /= Type "Directory" then (
+                @MakeFilter
+            ) else /if /= "./ChaEngine/Source/" /substr path 0 19 then (
+                localFileName = /substr path 12 0
+                fillterName =
+                    /substr (localFileName) 0 /- (/length localFileName) (/length Extension)
+                elem = fillterName
+                @fillterNames.Push
+                /print
 $"    <ClInclude Include=\"(localFileName)\">
       <Filter>(fillterName)</Filter>
     </ClInclude>"
-			)
-		)
-	)
+            )
+        )
+    )
 })
 
-path = "../.."
+path = "."
 @MakeFilter
 
 @EndItemGroup
 
 /print "</Project>"
 /out->std
-
-/
 
 /print "再帰的に列挙終了"
