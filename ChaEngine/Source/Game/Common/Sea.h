@@ -1,5 +1,6 @@
 #pragma once
 #include <Game/Game.h>
+#include <Game/Common/SurfacePlane.h>
 
 struct SeaData
 {
@@ -12,6 +13,9 @@ struct SeaData
 	Resource<Texture> textureNormal{ "Texture/Water/water_normal.png", true };
 
 	Resource<Material> material{};
+	Resource<Surface> surface{};  ///< 面
+
+	SurfacePlane surfacePlane{ surface };  ///< 面
 };
 
 /// @brief 海

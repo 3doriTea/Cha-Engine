@@ -806,6 +806,7 @@
     <ClInclude Include="Source\Game\Common\Sky\SkyMaterial.h" />
     <ClInclude Include="Source\Game\Common\Stage\BlockType.h" />
     <ClInclude Include="Source\Game\Common\Stage\StageLoader.h" />
+    <ClInclude Include="Source\Game\Common\SurfacePlane.h" />
     <ClInclude Include="Source\Game\Common\Terrain\TerrainMaterial.h" />
     <ClInclude Include="Source\Game\Common\UICircleImageMaterial.h" />
     <ClInclude Include="Source\Game\Common\UI\Button.h" />
@@ -1204,6 +1205,7 @@
     <ClCompile Include="Source\Game\Common\Sea.cpp" />
     <ClCompile Include="Source\Game\Common\Sky.cpp" />
     <ClCompile Include="Source\Game\Common\Stage\StageLoader.cpp" />
+    <ClCompile Include="Source\Game\Common\SurfacePlane.cpp" />
     <ClCompile Include="Source\Game\Common\UI\Button.cpp" />
     <ClCompile Include="Source\Game\Common\UI\Image.cpp" />
     <ClCompile Include="Source\Game\Common\VirtualInputManager.cpp" />
