@@ -5,7 +5,7 @@
 namespace cha
 {
 	/// @brief null参照エラーを解決するためのnull object
-	struct NullObjectSystem : ObjectBase<>
+	class NullObjectSystem : public ObjectBase<>
 	{
 		// NOTE: NullObjectはSystemObjectBaseを継承せずともシステム扱い
 	};

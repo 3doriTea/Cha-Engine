@@ -911,7 +911,13 @@
     <ClInclude Include="Source\Game\TestScene\TestScene.h" />
     <ClInclude Include="Source\Game\Utility\Algorithm\TopologicalSort.h" />
     <ClInclude Include="Source\Game\Utility\File\JsonLoader.h" />
+    <ClInclude Include="Source\Game\VideoEditorScene\IVideoEditorState.h" />
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorGUI.h" />
     <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorScene.h" />
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorStateBase.h" />
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateEditting.h" />
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateHome.h" />
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateMakeProjectSetting.h" />
     <ClInclude Include="Source\Library\Library.h" />
     <ClInclude Include="Source\Library\VCUAssert.h" />
     <ClInclude Include="Source\Library\VCULog.h" />
@@ -1247,7 +1253,12 @@
     <ClCompile Include="Source\Game\TestScene\TestScene.cpp" />
     <ClCompile Include="Source\Game\Utility\Algorithm\TopologicalSort.cpp" />
     <ClCompile Include="Source\Game\Utility\File\JsonLoader.cpp" />
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorGUI.cpp" />
     <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorScene.cpp" />
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorStateBase.cpp" />
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateEditting.cpp" />
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateHome.cpp" />
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateMakeProjectSetting.cpp" />
     <ClCompile Include="Source\pch\pch.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
