@@ -25,11 +25,11 @@ public:
 
 	/// @brief 面の大きさ
 	/// @param _scale 
-	void SetScale(const Vec3 _scale);
+	void SetScale(const Vec3 _scale) { scale_ = _scale; }
 
 	/// @brief 面の解像度(1ペン)を設定する
 	/// @param _resolution 
-	void SetResolution(const uint32_t _resolution);
+	void SetResolution(const uint32_t _resolution) { resolution_ = _resolution; }
 
 private:
 	Vec3 scale_{ 1, 1, 1 };       ///< 面のワールド座標での大きさ

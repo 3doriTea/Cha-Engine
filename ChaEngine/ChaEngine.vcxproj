@@ -1301,6 +1301,9 @@
     <Image Include="Resource\UI\Image\Reticle_CrossHair.png" />
     <Image Include="Resource\UI\Image\TitleText.png" />
   </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Resource\Shader\Sea.hlsl" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets" />
 </Project>

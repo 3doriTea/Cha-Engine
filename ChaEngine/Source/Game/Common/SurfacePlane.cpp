@@ -24,6 +24,7 @@ float SurfacePlane::GetHeight(const Vec2Int _position)
 
 void SurfacePlane::Regenerate()
 {
+	heightMap_ = std::vector<std::vector<uint16_t>>(resolution_, std::vector<uint16_t>(resolution_, 0U));
 	// 地形のサーフェースを作成
 	ManagerRegistry::Ref<Dx11Manager>().Ref([this](const ComPtr<ID3D11Device>& _pDevice)
 	{
