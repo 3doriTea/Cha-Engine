@@ -117,11 +117,11 @@ namespace cha
 		template<typename T>
 		inline T& Get(const GameObject _gameObject);
 
-	private:
+//	private:
 		/// @brief オブジェクトのIdを取得する
 		/// @return オブジェクトのId
 		inline const uint64_t GetId() const override { return id_; }
-		/// @brief オブジェクトのIdをセットする
+		/// @brief 絶対に使わないでくださいオブジェクトのIdをセットする
 		/// @param _id オブジェクトのId
 		inline void SetId(const uint64_t _id) override { id_ = _id; }
 
