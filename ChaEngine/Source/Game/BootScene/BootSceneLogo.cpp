@@ -1,6 +1,7 @@
 #include "BootSceneLogo.h"
 #include <Game/NotepadScene/NotepadScene.h>
 #include <Game/SeaScene/SeaScene.h>
+#include <Game/VideoEditorScene/VideoEditorScene.h>
 
 void BootSceneLogo::Start()
 {
@@ -21,7 +22,8 @@ void BootSceneLogo::Update()
 	{
 		// ロゴの表示が終わったためシーン遷移する
 		//Get<SceneManager>().Move<NotepadScene>();
-		Get<SceneManager>().Move<SeaScene>();
+		//Get<SceneManager>().Move<SeaScene>();
+		Get<SceneManager>().Move<VideoEditorScene>();
 		return;
 	}
 
