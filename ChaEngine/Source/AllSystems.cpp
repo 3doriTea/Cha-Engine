@@ -5,6 +5,7 @@
 #include <Game/System/AnimationSystem.h>
 #include <Game/System/CameraSystem.h>
 #include <Game/System/CursorSystem.h>
+#include <Game/System/ClipboardSystem.h>
 #include <Game/System/DebugSystems/ImGuiRenderingSystem.h>
 #include <Game/System/DiscordSystem.h>
 #include <Game/System/IMESystem.h>

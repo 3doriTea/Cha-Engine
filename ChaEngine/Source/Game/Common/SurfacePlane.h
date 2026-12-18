@@ -1,6 +1,8 @@
 #pragma once
 #include <Game/Game.h>
 
+using HeightMap = std::vector<std::vector<uint16_t>>;
+
 /// @brief 板サーフェイス
 class SurfacePlane
 {
@@ -32,5 +34,6 @@ public:
 private:
 	Vec3 scale_{ 1, 1, 1 };       ///< 面のワールド座標での大きさ
 	uint32_t resolution_{ 32 };   ///< 面1辺の頂点数
+	HeightMap heightMap_{};       ///< 高さマップ
 	Resource<Surface>& surface_;  ///< 面
 };

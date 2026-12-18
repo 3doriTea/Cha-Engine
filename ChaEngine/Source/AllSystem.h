@@ -15,7 +15,6 @@ struct ImGuiRenderingSystem;
 struct DiscordSystem;
 struct EffectSystem;
 struct IMESystem;
-struct ClipboardSystem;
 struct InputSystem;
 struct OBBRenderSystem;
 struct PadInputSystem;
@@ -28,6 +27,9 @@ struct UIRaycasterSystem;
 struct UISystem;
 struct UITranslationSystem;
 struct YzMassSystem;
+struct GroundSystem;
+struct CharacterSystem;
+struct ClipboardSystem;
 struct NullObjectSystem;
 
 namespace cha
@@ -44,7 +46,7 @@ namespace cha
 		template <typename T> static constexpr size_t IndexOf()
 		{
 			constexpr bool MATCHES[] = { std::is_same_v<T, Ts>... };
-			for (size_t i = 0; i < COUNT; ++i)
+			for (size_t i = 0; i < COUNT; i++)
 			{
 				if (MATCHES[i])
 				{
@@ -78,7 +80,6 @@ namespace cha
 	    DiscordSystem,
 	    EffectSystem,
 	    IMESystem,
-		ClipboardSystem,
 	    InputSystem,
 	    OBBRenderSystem,
 	    PadInputSystem,
@@ -91,5 +92,8 @@ namespace cha
 	    UISystem,
 	    UITranslationSystem,
 	    YzMassSystem,
+	    GroundSystem,
+	    CharacterSystem,
+		ClipboardSystem,
 	    NullObjectSystem>;
 }  // namespace cha
