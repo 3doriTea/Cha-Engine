@@ -11,7 +11,7 @@
 #include "TestAlphaCube.h"
 
 #include "Terrain.h"
-#include "DebugCamera.h"
+#include <Game/Common/DebugCamera.h>
 
 #include "UI/MessageArea.h"
 

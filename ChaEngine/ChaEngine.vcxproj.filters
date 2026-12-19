@@ -22,134 +22,17 @@
     <Filter Include="Source\AllSystems">
       <UniqueIdentifier>{4B90A114-326D-4B96-BB15-7674CF89166C}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Base\Base">
-      <UniqueIdentifier>{F16353A4-A76E-47E6-AB6A-C9EB55DE18B8}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\BasePch">
-      <UniqueIdentifier>{65B798DA-BDD6-492A-9A8E-ED1B09469C1E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\ClientConfig">
-      <UniqueIdentifier>{208DEFF6-99FA-4174-ACBD-D9216216DF2E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ComInitializer">
-      <UniqueIdentifier>{9E3CA7B1-1183-4D3D-8DDF-368536CCDE0E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Component">
-      <UniqueIdentifier>{77C46CAD-31EA-4BF0-A726-111B09755F91}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Component">
-      <UniqueIdentifier>{09159763-ACF3-419A-9815-32382A704F06}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ComponentBase">
-      <UniqueIdentifier>{5A94BBDF-2B4A-432F-BD2B-4BF7841A8179}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ComponentBase">
-      <UniqueIdentifier>{48086FFF-8134-4607-BC29-5ADA93ABCA54}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ComponentPool\ComponentPool">
-      <UniqueIdentifier>{382B44B9-29B4-4608-8CA3-D5ED1B43D4BB}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ComponentPool\ComponentPools">
-      <UniqueIdentifier>{A4D84983-C9F5-4CFD-B901-C101C402BF9A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ComponentPool\ComponentPools">
-      <UniqueIdentifier>{A740DE54-8A1A-4954-A0AC-931970763732}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Base\Core\ComponentPool\ComponentPools">
       <UniqueIdentifier>{4FBC22F5-506E-42B3-9483-CBD67C334951}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ComponentPool\IComponentPool">
-      <UniqueIdentifier>{0F9EE385-1892-4918-BA87-3A060D67709D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ComponentPool\View">
-      <UniqueIdentifier>{CC6E8AFA-472C-47BE-97DF-E94E3BCC0B46}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ComponentPool\View">
-      <UniqueIdentifier>{70C36D79-A20F-40A5-B579-CE47B2562AA0}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Core\ComponentPool\View">
       <UniqueIdentifier>{B7AD0E4B-00F5-4893-8278-142F6B37242D}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Base\Core\ComponentRegistry">
-      <UniqueIdentifier>{33447278-7AA2-4B1D-A318-D0612532C189}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Dependency\DependencyLinker">
-      <UniqueIdentifier>{F7FEDF6D-1A9D-4992-8385-0437656C4D9A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Dependency\DependencyResolver">
-      <UniqueIdentifier>{008F9637-1335-423E-89F3-63BA17C528F6}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Dependency\DependencyResolver">
-      <UniqueIdentifier>{3252F23F-E4EF-4BAD-9652-59B6FC3AA6E7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\GameObject">
-      <UniqueIdentifier>{204AB029-938B-4BE9-AD46-01F63CF2EA49}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\GameObject">
-      <UniqueIdentifier>{2AB22707-0965-4D07-9DF4-8BD898C1CFCE}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\GameObjectCollection">
-      <UniqueIdentifier>{91E797F2-7E76-4961-B1EE-CA77AE7EC41E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\GameObjectCollection">
-      <UniqueIdentifier>{FB560CEB-2E70-49DE-8913-032FD6F6B7AD}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Base\Core\GameObjectCollection">
       <UniqueIdentifier>{8BE103B5-C517-4BB0-BBFA-9A34B8D3F321}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Base\Core\GameObjectElement">
-      <UniqueIdentifier>{BDDCFF3D-4B2C-43C1-8988-96EF5CDB1CB6}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\IComponent">
-      <UniqueIdentifier>{11CAF239-4926-48C1-B711-9D8739C66065}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\IObject">
-      <UniqueIdentifier>{CC871978-8076-44E0-8E40-36B7C8F6DBB3}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\IObject">
-      <UniqueIdentifier>{A671A7A6-E449-4A72-9811-30B49326B82B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\IScene">
-      <UniqueIdentifier>{6AE405B3-71F7-44AA-9609-57BDA18BF6E7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\IScene">
-      <UniqueIdentifier>{94C70A05-FD4D-48F3-99E1-3EDB8C4A6F56}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ISystemObject">
-      <UniqueIdentifier>{4CA73042-A267-430C-B943-F0D7F1145397}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Mathf">
-      <UniqueIdentifier>{8D0E9E89-3AAE-4AA9-BA3E-36B4A4B0F4E2}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\NullObject">
-      <UniqueIdentifier>{7EEEC749-C846-48B5-91C3-A9EB64A486BD}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\NullObjectData">
-      <UniqueIdentifier>{E706182E-E0CB-4B89-AB1A-3903DA2E8C17}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\NullObjectSystem">
-      <UniqueIdentifier>{35A0803C-0DBE-4B57-8053-D9ED61128D96}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ObjectBase">
-      <UniqueIdentifier>{C1D8B338-CA38-44AB-B892-57439790F8B7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ObjectBase">
-      <UniqueIdentifier>{F1CA7AD9-01DD-4ABA-B888-FDBECC5633DE}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Base\Core\ObjectBase">
       <UniqueIdentifier>{3C806680-7FFE-4C92-B0AA-905A2ADE4E0F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\PreviousComponentFlag">
-      <UniqueIdentifier>{187CF301-454F-4278-89A2-7A6E78A17AED}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\PreviousComponentFlag">
-      <UniqueIdentifier>{0A65B5BA-7FC2-419E-913B-EFB42FB6F884}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\PreviousComponentRegister">
-      <UniqueIdentifier>{18DEF0F7-58E8-4C0E-82F4-1B22020D56B0}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\PreviousComponentRegister">
-      <UniqueIdentifier>{C65C12DD-086E-4DF4-881B-9F2AF66B7ABA}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Core\Resource\Audio">
       <UniqueIdentifier>{18685C79-717B-4878-8F16-9E60F1658762}</UniqueIdentifier>
@@ -274,107 +157,8 @@
     <Filter Include="Source\Base\Core\Resource\Texture">
       <UniqueIdentifier>{A075C6FE-9A5A-4892-B4BD-DB2B3346BAC4}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Base\Core\Resource">
-      <UniqueIdentifier>{1556C370-F9CF-4CE1-8F22-EB5B58BA31B1}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource">
-      <UniqueIdentifier>{8F00A8DD-634C-4BE9-9CB5-496C5A57EA21}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ResourceManager">
-      <UniqueIdentifier>{0CC64951-AD0E-4085-8E39-D26538209E0B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ResourceManager">
-      <UniqueIdentifier>{60CD9B65-517E-4755-8342-9628501E653D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ResourceManagerInstance">
-      <UniqueIdentifier>{CF22E53D-909C-4387-96A4-F0C767B8D38A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ResourceTraits">
-      <UniqueIdentifier>{9D1AACCD-57DB-4CC4-8248-BD76A3E164BD}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ResourceTraits">
-      <UniqueIdentifier>{DBF1903F-F932-4C18-9256-557ED4032AF8}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\SceneBase">
-      <UniqueIdentifier>{A03C3E24-9754-42FC-AA6E-52A6694D5910}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\SceneBase">
-      <UniqueIdentifier>{63A7E353-9AB6-46DD-A80D-05120CE9EF6D}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Base\Core\SceneBase">
       <UniqueIdentifier>{CAA4E2B1-C130-4ADE-93A2-FC7305B4DC70}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\SystemObjectBase">
-      <UniqueIdentifier>{C5D0B4E0-34AF-44A6-BAA2-CEC569B8CFCE}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\SystemRegistry">
-      <UniqueIdentifier>{71409A6F-4F6D-47CA-A2D1-68E052EF9B8E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Color">
-      <UniqueIdentifier>{586D9447-570D-4E8B-A1F6-75BA8C75A711}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\ComponentFlag">
-      <UniqueIdentifier>{4F7B33CF-09A3-4A77-9D64-8DCA4273653F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\CoreTypeMath">
-      <UniqueIdentifier>{80908229-523D-4D26-B6BC-C8FE2E1AB40F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\FixedString">
-      <UniqueIdentifier>{FCBD5B18-2B07-4FF6-9FF7-AC422F02E9CF}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Float2">
-      <UniqueIdentifier>{4124C3C8-24C2-4BE3-A4BF-F584C2A5003E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Float4">
-      <UniqueIdentifier>{1FAB1B59-D02E-4E6E-AB2F-1C574486FF5E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Handle">
-      <UniqueIdentifier>{4DFD14B9-99D0-4DEB-9B34-4D3774404C21}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Int4">
-      <UniqueIdentifier>{912FBADF-5A12-41F6-B9B1-45972075F269}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Mat4x4">
-      <UniqueIdentifier>{820F40B4-6745-4636-BDC3-A21D3D45CEA4}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Quaternion">
-      <UniqueIdentifier>{8084395E-DE67-4E86-9C14-7D3326C4BFE5}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Type4T">
-      <UniqueIdentifier>{162692D7-6FC8-48CD-BF18-56143E320691}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Vec2">
-      <UniqueIdentifier>{8BCDFB19-A76A-4210-994F-FA1CF2E61E88}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Vec2Int">
-      <UniqueIdentifier>{645D8BF6-25DB-4278-8F1F-9D270372279A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Vec2T">
-      <UniqueIdentifier>{9DD8DCDD-6963-45FC-AC84-21E81492FE52}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Vec3">
-      <UniqueIdentifier>{3896B782-0C80-4F02-A5A6-AD8037EBFF0C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Vec3Int">
-      <UniqueIdentifier>{1E16D03A-98E5-4811-9259-DEA9848FA91D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\Vec3T">
-      <UniqueIdentifier>{16C359A2-6B25-48C7-9A10-5DAF7E0F3371}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\CoreType\XMOperator">
-      <UniqueIdentifier>{588BF5EB-EC2D-4526-971B-578CC1A167D7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\EntryPoint\EntryPoint">
-      <UniqueIdentifier>{2A221E43-018F-46C8-B3DA-0FF3ED9748C7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\EntryPoint\EntryPoint">
-      <UniqueIdentifier>{7A996208-C906-4C32-9144-E7C302BC46C5}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\GameLoop">
-      <UniqueIdentifier>{78BD92FA-7A1F-4D85-9490-472D3BD91B35}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\GameLoop">
-      <UniqueIdentifier>{AEAA4CFA-8C4A-43EF-BF35-B57B902675AB}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Manager\AudioManager\AudioPlayer">
       <UniqueIdentifier>{9F3C4A97-7527-49B7-A57F-1F99DC247A0E}</UniqueIdentifier>
@@ -382,23 +166,8 @@
     <Filter Include="Source\Base\Manager\AudioManager\AudioPlayer">
       <UniqueIdentifier>{C2B39010-6207-4370-9238-6A00EF9AF05A}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Base\Manager\AudioManager">
-      <UniqueIdentifier>{5D4DDE5C-8691-48FF-8A3D-16CDEC573077}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\AudioManager">
-      <UniqueIdentifier>{DDB07018-7F11-45F5-90CE-7914A13C9229}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Base\Manager\D2DManager\TextMetricsResult">
       <UniqueIdentifier>{9A953044-A6E9-4CB4-8FD4-9B28FC331842}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\D2DManager">
-      <UniqueIdentifier>{BBE37648-9557-4325-AEB5-6098DB46B67A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\D2DManager">
-      <UniqueIdentifier>{D45B390C-D19D-405D-AFA2-0CD0B5371B0B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\DeltaTime">
-      <UniqueIdentifier>{B1CF4A6C-890D-44AA-94CD-43A005781879}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Manager\Dx11Manager\BlendStater">
       <UniqueIdentifier>{216D3DA4-CA70-488A-8103-FAA8CE04E026}</UniqueIdentifier>
@@ -415,77 +184,14 @@
     <Filter Include="Source\Base\Manager\Dx11Manager\DepthStateType">
       <UniqueIdentifier>{57BCC330-229B-46B7-9599-E3EA07F55EAB}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Base\Manager\Dx11Manager">
-      <UniqueIdentifier>{3ED164F7-5997-42F2-9BD0-EE0DE9D9DCB6}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\Dx11Manager">
-      <UniqueIdentifier>{3EBEC529-A96F-4EF9-9A63-65000A937367}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Base\Manager\FogManager\FogMaterial">
       <UniqueIdentifier>{4976D583-C0FA-4E08-BCAB-8F7DA14BEC59}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\FogManager">
-      <UniqueIdentifier>{6927DA51-3001-431C-8760-1EE4EBEBF694}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\FogManager">
-      <UniqueIdentifier>{5E2B5C3E-C197-41E2-B317-453FDB25DE05}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\GameTimeManager">
-      <UniqueIdentifier>{158BF8E1-0FD9-4877-9DB2-1672F324D8C9}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\GameTimeManager">
-      <UniqueIdentifier>{9E2A9A3E-94C5-4216-A1A7-1AB814797692}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\IGameLoopCallable">
-      <UniqueIdentifier>{B01E4BAE-9F0E-4179-9877-AC9B70F109C7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\IManager">
-      <UniqueIdentifier>{FDB492E3-755A-43CA-AC66-EBE1C463E28A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\IMEManager\IMEInput">
-      <UniqueIdentifier>{4ECBFA45-51D4-4122-8939-F0F02C01DE38}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\IMEManager\IMEInput">
-      <UniqueIdentifier>{5F6735C5-8CCD-4B8B-B43A-9DCA250CA982}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\ImGuiManager">
-      <UniqueIdentifier>{6324733A-68FB-4B87-9F34-ED14E7F4D26A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\ImGuiManager">
-      <UniqueIdentifier>{E32D7D1A-7532-4B84-AD02-E4E57C82772E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\IssueManager">
-      <UniqueIdentifier>{2832FA34-FCFB-488A-B918-96368D5D7D5F}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Manager\LightManager\LightMaterial">
       <UniqueIdentifier>{2847E3FA-4667-4405-BA5E-51920BA4F0EA}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Base\Manager\LightManager">
-      <UniqueIdentifier>{75336B6E-AD5A-433A-9153-6C8A237E592D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\LightManager">
-      <UniqueIdentifier>{2B27467F-FE0C-47F1-B8BB-5CBD8C90B915}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\RawMouseInput\MouseCode">
-      <UniqueIdentifier>{15BA52BA-5D85-485B-8023-99AE9D95B570}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\RawMouseInputManager">
-      <UniqueIdentifier>{6A6C5CAF-2E4F-4A81-9316-CC4B41CFA1AF}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\RawMouseInputManager">
-      <UniqueIdentifier>{C7995359-3E97-4156-9A72-CBFCC66C2454}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\SceneManager">
-      <UniqueIdentifier>{7579F778-0164-492F-83C7-AA9A6FB10F9C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\SceneManager">
-      <UniqueIdentifier>{C7AECC2D-C349-4B0F-BA14-557C9848FA19}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Base\Manager\SceneManager">
       <UniqueIdentifier>{A55E2FF5-E52E-4FE7-ADCC-835FD3124C4E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\ScreenSize">
-      <UniqueIdentifier>{94B992BB-0E4D-4D53-A046-D53747D80596}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Manager\UIManager\UILayerOrder">
       <UniqueIdentifier>{209BF402-21A9-4AEE-85B5-4E85C5E62DC5}</UniqueIdentifier>
@@ -493,401 +199,29 @@
     <Filter Include="Source\Base\Manager\UIManager\UIRenderElement">
       <UniqueIdentifier>{FFDC4476-F206-47FD-86BA-E1F1364EACB7}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Base\Manager\UIManager">
-      <UniqueIdentifier>{E2F6CFC9-3E59-46A6-AE57-D1216AC403C9}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\UIManager">
-      <UniqueIdentifier>{E788AB43-42FA-4E13-AF94-74A6BFC18F22}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\WinMessageManager">
-      <UniqueIdentifier>{EA4A0655-8AC9-4777-BCCF-12FCB5839439}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\WinMessageManager">
-      <UniqueIdentifier>{F3879E76-B8EC-4599-8A98-ED3E7AD03BF1}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\WinWindowManager">
-      <UniqueIdentifier>{C4C98136-50D3-485C-B3C4-A64D202321E2}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\WinWindowManager">
-      <UniqueIdentifier>{068AFFD6-7D10-44D8-96C9-52409A0BB40C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\ManagerRegistry">
-      <UniqueIdentifier>{45E9B91D-4A1F-4A05-9ABE-824D8BB77032}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\ManagerRegistry">
-      <UniqueIdentifier>{5AECE84E-9572-4F29-888C-81F4EF3D9D1B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Utility\HashCombine">
-      <UniqueIdentifier>{607980C4-42D1-4BBD-AFB7-DD5578056CBF}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\framework">
       <UniqueIdentifier>{28F698AE-B8C8-4C4B-9192-EEDCB0B8688C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\BootScene\BootScene">
-      <UniqueIdentifier>{48AA860A-8BE8-433F-A5EE-7FD03E321618}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\BootScene\BootScene">
-      <UniqueIdentifier>{CF12F503-3473-4BFE-A0C1-2474FA70AC08}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\BootScene\BootSceneBackground">
-      <UniqueIdentifier>{A8590BDF-EAE4-4886-A2A4-976B2FFB62A7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\BootScene\BootSceneBackground">
-      <UniqueIdentifier>{7C10F70F-F442-44EF-95CC-2DE9743A4165}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\BootScene\BootSceneLogo">
-      <UniqueIdentifier>{E1A202C8-70AD-4FB6-AFE5-FA73F0B0DBAE}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\BootScene\BootSceneLogo">
-      <UniqueIdentifier>{D469250D-02FA-4670-82D4-7B619E8DD477}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\Canvas">
-      <UniqueIdentifier>{F51DB5B9-1A2C-4102-9481-719F5EF1D0CA}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\Canvas">
-      <UniqueIdentifier>{36AFD7C0-560C-4659-A6E9-2E6BD72BCCDB}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\ChunkLoader\IWorldLoader">
-      <UniqueIdentifier>{CC6FFCE5-4777-4899-B8D7-65FEE3D6F634}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\EffectObject">
-      <UniqueIdentifier>{26250152-7395-451C-BB68-77AD223E32C1}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\EffectObject">
-      <UniqueIdentifier>{1976625D-9568-4856-A3FC-D820FBAFA0DF}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\GameManager">
-      <UniqueIdentifier>{36E21075-3448-4C95-93AA-3D9E10F6409E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\GameManager">
-      <UniqueIdentifier>{8364A1EB-9BC2-461D-81C5-3113DC68B347}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\PerlinNoise">
-      <UniqueIdentifier>{56B23C77-C4DA-4DF7-93DE-856B399078C8}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\SceneType">
-      <UniqueIdentifier>{49FC6F01-C758-43D0-8EE2-DFC06A1C133E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\ScoreManager">
-      <UniqueIdentifier>{42E9EC8F-0E89-4B41-AFFF-549CB1304BEC}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\ScoreManager">
-      <UniqueIdentifier>{31F90FC3-264B-4CC5-BE2D-A8F03101C5E1}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\Sea">
-      <UniqueIdentifier>{EA5851C8-16AE-4A6F-A6EC-E431FA0EE13B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\Sea">
-      <UniqueIdentifier>{82D41E0D-66A3-469E-9372-942D6D3F317A}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\Common\Sky\SkyMaterial">
       <UniqueIdentifier>{B3B1CA6E-F6AF-44BD-88FB-00EDEBB9AEB7}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Game\Common\Sky">
-      <UniqueIdentifier>{4375A4F7-1578-448E-BD80-B9B19B1FB162}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\Sky">
-      <UniqueIdentifier>{3868778E-07F7-45BE-8CBF-8EA6414DD7FC}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\Stage\BlockType">
-      <UniqueIdentifier>{C40F0F20-44C8-4D92-A539-7DAAAA7F5CBB}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\Stage\StageLoader">
-      <UniqueIdentifier>{A523CE0D-EB8D-4FED-8295-0B4572F39099}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\Stage\StageLoader">
-      <UniqueIdentifier>{37D0133F-9A54-432F-92F0-48659716B0E5}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Game\Common\Stage\StageLoader">
       <UniqueIdentifier>{66BD643D-E6E0-4F5A-9D3E-DC699DA44BF8}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\SurfacePlane">
-      <UniqueIdentifier>{5D7BD4FF-C01E-4AAB-AD3C-8B40603E54F2}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\SurfacePlane">
-      <UniqueIdentifier>{07CE3348-E294-4594-BCBA-09141A65442D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\Terrain\TerrainMaterial">
-      <UniqueIdentifier>{8121A6C1-21AB-454F-869C-C85C7A67F4F5}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\Common\UI\Button\ButtonText">
       <UniqueIdentifier>{3310C34B-8474-4FFE-81B9-0D4FD3B988FF}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Game\Common\UI\Button">
-      <UniqueIdentifier>{7B50E8F6-3128-4489-A896-9F459F662ABA}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\UI\Button">
-      <UniqueIdentifier>{083DA846-4C53-4800-9C60-0CE43EDD253A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\UI\Image">
-      <UniqueIdentifier>{F04D674D-0C2E-4020-BDDA-0B207C34D6CE}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\UI\Image">
-      <UniqueIdentifier>{FC0DA960-BD35-441E-A6D0-68766C1A5964}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\UICircleImageMaterial">
-      <UniqueIdentifier>{B626EFDD-6FCA-4EC4-8776-F5ECA9E30A70}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\Utility\ISizedBuffer">
-      <UniqueIdentifier>{166E08E7-5164-4C88-AA3A-981B31AA7BE4}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\Utility\SizedBuffer">
-      <UniqueIdentifier>{665E6A8D-5BAC-4E55-897A-1AC52444BB08}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\VirtualInputManager">
-      <UniqueIdentifier>{926338C0-F1C2-46B8-BBFA-F5A98DCC8460}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\VirtualInputManager">
-      <UniqueIdentifier>{35CDECB8-8DA7-40C0-8167-B78C13B0ED8C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\AI\AIMainState">
-      <UniqueIdentifier>{ED4DDBE7-5185-4C2E-A67E-824A51AA2E82}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\AI\AIVillager">
-      <UniqueIdentifier>{11768FA1-83FF-4952-AD01-68AAEEECDC76}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\AI\BaseAI">
-      <UniqueIdentifier>{870BFAEE-1414-436A-AEF2-EDCBB75C482B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\AI\IAI">
-      <UniqueIdentifier>{5AEBE6EF-855A-460A-9C84-0048A255AEC8}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\DynamicOBB\OBBHitInfo">
-      <UniqueIdentifier>{5F0577E3-FC6C-4CD6-AD50-3A0A35548CD5}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\DynamicOBB">
-      <UniqueIdentifier>{2B119A68-E2F3-47A8-B226-E6EF7B093D7C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\DynamicTransform">
-      <UniqueIdentifier>{2B249DD1-3700-43A5-87E6-101FB705B10D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\EffectPlayer\EffectPlayer">
-      <UniqueIdentifier>{86D72781-01AD-4F4D-87D3-F501CB14850D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\EffectPlayer\EffectPlayer">
-      <UniqueIdentifier>{FE514EF3-F058-43D2-9FFB-65B6180B5212}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\ImTransform">
-      <UniqueIdentifier>{4521F2C2-2A8F-405D-8BB9-D0A31D3DD806}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\Name">
-      <UniqueIdentifier>{FE39159B-A055-4504-A3D3-46822F829A25}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\OBBRenderer">
-      <UniqueIdentifier>{679A2CF9-2A8F-4383-B629-84F33ABFAB0A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\RigidBody">
-      <UniqueIdentifier>{2EE1F510-D4AD-47C9-97A0-FC7DA081BCE2}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\SoundManager">
-      <UniqueIdentifier>{FF0D2F5E-B378-44F8-8DD8-79E5B9C1021A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\SoundManager">
-      <UniqueIdentifier>{C8FD8016-9EA7-4EA7-8FE5-34E65E659614}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\StaticOBB">
-      <UniqueIdentifier>{4A4A1C45-18B0-42E9-87E2-614064DB9534}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\Tag">
-      <UniqueIdentifier>{830C969B-1212-46FB-BA14-BED97D929D08}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\Tag">
-      <UniqueIdentifier>{47167ABC-7AEE-4E83-98EA-DF0C415D7115}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Game\Component\Transform\TransformMaterialProperty">
       <UniqueIdentifier>{6EEA8CF9-AEC7-438B-92BA-D8C8D299FD0A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\Transform">
-      <UniqueIdentifier>{6B38B812-18BC-42D9-864B-A65DCD3E5724}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\Transform">
-      <UniqueIdentifier>{51AA05B2-5F1D-4689-BA60-6912CDC00FC9}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\TransformAnimator">
-      <UniqueIdentifier>{A1BF6BD5-EEF5-41EA-B688-653578DFB367}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\TransformAnimator">
-      <UniqueIdentifier>{F951434C-405D-4619-B520-A7F00413671B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\UI\UIImage">
-      <UniqueIdentifier>{EC74E007-0DD0-4597-9899-3D9475E937AE}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\UI\UIImageCircle">
-      <UniqueIdentifier>{8043AE6E-0C26-4C2E-9281-BC4885B8C0E6}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\UI\UIRaycastTarget\UIRaycastTargetState">
-      <UniqueIdentifier>{EB0D8E5C-DA8E-42A7-AFC5-985AFBD6F99D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\UI\UIRaycastTarget">
-      <UniqueIdentifier>{8AA5A2F1-9294-4DE5-8053-E32ED690C4B0}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\UI\UIText">
-      <UniqueIdentifier>{BC5135BF-0B53-4D19-B733-245EEA5D64D3}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\UI\UITransform\UITransformMaterial">
-      <UniqueIdentifier>{7374E493-3810-4F21-AFE6-7000F17AD30F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\UI\UITransform">
-      <UniqueIdentifier>{B60B5DED-1080-44AE-BA7D-4BAEA2C5F1F0}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\UI\UIWorldBinder">
-      <UniqueIdentifier>{BADBD455-9798-4BEF-88D3-3D97C4211C7E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Game">
-      <UniqueIdentifier>{E55B8B3E-1FEE-4A65-B4D8-F6709DBA6EDD}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\Manager\SessionManager\InSessionStatus">
       <UniqueIdentifier>{1B1B1F67-9BFB-464C-B024-7931B12C43C7}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Game\Manager\SessionManager">
-      <UniqueIdentifier>{522F4D5A-722C-4DA8-97A3-DA147D800B16}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Manager\SessionManager">
-      <UniqueIdentifier>{F4A48646-352F-4D52-B845-78749ED4A083}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\ENetSendMode">
-      <UniqueIdentifier>{98D5F22B-0AC8-4887-B5A5-3F17E30C73E3}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\ENetTransport">
-      <UniqueIdentifier>{E0A5A5A8-AAE1-41CC-93DD-DDC697222505}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\ENetTransport">
-      <UniqueIdentifier>{5BCE6734-1B2D-4E3F-80E1-15C9462CB276}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\INetworkMessage">
-      <UniqueIdentifier>{FB161BD2-A62B-4BF0-A3BB-748B98941EEC}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\INetworkMessage">
-      <UniqueIdentifier>{F0F8F9F7-A8A2-44D5-80F1-9F3A55F7838F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\MessageConverter">
-      <UniqueIdentifier>{79EB37DB-FB37-4BB2-AFF6-EEB0E9E1B595}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\MessageConverter">
-      <UniqueIdentifier>{46728905-1524-4B84-8650-AC6865D723EA}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\MessageRegistry">
-      <UniqueIdentifier>{1114FEDD-95E6-4BC0-9466-E803C8063173}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\MessageRegistry">
-      <UniqueIdentifier>{47DDB709-1097-4757-8AFD-EE8F2E0E574F}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Game\Network\MessageRegistry">
       <UniqueIdentifier>{9335EC61-3077-4D7D-A3E8-F6FF8534338F}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Game\Network\NetworkReplicationManager">
-      <UniqueIdentifier>{26F0C911-B3D1-4BE4-8AB6-ACFED6D2A558}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\NetworkSessionManager">
-      <UniqueIdentifier>{6513327E-8957-43E8-933B-1ABA491DB96C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\NetworkSessionManager">
-      <UniqueIdentifier>{4CC5077B-9B72-4D35-9D6A-F95E6AC5892E}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Game\Network\NetworkSessionManager">
       <UniqueIdentifier>{DC1C24BA-9FA0-4B79-9D3F-5949F0EB7EF0}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\Protocols\FinishGame">
-      <UniqueIdentifier>{DB96F00D-75ED-4A43-BFA6-513B3FAD6336}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\Protocols\JoinOk">
-      <UniqueIdentifier>{9F45DEF6-6F90-4E0B-B64C-4FA06228CF45}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\Protocols\JoinRoom">
-      <UniqueIdentifier>{4017A9A3-4AE2-41E5-9909-62142BF09EE7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\Protocols\LeaveRoom">
-      <UniqueIdentifier>{9F04E776-ABDB-4519-9DF3-CCDE508D90C4}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\Protocols\LoadedTerrain">
-      <UniqueIdentifier>{223D8F75-6304-441C-BA9F-B882F6646331}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\Protocols\LobbyMembers">
-      <UniqueIdentifier>{A7DDBD81-2636-4EED-AF97-AEB1DB4979C9}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\Protocols\ReadySelf">
-      <UniqueIdentifier>{CBAE706F-3E25-40F6-8B95-0A0EA4FCD4D6}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\Protocols\ResultInfo">
-      <UniqueIdentifier>{BA3FEE9C-C9C8-4858-8492-1D5F2740B45D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\Protocols\StartedGame">
-      <UniqueIdentifier>{374394A0-7F6D-4FDF-A974-D935729645F7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\Protocols\StartGame">
-      <UniqueIdentifier>{87562E70-69B5-44DA-BAAD-C0FCFD0A5893}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\Protocols\UpdatedPlayers">
-      <UniqueIdentifier>{39FC48D1-1DC4-4B30-B2B2-05FAA441E2CB}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\Protocols\UpdatePlayer">
-      <UniqueIdentifier>{ACF9939A-A105-45B4-B53A-19F988553F0B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\ProtocolType">
-      <UniqueIdentifier>{C11539B1-D5C8-443C-8D42-C1D822FB8D47}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NoteCursor">
-      <UniqueIdentifier>{3E2BDF44-8134-442F-8E21-0A919605B6D7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NoteCursor">
-      <UniqueIdentifier>{46E64B46-0C06-4070-A911-2F47F76349C3}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NoteCursorVertical">
-      <UniqueIdentifier>{7D19C1AF-077A-4FEA-8DA3-9E6449DCE505}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NoteCursorVertical">
-      <UniqueIdentifier>{03803D0D-D9C4-44A0-BF99-A343D766145B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NoteFrame">
-      <UniqueIdentifier>{E283DEB6-EDE0-4C9B-9FE8-2FD992CE7932}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NoteFrame">
-      <UniqueIdentifier>{4E7CEC48-3C08-411E-83B2-74484AC3DC6F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NoteInput">
-      <UniqueIdentifier>{5B96ACF0-4D29-417D-A728-1773FEC08D2F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NoteInput">
-      <UniqueIdentifier>{3F71BC37-EAF2-44B8-9D24-9BC01C684E79}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NotepadScene">
-      <UniqueIdentifier>{21BEA001-BB71-4552-AC9D-A54245B0B5AC}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NotepadScene">
-      <UniqueIdentifier>{F2789730-5476-4D40-89C0-D9C04BF1C96C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NoteStatus">
-      <UniqueIdentifier>{D8DC9D85-E759-4CB7-9622-CB06AF1EFDF4}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NoteStatus">
-      <UniqueIdentifier>{1C24ACEA-F27E-409A-B34A-2329DD3A7D29}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NoteStatusChangedCallback">
-      <UniqueIdentifier>{30540B9A-D49A-498C-A036-4D4F43F937A0}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NoteText">
-      <UniqueIdentifier>{E6A58E73-D484-4D02-841C-157A9963293E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\NotepadScene\NoteText">
-      <UniqueIdentifier>{C2CEB3A7-1F93-4120-97C5-EC152B069E6F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\DebugCamera">
-      <UniqueIdentifier>{8ECC04FF-665C-456F-9928-A2F78E4C690B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\DebugCamera">
-      <UniqueIdentifier>{726ABF94-0EB6-4237-A3E2-75DD09058CDF}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\Entity">
-      <UniqueIdentifier>{B522055F-7838-4494-A660-04758CB37E4E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\IPlayer">
-      <UniqueIdentifier>{C0C1D6AD-DFD8-41D7-A87D-CC0113924DB2}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\Player">
-      <UniqueIdentifier>{733DAB57-057B-4B61-B8BE-15ABB92BD63E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\Player">
-      <UniqueIdentifier>{61500F6C-558F-46D4-AB83-71D17B705FEB}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\PlayScene\PlayerCamera\CameraSpectator">
       <UniqueIdentifier>{C935CAB9-8897-4DA4-847E-822350B3FDAD}</UniqueIdentifier>
@@ -907,71 +241,8 @@
     <Filter Include="Source\Game\PlayScene\PlayerCamera\PlayerCameraCommon">
       <UniqueIdentifier>{A0977DE5-426F-4591-8C0D-623C0F6963ED}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayerCamera">
-      <UniqueIdentifier>{A413D898-9C9F-415F-AEDF-91A708CD40A9}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayerCamera">
-      <UniqueIdentifier>{0CBF3BDC-FBE5-4481-B296-EC764D391248}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayerConfig">
-      <UniqueIdentifier>{7852AFCE-6486-45C8-BACE-5A6892BF7699}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayerConfig">
-      <UniqueIdentifier>{EC734F17-0151-4769-8104-A457A2683778}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayerInput">
-      <UniqueIdentifier>{0D65F275-4E1D-4333-A80E-FFDBC27D7292}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayerInput">
-      <UniqueIdentifier>{0FC31CA3-407D-47F9-9B1A-2B073A66E569}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayerState">
-      <UniqueIdentifier>{D5551C9F-E1D7-42F3-9D6E-93C6740BA0C8}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayScene">
-      <UniqueIdentifier>{FD3AE6A1-9E75-4A58-B7FB-74E20C5C38E3}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayScene">
-      <UniqueIdentifier>{83AEC581-CFF7-4AAD-9A4C-FE6904B814E0}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\Stake">
-      <UniqueIdentifier>{2A755EFF-F0DF-418D-84A5-ECA258797BCC}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\Stake">
-      <UniqueIdentifier>{1FC9DC2B-30A3-4DBA-886F-AFDDF5081EC1}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Game\PlayScene\Terrain\TerrainCommonResource">
       <UniqueIdentifier>{55AAAF2B-C9D5-4947-8847-B3813D5CD995}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\Terrain">
-      <UniqueIdentifier>{5EE6A9BB-5B78-4573-B304-96D59BBEB497}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\Terrain">
-      <UniqueIdentifier>{A63ECE9A-9E5D-4DC6-B4F4-74BFA02C15B1}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\TerrainMapChunk">
-      <UniqueIdentifier>{E113ECD6-AC09-424B-A3C7-C51190A800A0}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\TerrainMapResolution">
-      <UniqueIdentifier>{5BDFA142-311A-4B1E-A9AB-B67FDA2A1598}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\TerrainParts">
-      <UniqueIdentifier>{9FCEE43E-B0F1-4DEB-8F8F-B67D859991A8}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\TerrainParts">
-      <UniqueIdentifier>{0D72AB25-43F6-460E-A659-E6A3AB5BCE24}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\TestAlphaCube">
-      <UniqueIdentifier>{A0DAD0DB-07E5-465F-B5B6-F18EC0D2461D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\TestAlphaCube">
-      <UniqueIdentifier>{916F3ADC-DB61-46E9-BCC3-4AD0E29BC89E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\UI\HorizontalGauge">
-      <UniqueIdentifier>{CBFEDA72-0168-476E-A3B1-5E77DB070522}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\UI\HorizontalGauge">
-      <UniqueIdentifier>{CD710EA1-4153-4404-9F50-335FD469C17F}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\PlayScene\UI\MessageArea\MessageAuthor">
       <UniqueIdentifier>{A5BB85B2-AE8F-4A14-97AD-A79641833008}</UniqueIdentifier>
@@ -984,18 +255,6 @@
     </Filter>
     <Filter Include="Source\Game\PlayScene\UI\MessageArea\MessageText">
       <UniqueIdentifier>{DE525FFD-A2AE-4B59-A03A-C377CA6EF7C3}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\UI\MessageArea">
-      <UniqueIdentifier>{1EAF5E56-CBB2-48FB-8BE8-2785853D260E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\UI\MessageArea">
-      <UniqueIdentifier>{3983152F-7576-4CD6-B8D5-79645C929185}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\SeaScene\SeaScene">
-      <UniqueIdentifier>{516B73E5-5EBA-412D-A44F-E8A670109FEC}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\SeaScene\SeaScene">
-      <UniqueIdentifier>{95934935-C6CC-4C8C-9BC9-A554864B2A47}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\System\AbstructInputSystem\IInput">
       <UniqueIdentifier>{BE652155-AE6F-4AF6-9FEA-400D35E231F7}</UniqueIdentifier>
@@ -1031,64 +290,10 @@
       <UniqueIdentifier>{83984975-876D-4319-B317-78BD2E4AB0D3}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\System\AbstructInputSystem">
-      <UniqueIdentifier>{F8FF3311-8280-4975-BC40-2903E7DC10C9}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem">
-      <UniqueIdentifier>{35CC9F79-BBA7-4B08-8C13-C2042A428035}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem">
       <UniqueIdentifier>{C8718D21-BE4E-4FD9-888E-83A581702B28}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AnimationSystem">
-      <UniqueIdentifier>{23244CE3-8415-46F2-9206-32D0EE0988FF}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AnimationSystem">
-      <UniqueIdentifier>{81BC2EA0-1370-464A-84CF-376C255C7B6B}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\System\CameraSystem\CameraMaterialProperty">
       <UniqueIdentifier>{5A804F32-A087-42BC-8682-6DF744915ADE}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\CameraSystem">
-      <UniqueIdentifier>{57AF061C-23E6-4289-B46C-D37B1F4EECCB}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\CameraSystem">
-      <UniqueIdentifier>{3417FF90-5FEF-44C1-83BA-16FB1E35563B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\ClipboardSystem">
-      <UniqueIdentifier>{6C49EF92-E6C6-482D-A038-787D4D7928DC}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\ClipboardSystem">
-      <UniqueIdentifier>{298C13FE-924D-4D03-BF9B-274D2FE5D4AB}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\CursorSystem">
-      <UniqueIdentifier>{D6CD2C9A-0FF3-40BE-AD4F-D18A1A3B66CC}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\CursorSystem">
-      <UniqueIdentifier>{D639F130-0F6B-4A45-8889-25613EE42CE9}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\DebugSystems\ImGuiRenderingSystem">
-      <UniqueIdentifier>{6BDD1703-E9AC-4CA0-B54C-E4EEAF8BB999}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\DebugSystems\ImGuiRenderingSystem">
-      <UniqueIdentifier>{7066F4A2-BB3B-4D7A-B207-47192C50C4BD}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\DiscordSystem">
-      <UniqueIdentifier>{CE75FD4A-8D58-4F27-AF2B-770697E51133}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\DiscordSystem">
-      <UniqueIdentifier>{9DB75DF0-EA2D-4447-838F-C54F895962BF}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\EffectSystem">
-      <UniqueIdentifier>{90582D1D-D53A-4080-8A8C-9B42FB9C35A5}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\EffectSystem">
-      <UniqueIdentifier>{34DB60B3-50AA-442A-8B37-2979B2968693}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\IMESystem">
-      <UniqueIdentifier>{F1F2C051-F837-4D68-A91E-F85830B5BE61}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\IMESystem">
-      <UniqueIdentifier>{6B09FEA1-7DA1-45F7-9BDA-B5CF1061ECBB}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\System\InputSystem\InputDirectionType">
       <UniqueIdentifier>{4FB0C114-0DBE-44AB-9A8D-F10E5DA151E0}</UniqueIdentifier>
@@ -1099,140 +304,17 @@
     <Filter Include="Source\Game\System\InputSystem\MouseCode">
       <UniqueIdentifier>{28293B8F-7CFB-4E08-881E-0AFAA1A865F6}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Game\System\InputSystem">
-      <UniqueIdentifier>{1AB4B7B7-C6B0-4E5D-BF76-37B2F429E6C2}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\InputSystem">
-      <UniqueIdentifier>{028B8840-71AD-4E82-96B5-BA1B10EFD120}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Game\System\OBBRenderSystem\DebugOBBMaterial">
       <UniqueIdentifier>{31E079BD-745A-4F79-8663-1F9B661C53FE}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\OBBRenderSystem">
-      <UniqueIdentifier>{B589EA22-BC4F-4347-9075-01D296686C8B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\OBBRenderSystem">
-      <UniqueIdentifier>{EE150705-6D4A-4A3A-A6C0-CA359DE509AB}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\PadInputSystem">
-      <UniqueIdentifier>{9C1CC870-4AAA-4A3C-9AAE-C54938347532}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\PadInputSystem">
-      <UniqueIdentifier>{5CC8338E-C5EA-40FB-A642-2ACC7CA62085}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\PhysicsSystem">
-      <UniqueIdentifier>{10C01D9E-A2BD-46F0-B181-0FE9D7D3A371}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\PhysicsSystem">
-      <UniqueIdentifier>{8B0B8330-85B9-434B-AE18-62B4E10037E8}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\System\RaycastSystem\RaycastHitInfo">
       <UniqueIdentifier>{8F52A561-CDF1-44A2-8E7F-469B215F4505}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Game\System\RaycastSystem">
-      <UniqueIdentifier>{B2794DB8-3743-46EB-99CF-AD08CB8293AA}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\RaycastSystem">
-      <UniqueIdentifier>{382FFDC8-C960-45CC-A2DD-2C9CE4FBCEC1}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\ShaderCompiler">
-      <UniqueIdentifier>{5286E204-EC0C-4F92-B2C3-2D4ED62CDB8E}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Game\System\ShaderTimeSystem\TimeMaterialProperty">
       <UniqueIdentifier>{251C3A1A-9FBE-4470-8466-0A169DBC5841}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Game\System\ShaderTimeSystem">
-      <UniqueIdentifier>{571B9A85-4CF6-4FFD-AE79-A6217D2F4A8D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\ShaderTimeSystem">
-      <UniqueIdentifier>{7D333619-D224-4F2D-87AB-A2772ADBEC2D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\TranslationSystem">
-      <UniqueIdentifier>{DDF9C05C-6175-4195-A2DD-318AA938B6A2}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\TranslationSystem">
-      <UniqueIdentifier>{F12DE657-CB0F-4645-B517-63EC374E50A6}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\UIRaycasterSystem">
-      <UniqueIdentifier>{03221495-1028-47C7-AAC5-E8610278900A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\UIRaycasterSystem">
-      <UniqueIdentifier>{01868885-DFB6-4B98-B8BB-4142326D53EB}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Game\System\UISystem\SpriteRendererMaterial">
       <UniqueIdentifier>{3DF70DDD-960B-4023-B49C-961903E1963E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\UISystem">
-      <UniqueIdentifier>{6F1D77DC-58F1-4C08-81E9-50C728582759}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\UISystem">
-      <UniqueIdentifier>{383845D1-9403-432D-A410-1A8B97969A2B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\UITranslationSystem">
-      <UniqueIdentifier>{D18073F2-AB15-432D-BC97-7133247EA65E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\UITranslationSystem">
-      <UniqueIdentifier>{C5A82ECA-3E35-4FBC-A5F2-5381B30C329F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\YzMassSystem">
-      <UniqueIdentifier>{BB04E7C6-4A89-4EC1-8E00-50344D0453FD}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\YzMassSystem">
-      <UniqueIdentifier>{8E054276-9372-4562-B8A3-63A0B89C12CE}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Terrain\TerrainPlane">
-      <UniqueIdentifier>{8B4661D0-B1D0-4974-B365-720424B61A3B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Terrain\TerrainPlane">
-      <UniqueIdentifier>{F7EBEBD7-8347-4D37-8A28-DEC1E4A8AF0C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\TestScene\LifeChecker">
-      <UniqueIdentifier>{A86BE198-CE6B-421C-916F-B22E8653C93C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\TestScene\LifeChecker">
-      <UniqueIdentifier>{60544133-0965-4799-ABBB-7C4F4E1047DB}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\TestScene\SceneTester">
-      <UniqueIdentifier>{9EF3AD7C-4B7B-4BE0-8E5C-9B5897690566}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\TestScene\SceneTester">
-      <UniqueIdentifier>{7E2FB642-6C8D-4785-BF4B-5D24BF70D3D6}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\TestScene\TestScene">
-      <UniqueIdentifier>{C8180A5D-45E7-4F27-AA08-9A7A227E4C2F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\TestScene\TestScene">
-      <UniqueIdentifier>{627B064E-854E-4873-A286-6DDC68346A0B}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Utility\Algorithm\TopologicalSort">
-      <UniqueIdentifier>{8D477551-5130-41DE-936A-5498E9C7AEF5}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Utility\Algorithm\TopologicalSort">
-      <UniqueIdentifier>{4592507B-296C-4FD3-A1B2-212D4769B985}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Utility\File\JsonLoader">
-      <UniqueIdentifier>{BEBE0C70-023E-4109-959C-ACEAFC002267}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Utility\File\JsonLoader">
-      <UniqueIdentifier>{9B41AE99-A6D8-409F-850F-9AE68DB2716F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Library\Library">
-      <UniqueIdentifier>{8A99F2E3-6E46-47EA-BD56-314C66A8D870}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Library\VCUAssert">
-      <UniqueIdentifier>{D1A6E111-C657-440E-84D5-F8440C76D1CF}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Library\VCULog">
-      <UniqueIdentifier>{04644024-00DE-4324-8BA9-ED833CF92B79}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Library\VCUWide">
-      <UniqueIdentifier>{2E6D98B7-2DBA-4B88-A96F-3C3C99DF308F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\pch\pch">
-      <UniqueIdentifier>{FFD87069-36CC-40D0-A08B-DCD900942CA7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\pch\pch">
-      <UniqueIdentifier>{6B3D6712-0BBA-4086-BDF4-3AA4A647A69E}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Resource">
       <UniqueIdentifier>{6E21EDF6-FE23-4766-9313-04F0BA814F8B}</UniqueIdentifier>
@@ -1248,1235 +330,1511 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Source/AllSystem.h">
-      <Filter>Source/AllSystem</Filter>
+    <ClInclude Include="Library\DirectXTex\DirectXTex.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/AllSystems.cpp">
-      <Filter>Source/AllSystems</Filter>
+    <ClInclude Include="Library\enet\enet.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Base.h">
-      <Filter>Source/Base/Base</Filter>
+    <ClInclude Include="Library\gemilib\Dialog.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/BasePch.h">
-      <Filter>Source/Base/BasePch</Filter>
+    <ClInclude Include="Library\gemilib\UTF8.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/ClientConfig.h">
-      <Filter>Source/Base/ClientConfig</Filter>
+    <ClInclude Include="Library\imgui\imconfig.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ComInitializer.h">
-      <Filter>Source/Base/Core/ComInitializer</Filter>
+    <ClInclude Include="Library\imgui\imgui.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Component.h">
-      <Filter>Source/Base/Core/Component</Filter>
+    <ClInclude Include="Library\imgui\imgui_impl_dx11.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Component.inl">
-      <Filter>Source/Base/Core/Component</Filter>
+    <ClInclude Include="Library\imgui\imgui_impl_win32.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ComponentBase.cpp">
-      <Filter>Source/Base/Core/ComponentBase</Filter>
+    <ClInclude Include="Library\imgui\imgui_internal.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ComponentBase.h">
-      <Filter>Source/Base/Core/ComponentBase</Filter>
+    <ClInclude Include="Library\imgui\imgui_stdlib.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ComponentPool/ComponentPool.h">
-      <Filter>Source/Base/Core/ComponentPool/ComponentPool</Filter>
+    <ClInclude Include="Library\imgui\imstb_rectpack.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ComponentPool/ComponentPools.cpp">
-      <Filter>Source/Base/Core/ComponentPool/ComponentPools</Filter>
+    <ClInclude Include="Library\imgui\imstb_textedit.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ComponentPool/ComponentPools.h">
-      <Filter>Source/Base/Core/ComponentPool/ComponentPools</Filter>
+    <ClInclude Include="Library\imgui\imstb_truetype.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ComponentPool/ComponentPools.inl">
-      <Filter>Source/Base/Core/ComponentPool/ComponentPools</Filter>
+    <ClInclude Include="Library\miniaudio\miniaudio.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ComponentPool/IComponentPool.h">
-      <Filter>Source/Base/Core/ComponentPool/IComponentPool</Filter>
+    <ClInclude Include="Library\nlohmann-json\json.hpp">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ComponentPool/View.cpp">
-      <Filter>Source/Base/Core/ComponentPool/View</Filter>
+    <ClInclude Include="Library\nlohmann-json\json_fwd.hpp">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ComponentPool/View.h">
-      <Filter>Source/Base/Core/ComponentPool/View</Filter>
+    <ClInclude Include="Library\ufbx\ufbx.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ComponentPool/View.inl">
-      <Filter>Source/Base/Core/ComponentPool/View</Filter>
+    <ClInclude Include="Source\AllSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ComponentRegistry.h">
-      <Filter>Source/Base/Core/ComponentRegistry</Filter>
+    <ClInclude Include="Source\Base\Base.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Dependency/DependencyLinker.h">
-      <Filter>Source/Base/Core/Dependency/DependencyLinker</Filter>
+    <ClInclude Include="Source\Base\BasePch.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Dependency/DependencyResolver.cpp">
-      <Filter>Source/Base/Core/Dependency/DependencyResolver</Filter>
+    <ClInclude Include="Source\Base\ClientConfig.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Dependency/DependencyResolver.h">
-      <Filter>Source/Base/Core/Dependency/DependencyResolver</Filter>
+    <ClInclude Include="Source\Base\CoreType\Color.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/GameObject.cpp">
-      <Filter>Source/Base/Core/GameObject</Filter>
+    <ClInclude Include="Source\Base\CoreType\ComponentFlag.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/GameObject.h">
-      <Filter>Source/Base/Core/GameObject</Filter>
+    <ClInclude Include="Source\Base\CoreType\CoreTypeMath.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/GameObjectCollection.cpp">
-      <Filter>Source/Base/Core/GameObjectCollection</Filter>
+    <ClInclude Include="Source\Base\CoreType\FixedString.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/GameObjectCollection.h">
-      <Filter>Source/Base/Core/GameObjectCollection</Filter>
+    <ClInclude Include="Source\Base\CoreType\Float2.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/GameObjectCollection.inl">
-      <Filter>Source/Base/Core/GameObjectCollection</Filter>
+    <ClInclude Include="Source\Base\CoreType\Float4.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/GameObjectElement.h">
-      <Filter>Source/Base/Core/GameObjectElement</Filter>
+    <ClInclude Include="Source\Base\CoreType\Handle.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/IComponent.h">
-      <Filter>Source/Base/Core/IComponent</Filter>
+    <ClInclude Include="Source\Base\CoreType\Int4.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/IObject.cpp">
-      <Filter>Source/Base/Core/IObject</Filter>
+    <ClInclude Include="Source\Base\CoreType\Mat4x4.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/IObject.h">
-      <Filter>Source/Base/Core/IObject</Filter>
+    <ClInclude Include="Source\Base\CoreType\Quaternion.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/IScene.cpp">
-      <Filter>Source/Base/Core/IScene</Filter>
+    <ClInclude Include="Source\Base\CoreType\Type4T.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/IScene.h">
-      <Filter>Source/Base/Core/IScene</Filter>
+    <ClInclude Include="Source\Base\CoreType\Vec2.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ISystemObject.h">
-      <Filter>Source/Base/Core/ISystemObject</Filter>
+    <ClInclude Include="Source\Base\CoreType\Vec2Int.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Mathf.h">
-      <Filter>Source/Base/Core/Mathf</Filter>
+    <ClInclude Include="Source\Base\CoreType\Vec2T.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/NullObject.h">
-      <Filter>Source/Base/Core/NullObject</Filter>
+    <ClInclude Include="Source\Base\CoreType\Vec3.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/NullObjectData.h">
-      <Filter>Source/Base/Core/NullObjectData</Filter>
+    <ClInclude Include="Source\Base\CoreType\Vec3Int.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/NullObjectSystem.h">
-      <Filter>Source/Base/Core/NullObjectSystem</Filter>
+    <ClInclude Include="Source\Base\CoreType\Vec3T.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ObjectBase.cpp">
-      <Filter>Source/Base/Core/ObjectBase</Filter>
+    <ClInclude Include="Source\Base\CoreType\XMOperator.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ObjectBase.h">
-      <Filter>Source/Base/Core/ObjectBase</Filter>
+    <ClInclude Include="Source\Base\Core\ComInitializer.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ObjectBase.inl">
-      <Filter>Source/Base/Core/ObjectBase</Filter>
+    <ClInclude Include="Source\Base\Core\Component.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/PreviousComponentFlag.cpp">
-      <Filter>Source/Base/Core/PreviousComponentFlag</Filter>
+    <ClInclude Include="Source\Base\Core\ComponentBase.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/PreviousComponentFlag.h">
-      <Filter>Source/Base/Core/PreviousComponentFlag</Filter>
+    <ClInclude Include="Source\Base\Core\ComponentPool\ComponentPool.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/PreviousComponentRegister.cpp">
-      <Filter>Source/Base/Core/PreviousComponentRegister</Filter>
+    <ClInclude Include="Source\Base\Core\ComponentPool\ComponentPools.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/PreviousComponentRegister.h">
-      <Filter>Source/Base/Core/PreviousComponentRegister</Filter>
+    <ClInclude Include="Source\Base\Core\ComponentPool\IComponentPool.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Audio.cpp">
-      <Filter>Source/Base/Core/Resource/Audio</Filter>
+    <ClInclude Include="Source\Base\Core\ComponentPool\View.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Audio.h">
-      <Filter>Source/Base/Core/Resource/Audio</Filter>
+    <ClInclude Include="Source\Base\Core\ComponentRegistry.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Font.cpp">
-      <Filter>Source/Base/Core/Resource/Font</Filter>
+    <ClInclude Include="Source\Base\Core\Dependency\DependencyLinker.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Font.h">
-      <Filter>Source/Base/Core/Resource/Font</Filter>
+    <ClInclude Include="Source\Base\Core\Dependency\DependencyResolver.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/IResourceRegistry.h">
-      <Filter>Source/Base/Core/Resource/IResourceRegistry</Filter>
+    <ClInclude Include="Source\Base\Core\GameObject.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Material/IMaterialProperty.h">
-      <Filter>Source/Base/Core/Resource/Material/IMaterialProperty</Filter>
+    <ClInclude Include="Source\Base\Core\GameObjectCollection.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Material/MaterialProperty.h">
-      <Filter>Source/Base/Core/Resource/Material/MaterialProperty</Filter>
+    <ClInclude Include="Source\Base\Core\GameObjectElement.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Material.cpp">
-      <Filter>Source/Base/Core/Resource/Material</Filter>
+    <ClInclude Include="Source\Base\Core\IComponent.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Material.h">
-      <Filter>Source/Base/Core/Resource/Material</Filter>
+    <ClInclude Include="Source\Base\Core\IObject.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Model/AnimationClip.h">
-      <Filter>Source/Base/Core/Resource/Model/AnimationClip</Filter>
+    <ClInclude Include="Source\Base\Core\IScene.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Model/BoneInfo.h">
-      <Filter>Source/Base/Core/Resource/Model/BoneInfo</Filter>
+    <ClInclude Include="Source\Base\Core\ISystemObject.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Model/ModelMaterial.cpp">
-      <Filter>Source/Base/Core/Resource/Model/ModelMaterial</Filter>
+    <ClInclude Include="Source\Base\Core\Mathf.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Model/ModelMaterial.h">
-      <Filter>Source/Base/Core/Resource/Model/ModelMaterial</Filter>
+    <ClInclude Include="Source\Base\Core\NullObject.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Model/ModelParts.h">
-      <Filter>Source/Base/Core/Resource/Model/ModelParts</Filter>
+    <ClInclude Include="Source\Base\Core\NullObjectData.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Model/ModelTransformMaterialProperty.h">
-      <Filter>Source/Base/Core/Resource/Model/ModelTransformMaterialProperty</Filter>
+    <ClInclude Include="Source\Base\Core\NullObjectSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Model/ModelVertex.h">
-      <Filter>Source/Base/Core/Resource/Model/ModelVertex</Filter>
+    <ClInclude Include="Source\Base\Core\ObjectBase.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Model.cpp">
-      <Filter>Source/Base/Core/Resource/Model</Filter>
+    <ClInclude Include="Source\Base\Core\PreviousComponentFlag.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Model.h">
-      <Filter>Source/Base/Core/Resource/Model</Filter>
+    <ClInclude Include="Source\Base\Core\PreviousComponentRegister.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ModelFbx.cpp">
-      <Filter>Source/Base/Core/Resource/ModelFbx</Filter>
+    <ClInclude Include="Source\Base\Core\Resource.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ModelFbx.h">
-      <Filter>Source/Base/Core/Resource/ModelFbx</Filter>
+    <ClInclude Include="Source\Base\Core\ResourceManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ResourceRegistryBase.cpp">
-      <Filter>Source/Base/Core/Resource/ResourceRegistryBase</Filter>
+    <ClInclude Include="Source\Base\Core\ResourceManagerInstance.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ResourceRegistryBase.h">
-      <Filter>Source/Base/Core/Resource/ResourceRegistryBase</Filter>
+    <ClInclude Include="Source\Base\Core\ResourceTraits.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ResourceType.h">
-      <Filter>Source/Base/Core/Resource/ResourceType</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Audio.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Shader/RasterizerConfig.h">
-      <Filter>Source/Base/Core/Resource/Shader/RasterizerConfig</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Font.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Shader/ShaderCompileConfig.h">
-      <Filter>Source/Base/Core/Resource/Shader/ShaderCompileConfig</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\IResourceRegistry.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Shader.cpp">
-      <Filter>Source/Base/Core/Resource/Shader</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Material.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Shader.h">
-      <Filter>Source/Base/Core/Resource/Shader</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Material\IMaterialProperty.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ShaderPro/IShaderProStep.h">
-      <Filter>Source/Base/Core/Resource/ShaderPro/IShaderProStep</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Material\MaterialProperty.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ShaderPro/ShaderProBuilder.cpp">
-      <Filter>Source/Base/Core/Resource/ShaderPro/ShaderProBuilder</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Model.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ShaderPro/ShaderProBuilder.h">
-      <Filter>Source/Base/Core/Resource/ShaderPro/ShaderProBuilder</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\ModelFbx.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ShaderPro/ShaderProStepGeometry.cpp">
-      <Filter>Source/Base/Core/Resource/ShaderPro/ShaderProStepGeometry</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Model\AnimationClip.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ShaderPro/ShaderProStepGeometry.h">
-      <Filter>Source/Base/Core/Resource/ShaderPro/ShaderProStepGeometry</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Model\BoneInfo.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ShaderPro/ShaderProStepPixel.cpp">
-      <Filter>Source/Base/Core/Resource/ShaderPro/ShaderProStepPixel</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Model\ModelMaterial.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ShaderPro/ShaderProStepPixel.h">
-      <Filter>Source/Base/Core/Resource/ShaderPro/ShaderProStepPixel</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Model\ModelParts.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ShaderPro/ShaderProStepVertex.cpp">
-      <Filter>Source/Base/Core/Resource/ShaderPro/ShaderProStepVertex</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Model\ModelTransformMaterialProperty.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ShaderPro/ShaderProStepVertex.h">
-      <Filter>Source/Base/Core/Resource/ShaderPro/ShaderProStepVertex</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Model\ModelVertex.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ShaderPro.cpp">
-      <Filter>Source/Base/Core/Resource/ShaderPro</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\ResourceRegistryBase.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/ShaderPro.h">
-      <Filter>Source/Base/Core/Resource/ShaderPro</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\ResourceType.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Surface.h">
-      <Filter>Source/Base/Core/Resource/Surface</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Shader.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Texture.cpp">
-      <Filter>Source/Base/Core/Resource/Texture</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\ShaderPro.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource/Texture.h">
-      <Filter>Source/Base/Core/Resource/Texture</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\ShaderPro\IShaderProStep.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource.h">
-      <Filter>Source/Base/Core/Resource</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\ShaderPro\ShaderProBuilder.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/Resource.inl">
-      <Filter>Source/Base/Core/Resource</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepGeometry.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ResourceManager.cpp">
-      <Filter>Source/Base/Core/ResourceManager</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepPixel.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ResourceManager.h">
-      <Filter>Source/Base/Core/ResourceManager</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepVertex.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ResourceManagerInstance.h">
-      <Filter>Source/Base/Core/ResourceManagerInstance</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Shader\RasterizerConfig.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ResourceTraits.cpp">
-      <Filter>Source/Base/Core/ResourceTraits</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Shader\ShaderCompileConfig.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/ResourceTraits.h">
-      <Filter>Source/Base/Core/ResourceTraits</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Surface.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/SceneBase.cpp">
-      <Filter>Source/Base/Core/SceneBase</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\Texture.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/SceneBase.h">
-      <Filter>Source/Base/Core/SceneBase</Filter>
+    <ClInclude Include="Source\Base\Core\SceneBase.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/SceneBase.inl">
-      <Filter>Source/Base/Core/SceneBase</Filter>
+    <ClInclude Include="Source\Base\Core\SystemObjectBase.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/SystemObjectBase.h">
-      <Filter>Source/Base/Core/SystemObjectBase</Filter>
+    <ClInclude Include="Source\Base\Core\SystemRegistry.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Core/SystemRegistry.h">
-      <Filter>Source/Base/Core/SystemRegistry</Filter>
+    <ClInclude Include="Source\Base\EntryPoint\EntryPoint.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Color.h">
-      <Filter>Source/Base/CoreType/Color</Filter>
+    <ClInclude Include="Source\Base\GameLoop.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/ComponentFlag.h">
-      <Filter>Source/Base/CoreType/ComponentFlag</Filter>
+    <ClInclude Include="Source\Base\ManagerRegistry.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/CoreTypeMath.h">
-      <Filter>Source/Base/CoreType/CoreTypeMath</Filter>
+    <ClInclude Include="Source\Base\Manager\AudioManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/FixedString.h">
-      <Filter>Source/Base/CoreType/FixedString</Filter>
+    <ClInclude Include="Source\Base\Manager\AudioManager\AudioPlayer.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Float2.h">
-      <Filter>Source/Base/CoreType/Float2</Filter>
+    <ClInclude Include="Source\Base\Manager\D2DManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Float4.h">
-      <Filter>Source/Base/CoreType/Float4</Filter>
+    <ClInclude Include="Source\Base\Manager\D2DManager\TextMetricsResult.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Handle.h">
-      <Filter>Source/Base/CoreType/Handle</Filter>
+    <ClInclude Include="Source\Base\Manager\DeltaTime.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Int4.h">
-      <Filter>Source/Base/CoreType/Int4</Filter>
+    <ClInclude Include="Source\Base\Manager\Dx11Manager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Mat4x4.h">
-      <Filter>Source/Base/CoreType/Mat4x4</Filter>
+    <ClInclude Include="Source\Base\Manager\Dx11Manager\BlendStater.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Quaternion.h">
-      <Filter>Source/Base/CoreType/Quaternion</Filter>
+    <ClInclude Include="Source\Base\Manager\Dx11Manager\BlendStateType.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Type4T.h">
-      <Filter>Source/Base/CoreType/Type4T</Filter>
+    <ClInclude Include="Source\Base\Manager\Dx11Manager\DepthState.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Vec2.h">
-      <Filter>Source/Base/CoreType/Vec2</Filter>
+    <ClInclude Include="Source\Base\Manager\Dx11Manager\DepthStateType.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Vec2Int.h">
-      <Filter>Source/Base/CoreType/Vec2Int</Filter>
+    <ClInclude Include="Source\Base\Manager\FogManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Vec2T.h">
-      <Filter>Source/Base/CoreType/Vec2T</Filter>
+    <ClInclude Include="Source\Base\Manager\FogManager\FogMaterial.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Vec3.h">
-      <Filter>Source/Base/CoreType/Vec3</Filter>
+    <ClInclude Include="Source\Base\Manager\GameTimeManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Vec3Int.h">
-      <Filter>Source/Base/CoreType/Vec3Int</Filter>
+    <ClInclude Include="Source\Base\Manager\IGameLoopCallable.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/Vec3T.h">
-      <Filter>Source/Base/CoreType/Vec3T</Filter>
+    <ClInclude Include="Source\Base\Manager\IManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/CoreType/XMOperator.h">
-      <Filter>Source/Base/CoreType/XMOperator</Filter>
+    <ClInclude Include="Source\Base\Manager\IMEManager\IMEInput.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/EntryPoint/EntryPoint.cpp">
-      <Filter>Source/Base/EntryPoint/EntryPoint</Filter>
+    <ClInclude Include="Source\Base\Manager\ImGuiManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/EntryPoint/EntryPoint.h">
-      <Filter>Source/Base/EntryPoint/EntryPoint</Filter>
+    <ClInclude Include="Source\Base\Manager\IssueManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/GameLoop.cpp">
-      <Filter>Source/Base/GameLoop</Filter>
+    <ClInclude Include="Source\Base\Manager\LightManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/GameLoop.h">
-      <Filter>Source/Base/GameLoop</Filter>
+    <ClInclude Include="Source\Base\Manager\LightManager\LightMaterial.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/AudioManager/AudioPlayer.cpp">
-      <Filter>Source/Base/Manager/AudioManager/AudioPlayer</Filter>
+    <ClInclude Include="Source\Base\Manager\RawMouseInputManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/AudioManager/AudioPlayer.h">
-      <Filter>Source/Base/Manager/AudioManager/AudioPlayer</Filter>
+    <ClInclude Include="Source\Base\Manager\RawMouseInput\MouseCode.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/AudioManager.cpp">
-      <Filter>Source/Base/Manager/AudioManager</Filter>
+    <ClInclude Include="Source\Base\Manager\SceneManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/AudioManager.h">
-      <Filter>Source/Base/Manager/AudioManager</Filter>
+    <ClInclude Include="Source\Base\Manager\ScreenSize.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/D2DManager/TextMetricsResult.h">
-      <Filter>Source/Base/Manager/D2DManager/TextMetricsResult</Filter>
+    <ClInclude Include="Source\Base\Manager\UIManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/D2DManager.cpp">
-      <Filter>Source/Base/Manager/D2DManager</Filter>
+    <ClInclude Include="Source\Base\Manager\UIManager\UILayerOrder.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/D2DManager.h">
-      <Filter>Source/Base/Manager/D2DManager</Filter>
+    <ClInclude Include="Source\Base\Manager\UIManager\UIRenderElement.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/DeltaTime.h">
-      <Filter>Source/Base/Manager/DeltaTime</Filter>
+    <ClInclude Include="Source\Base\Manager\WinMessageManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/Dx11Manager/BlendStater.cpp">
-      <Filter>Source/Base/Manager/Dx11Manager/BlendStater</Filter>
+    <ClInclude Include="Source\Base\Manager\WinWindowManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/Dx11Manager/BlendStater.h">
-      <Filter>Source/Base/Manager/Dx11Manager/BlendStater</Filter>
+    <ClInclude Include="Source\Base\Utility\HashCombine.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/Dx11Manager/BlendStateType.h">
-      <Filter>Source/Base/Manager/Dx11Manager/BlendStateType</Filter>
+    <ClInclude Include="Source\framework.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/Dx11Manager/DepthState.h">
-      <Filter>Source/Base/Manager/Dx11Manager/DepthState</Filter>
+    <ClInclude Include="Source\Game\BootScene\BootScene.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/Dx11Manager/DepthStateType.h">
-      <Filter>Source/Base/Manager/Dx11Manager/DepthStateType</Filter>
+    <ClInclude Include="Source\Game\BootScene\BootSceneBackground.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/Dx11Manager.cpp">
-      <Filter>Source/Base/Manager/Dx11Manager</Filter>
+    <ClInclude Include="Source\Game\BootScene\BootSceneLogo.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/Dx11Manager.h">
-      <Filter>Source/Base/Manager/Dx11Manager</Filter>
+    <ClInclude Include="Source\Game\Common\Canvas.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/FogManager/FogMaterial.h">
-      <Filter>Source/Base/Manager/FogManager/FogMaterial</Filter>
+    <ClInclude Include="Source\Game\Common\ChunkLoader\IWorldLoader.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/FogManager.cpp">
-      <Filter>Source/Base/Manager/FogManager</Filter>
+    <ClInclude Include="Source\Game\Common\EffectObject.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/FogManager.h">
-      <Filter>Source/Base/Manager/FogManager</Filter>
+    <ClInclude Include="Source\Game\Common\GameManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/GameTimeManager.cpp">
-      <Filter>Source/Base/Manager/GameTimeManager</Filter>
+    <ClInclude Include="Source\Game\Common\PerlinNoise.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/GameTimeManager.h">
-      <Filter>Source/Base/Manager/GameTimeManager</Filter>
+    <ClInclude Include="Source\Game\Common\SceneType.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/IGameLoopCallable.h">
-      <Filter>Source/Base/Manager/IGameLoopCallable</Filter>
+    <ClInclude Include="Source\Game\Common\ScoreManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/IManager.h">
-      <Filter>Source/Base/Manager/IManager</Filter>
+    <ClInclude Include="Source\Game\Common\Sea.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/IMEManager/IMEInput.cpp">
-      <Filter>Source/Base/Manager/IMEManager/IMEInput</Filter>
+    <ClInclude Include="Source\Game\Common\Sky.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/IMEManager/IMEInput.h">
-      <Filter>Source/Base/Manager/IMEManager/IMEInput</Filter>
+    <ClInclude Include="Source\Game\Common\Sky\SkyMaterial.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/ImGuiManager.cpp">
-      <Filter>Source/Base/Manager/ImGuiManager</Filter>
+    <ClInclude Include="Source\Game\Common\Stage\BlockType.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/ImGuiManager.h">
-      <Filter>Source/Base/Manager/ImGuiManager</Filter>
+    <ClInclude Include="Source\Game\Common\Stage\StageLoader.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/IssueManager.h">
-      <Filter>Source/Base/Manager/IssueManager</Filter>
+    <ClInclude Include="Source\Game\Common\SurfacePlane.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/LightManager/LightMaterial.h">
-      <Filter>Source/Base/Manager/LightManager/LightMaterial</Filter>
+    <ClInclude Include="Source\Game\Common\Terrain\TerrainMaterial.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/LightManager.cpp">
-      <Filter>Source/Base/Manager/LightManager</Filter>
+    <ClInclude Include="Source\Game\Common\UICircleImageMaterial.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/LightManager.h">
-      <Filter>Source/Base/Manager/LightManager</Filter>
+    <ClInclude Include="Source\Game\Common\UI\Button.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/RawMouseInput/MouseCode.h">
-      <Filter>Source/Base/Manager/RawMouseInput/MouseCode</Filter>
+    <ClInclude Include="Source\Game\Common\UI\Button\ButtonText.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/RawMouseInputManager.cpp">
-      <Filter>Source/Base/Manager/RawMouseInputManager</Filter>
+    <ClInclude Include="Source\Game\Common\UI\Image.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/RawMouseInputManager.h">
-      <Filter>Source/Base/Manager/RawMouseInputManager</Filter>
+    <ClInclude Include="Source\Game\Common\Utility\ISizedBuffer.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/SceneManager.cpp">
-      <Filter>Source/Base/Manager/SceneManager</Filter>
+    <ClInclude Include="Source\Game\Common\Utility\SizedBuffer.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/SceneManager.h">
-      <Filter>Source/Base/Manager/SceneManager</Filter>
+    <ClInclude Include="Source\Game\Common\VirtualInputManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/SceneManager.inl">
-      <Filter>Source/Base/Manager/SceneManager</Filter>
+    <ClInclude Include="Source\Game\Component\AI\AIMainState.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/ScreenSize.h">
-      <Filter>Source/Base/Manager/ScreenSize</Filter>
+    <ClInclude Include="Source\Game\Component\AI\AIVillager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/UIManager/UILayerOrder.h">
-      <Filter>Source/Base/Manager/UIManager/UILayerOrder</Filter>
+    <ClInclude Include="Source\Game\Component\AI\BaseAI.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/UIManager/UIRenderElement.h">
-      <Filter>Source/Base/Manager/UIManager/UIRenderElement</Filter>
+    <ClInclude Include="Source\Game\Component\AI\IAI.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/UIManager.cpp">
-      <Filter>Source/Base/Manager/UIManager</Filter>
+    <ClInclude Include="Source\Game\Component\DynamicOBB.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/UIManager.h">
-      <Filter>Source/Base/Manager/UIManager</Filter>
+    <ClInclude Include="Source\Game\Component\DynamicOBB\OBBHitInfo.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/WinMessageManager.cpp">
-      <Filter>Source/Base/Manager/WinMessageManager</Filter>
+    <ClInclude Include="Source\Game\Component\DynamicTransform.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/WinMessageManager.h">
-      <Filter>Source/Base/Manager/WinMessageManager</Filter>
+    <ClInclude Include="Source\Game\Component\EffectPlayer\EffectPlayer.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/WinWindowManager.cpp">
-      <Filter>Source/Base/Manager/WinWindowManager</Filter>
+    <ClInclude Include="Source\Game\Component\ImTransform.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Manager/WinWindowManager.h">
-      <Filter>Source/Base/Manager/WinWindowManager</Filter>
+    <ClInclude Include="Source\Game\Component\Name.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/ManagerRegistry.cpp">
-      <Filter>Source/Base/ManagerRegistry</Filter>
+    <ClInclude Include="Source\Game\Component\OBBRenderer.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/ManagerRegistry.h">
-      <Filter>Source/Base/ManagerRegistry</Filter>
+    <ClInclude Include="Source\Game\Component\RigidBody.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Base/Utility/HashCombine.h">
-      <Filter>Source/Base/Utility/HashCombine</Filter>
+    <ClInclude Include="Source\Game\Component\SoundManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/framework.h">
-      <Filter>Source/framework</Filter>
+    <ClInclude Include="Source\Game\Component\StaticOBB.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/BootScene/BootScene.cpp">
-      <Filter>Source/Game/BootScene/BootScene</Filter>
+    <ClInclude Include="Source\Game\Component\Tag.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/BootScene/BootScene.h">
-      <Filter>Source/Game/BootScene/BootScene</Filter>
+    <ClInclude Include="Source\Game\Component\Transform.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/BootScene/BootSceneBackground.cpp">
-      <Filter>Source/Game/BootScene/BootSceneBackground</Filter>
+    <ClInclude Include="Source\Game\Component\TransformAnimator.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/BootScene/BootSceneBackground.h">
-      <Filter>Source/Game/BootScene/BootSceneBackground</Filter>
+    <ClInclude Include="Source\Game\Component\Transform\TransformMaterialProperty.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/BootScene/BootSceneLogo.cpp">
-      <Filter>Source/Game/BootScene/BootSceneLogo</Filter>
+    <ClInclude Include="Source\Game\Component\UI\UIImage.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/BootScene/BootSceneLogo.h">
-      <Filter>Source/Game/BootScene/BootSceneLogo</Filter>
+    <ClInclude Include="Source\Game\Component\UI\UIImageCircle.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Canvas.cpp">
-      <Filter>Source/Game/Common/Canvas</Filter>
+    <ClInclude Include="Source\Game\Component\UI\UIRaycastTarget.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Canvas.h">
-      <Filter>Source/Game/Common/Canvas</Filter>
+    <ClInclude Include="Source\Game\Component\UI\UIRaycastTarget\UIRaycastTargetState.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/ChunkLoader/IWorldLoader.h">
-      <Filter>Source/Game/Common/ChunkLoader/IWorldLoader</Filter>
+    <ClInclude Include="Source\Game\Component\UI\UIText.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/EffectObject.cpp">
-      <Filter>Source/Game/Common/EffectObject</Filter>
+    <ClInclude Include="Source\Game\Component\UI\UITransform.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/EffectObject.h">
-      <Filter>Source/Game/Common/EffectObject</Filter>
+    <ClInclude Include="Source\Game\Component\UI\UITransform\UITransformMaterial.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/GameManager.cpp">
-      <Filter>Source/Game/Common/GameManager</Filter>
+    <ClInclude Include="Source\Game\Component\UI\UIWorldBinder.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/GameManager.h">
-      <Filter>Source/Game/Common/GameManager</Filter>
+    <ClInclude Include="Source\Game\Game.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/PerlinNoise.h">
-      <Filter>Source/Game/Common/PerlinNoise</Filter>
+    <ClInclude Include="Source\Game\Manager\SessionManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/SceneType.h">
-      <Filter>Source/Game/Common/SceneType</Filter>
+    <ClInclude Include="Source\Game\Manager\SessionManager\InSessionStatus.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/ScoreManager.cpp">
-      <Filter>Source/Game/Common/ScoreManager</Filter>
+    <ClInclude Include="Source\Game\Network\ENetSendMode.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/ScoreManager.h">
-      <Filter>Source/Game/Common/ScoreManager</Filter>
+    <ClInclude Include="Source\Game\Network\ENetTransport.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Sea.cpp">
-      <Filter>Source/Game/Common/Sea</Filter>
+    <ClInclude Include="Source\Game\Network\INetworkMessage.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Sea.h">
-      <Filter>Source/Game/Common/Sea</Filter>
+    <ClInclude Include="Source\Game\Network\MessageConverter.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Sky/SkyMaterial.h">
-      <Filter>Source/Game/Common/Sky/SkyMaterial</Filter>
+    <ClInclude Include="Source\Game\Network\MessageRegistry.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Sky.cpp">
-      <Filter>Source/Game/Common/Sky</Filter>
+    <ClInclude Include="Source\Game\Network\NetworkReplicationManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Sky.h">
-      <Filter>Source/Game/Common/Sky</Filter>
+    <ClInclude Include="Source\Game\Network\NetworkSessionManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Stage/BlockType.h">
-      <Filter>Source/Game/Common/Stage/BlockType</Filter>
+    <ClInclude Include="Source\Game\Network\Protocols\FinishGame.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Stage/StageLoader.cpp">
-      <Filter>Source/Game/Common/Stage/StageLoader</Filter>
+    <ClInclude Include="Source\Game\Network\Protocols\JoinOk.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Stage/StageLoader.h">
-      <Filter>Source/Game/Common/Stage/StageLoader</Filter>
+    <ClInclude Include="Source\Game\Network\Protocols\JoinRoom.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Stage/StageLoader.inl">
-      <Filter>Source/Game/Common/Stage/StageLoader</Filter>
+    <ClInclude Include="Source\Game\Network\Protocols\LeaveRoom.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/SurfacePlane.cpp">
-      <Filter>Source/Game/Common/SurfacePlane</Filter>
+    <ClInclude Include="Source\Game\Network\Protocols\LoadedTerrain.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/SurfacePlane.h">
-      <Filter>Source/Game/Common/SurfacePlane</Filter>
+    <ClInclude Include="Source\Game\Network\Protocols\LobbyMembers.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Terrain/TerrainMaterial.h">
-      <Filter>Source/Game/Common/Terrain/TerrainMaterial</Filter>
+    <ClInclude Include="Source\Game\Network\Protocols\ReadySelf.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/UI/Button/ButtonText.h">
-      <Filter>Source/Game/Common/UI/Button/ButtonText</Filter>
+    <ClInclude Include="Source\Game\Network\Protocols\ResultInfo.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/UI/Button.cpp">
-      <Filter>Source/Game/Common/UI/Button</Filter>
+    <ClInclude Include="Source\Game\Network\Protocols\StartedGame.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/UI/Button.h">
-      <Filter>Source/Game/Common/UI/Button</Filter>
+    <ClInclude Include="Source\Game\Network\Protocols\StartGame.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/UI/Image.cpp">
-      <Filter>Source/Game/Common/UI/Image</Filter>
+    <ClInclude Include="Source\Game\Network\Protocols\UpdatedPlayers.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/UI/Image.h">
-      <Filter>Source/Game/Common/UI/Image</Filter>
+    <ClInclude Include="Source\Game\Network\Protocols\UpdatePlayer.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/UICircleImageMaterial.h">
-      <Filter>Source/Game/Common/UICircleImageMaterial</Filter>
+    <ClInclude Include="Source\Game\Network\ProtocolType.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Utility/ISizedBuffer.h">
-      <Filter>Source/Game/Common/Utility/ISizedBuffer</Filter>
+    <ClInclude Include="Source\Game\NotepadScene\NoteStatusChangedCallback.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/Utility/SizedBuffer.h">
-      <Filter>Source/Game/Common/Utility/SizedBuffer</Filter>
+    <ClInclude Include="Source\Game\NotepadScene\NoteCursor.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/VirtualInputManager.cpp">
-      <Filter>Source/Game/Common/VirtualInputManager</Filter>
+    <ClInclude Include="Source\Game\NotepadScene\NoteCursorVertical.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Common/VirtualInputManager.h">
-      <Filter>Source/Game/Common/VirtualInputManager</Filter>
+    <ClInclude Include="Source\Game\NotepadScene\NoteFrame.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/AI/AIMainState.h">
-      <Filter>Source/Game/Component/AI/AIMainState</Filter>
+    <ClInclude Include="Source\Game\NotepadScene\NoteInput.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/AI/AIVillager.h">
-      <Filter>Source/Game/Component/AI/AIVillager</Filter>
+    <ClInclude Include="Source\Game\NotepadScene\NotepadScene.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/AI/BaseAI.h">
-      <Filter>Source/Game/Component/AI/BaseAI</Filter>
+    <ClInclude Include="Source\Game\NotepadScene\NoteStatus.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/AI/IAI.h">
-      <Filter>Source/Game/Component/AI/IAI</Filter>
+    <ClInclude Include="Source\Game\NotepadScene\NoteText.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/DynamicOBB/OBBHitInfo.h">
-      <Filter>Source/Game/Component/DynamicOBB/OBBHitInfo</Filter>
+    <ClInclude Include="Source\Game\PlayScene\Entity.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/DynamicOBB.h">
-      <Filter>Source/Game/Component/DynamicOBB</Filter>
+    <ClInclude Include="Source\Game\PlayScene\IPlayer.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/DynamicTransform.h">
-      <Filter>Source/Game/Component/DynamicTransform</Filter>
+    <ClInclude Include="Source\Game\PlayScene\Player.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/EffectPlayer/EffectPlayer.cpp">
-      <Filter>Source/Game/Component/EffectPlayer/EffectPlayer</Filter>
+    <ClInclude Include="Source\Game\PlayScene\PlayerCamera.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/EffectPlayer/EffectPlayer.h">
-      <Filter>Source/Game/Component/EffectPlayer/EffectPlayer</Filter>
+    <ClInclude Include="Source\Game\PlayScene\PlayerCamera\CameraSpectator.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/ImTransform.h">
-      <Filter>Source/Game/Component/ImTransform</Filter>
+    <ClInclude Include="Source\Game\PlayScene\PlayerCamera\CameraTPS.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/Name.h">
-      <Filter>Source/Game/Component/Name</Filter>
+    <ClInclude Include="Source\Game\PlayScene\PlayerCamera\IPlayerCamera.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/OBBRenderer.h">
-      <Filter>Source/Game/Component/OBBRenderer</Filter>
+    <ClInclude Include="Source\Game\PlayScene\PlayerCamera\PlayerCameraCommon.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/RigidBody.h">
-      <Filter>Source/Game/Component/RigidBody</Filter>
+    <ClInclude Include="Source\Game\PlayScene\PlayerConfig.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/SoundManager.cpp">
-      <Filter>Source/Game/Component/SoundManager</Filter>
+    <ClInclude Include="Source\Game\PlayScene\PlayerInput.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/SoundManager.h">
-      <Filter>Source/Game/Component/SoundManager</Filter>
+    <ClInclude Include="Source\Game\PlayScene\PlayerState.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/StaticOBB.h">
-      <Filter>Source/Game/Component/StaticOBB</Filter>
+    <ClInclude Include="Source\Game\PlayScene\PlayScene.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/Tag.cpp">
-      <Filter>Source/Game/Component/Tag</Filter>
+    <ClInclude Include="Source\Game\PlayScene\Stake.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/Tag.h">
-      <Filter>Source/Game/Component/Tag</Filter>
+    <ClInclude Include="Source\Game\PlayScene\Terrain.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/Transform/TransformMaterialProperty.h">
-      <Filter>Source/Game/Component/Transform/TransformMaterialProperty</Filter>
+    <ClInclude Include="Source\Game\PlayScene\TerrainMapChunk.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/Transform.cpp">
-      <Filter>Source/Game/Component/Transform</Filter>
+    <ClInclude Include="Source\Game\PlayScene\TerrainMapResolution.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/Transform.h">
-      <Filter>Source/Game/Component/Transform</Filter>
+    <ClInclude Include="Source\Game\PlayScene\TerrainParts.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/TransformAnimator.cpp">
-      <Filter>Source/Game/Component/TransformAnimator</Filter>
+    <ClInclude Include="Source\Game\PlayScene\Terrain\TerrainCommonResource.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/TransformAnimator.h">
-      <Filter>Source/Game/Component/TransformAnimator</Filter>
+    <ClInclude Include="Source\Game\PlayScene\TestAlphaCube.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/UI/UIImage.h">
-      <Filter>Source/Game/Component/UI/UIImage</Filter>
+    <ClInclude Include="Source\Game\PlayScene\UI\HorizontalGauge.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/UI/UIImageCircle.h">
-      <Filter>Source/Game/Component/UI/UIImageCircle</Filter>
+    <ClInclude Include="Source\Game\PlayScene\UI\MessageArea.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/UI/UIRaycastTarget/UIRaycastTargetState.h">
-      <Filter>Source/Game/Component/UI/UIRaycastTarget/UIRaycastTargetState</Filter>
+    <ClInclude Include="Source\Game\PlayScene\UI\MessageArea\MessageAuthor.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/UI/UIRaycastTarget.h">
-      <Filter>Source/Game/Component/UI/UIRaycastTarget</Filter>
+    <ClInclude Include="Source\Game\PlayScene\UI\MessageArea\MessageText.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/UI/UIText.h">
-      <Filter>Source/Game/Component/UI/UIText</Filter>
+    <ClInclude Include="Source\Game\SeaScene\SeaScene.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/UI/UITransform/UITransformMaterial.h">
-      <Filter>Source/Game/Component/UI/UITransform/UITransformMaterial</Filter>
+    <ClInclude Include="Source\Game\System\AbstructInputSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/UI/UITransform.h">
-      <Filter>Source/Game/Component/UI/UITransform</Filter>
+    <ClInclude Include="Source\Game\System\AbstructInputSystem\IInput.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Component/UI/UIWorldBinder.h">
-      <Filter>Source/Game/Component/UI/UIWorldBinder</Filter>
+    <ClInclude Include="Source\Game\System\AbstructInputSystem\IPlayerInput.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Game.h">
-      <Filter>Source/Game/Game</Filter>
+    <ClInclude Include="Source\Game\System\AbstructInputSystem\IUIInput.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Manager/SessionManager/InSessionStatus.h">
-      <Filter>Source/Game/Manager/SessionManager/InSessionStatus</Filter>
+    <ClInclude Include="Source\Game\System\AbstructInputSystem\NormalPlayerInput.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Manager/SessionManager.cpp">
-      <Filter>Source/Game/Manager/SessionManager</Filter>
+    <ClInclude Include="Source\Game\System\AbstructInputSystem\NormalUIInput.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Manager/SessionManager.h">
-      <Filter>Source/Game/Manager/SessionManager</Filter>
+    <ClInclude Include="Source\Game\System\AbstructInputSystem\PadOnlyPlayerInput.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/ENetSendMode.h">
-      <Filter>Source/Game/Network/ENetSendMode</Filter>
+    <ClInclude Include="Source\Game\System\AbstructInputSystem\PadOnlyUIInput.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/ENetTransport.cpp">
-      <Filter>Source/Game/Network/ENetTransport</Filter>
+    <ClInclude Include="Source\Game\System\AnimationSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/ENetTransport.h">
-      <Filter>Source/Game/Network/ENetTransport</Filter>
+    <ClInclude Include="Source\Game\System\CameraSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/INetworkMessage.cpp">
-      <Filter>Source/Game/Network/INetworkMessage</Filter>
+    <ClInclude Include="Source\Game\System\CameraSystem\CameraMaterialProperty.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/INetworkMessage.h">
-      <Filter>Source/Game/Network/INetworkMessage</Filter>
+    <ClInclude Include="Source\Game\System\ClipboardSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/MessageConverter.cpp">
-      <Filter>Source/Game/Network/MessageConverter</Filter>
+    <ClInclude Include="Source\Game\System\CursorSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/MessageConverter.h">
-      <Filter>Source/Game/Network/MessageConverter</Filter>
+    <ClInclude Include="Source\Game\System\DebugSystems\ImGuiRenderingSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/MessageRegistry.cpp">
-      <Filter>Source/Game/Network/MessageRegistry</Filter>
+    <ClInclude Include="Source\Game\System\DiscordSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/MessageRegistry.h">
-      <Filter>Source/Game/Network/MessageRegistry</Filter>
+    <ClInclude Include="Source\Game\System\EffectSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/MessageRegistry.inl">
-      <Filter>Source/Game/Network/MessageRegistry</Filter>
+    <ClInclude Include="Source\Game\System\IMESystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/NetworkReplicationManager.h">
-      <Filter>Source/Game/Network/NetworkReplicationManager</Filter>
+    <ClInclude Include="Source\Game\System\InputSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/NetworkSessionManager.cpp">
-      <Filter>Source/Game/Network/NetworkSessionManager</Filter>
+    <ClInclude Include="Source\Game\System\InputSystem\InputDirectionType.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/NetworkSessionManager.h">
-      <Filter>Source/Game/Network/NetworkSessionManager</Filter>
+    <ClInclude Include="Source\Game\System\InputSystem\KeyCode.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/NetworkSessionManager.inl">
-      <Filter>Source/Game/Network/NetworkSessionManager</Filter>
+    <ClInclude Include="Source\Game\System\InputSystem\MouseCode.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/Protocols/FinishGame.h">
-      <Filter>Source/Game/Network/Protocols/FinishGame</Filter>
+    <ClInclude Include="Source\Game\System\OBBRenderSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/Protocols/JoinOk.h">
-      <Filter>Source/Game/Network/Protocols/JoinOk</Filter>
+    <ClInclude Include="Source\Game\System\OBBRenderSystem\DebugOBBMaterial.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/Protocols/JoinRoom.h">
-      <Filter>Source/Game/Network/Protocols/JoinRoom</Filter>
+    <ClInclude Include="Source\Game\System\PadInputSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/Protocols/LeaveRoom.h">
-      <Filter>Source/Game/Network/Protocols/LeaveRoom</Filter>
+    <ClInclude Include="Source\Game\System\PhysicsSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/Protocols/LoadedTerrain.h">
-      <Filter>Source/Game/Network/Protocols/LoadedTerrain</Filter>
+    <ClInclude Include="Source\Game\System\RaycastSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/Protocols/LobbyMembers.h">
-      <Filter>Source/Game/Network/Protocols/LobbyMembers</Filter>
+    <ClInclude Include="Source\Game\System\RaycastSystem\RaycastHitInfo.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/Protocols/ReadySelf.h">
-      <Filter>Source/Game/Network/Protocols/ReadySelf</Filter>
+    <ClInclude Include="Source\Game\System\ShaderCompiler.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/Protocols/ResultInfo.h">
-      <Filter>Source/Game/Network/Protocols/ResultInfo</Filter>
+    <ClInclude Include="Source\Game\System\ShaderTimeSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/Protocols/StartedGame.h">
-      <Filter>Source/Game/Network/Protocols/StartedGame</Filter>
+    <ClInclude Include="Source\Game\System\ShaderTimeSystem\TimeMaterialProperty.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/Protocols/StartGame.h">
-      <Filter>Source/Game/Network/Protocols/StartGame</Filter>
+    <ClInclude Include="Source\Game\System\TranslationSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/Protocols/UpdatedPlayers.h">
-      <Filter>Source/Game/Network/Protocols/UpdatedPlayers</Filter>
+    <ClInclude Include="Source\Game\System\UIRaycasterSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/Protocols/UpdatePlayer.h">
-      <Filter>Source/Game/Network/Protocols/UpdatePlayer</Filter>
+    <ClInclude Include="Source\Game\System\UISystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/Network/ProtocolType.h">
-      <Filter>Source/Game/Network/ProtocolType</Filter>
+    <ClInclude Include="Source\Game\System\UISystem\SpriteRendererMaterial.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NoteCursor.cpp">
-      <Filter>Source/Game/NotepadScene/NoteCursor</Filter>
+    <ClInclude Include="Source\Game\System\UITranslationSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NoteCursor.h">
-      <Filter>Source/Game/NotepadScene/NoteCursor</Filter>
+    <ClInclude Include="Source\Game\System\YzMassSystem.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NoteCursorVertical.cpp">
-      <Filter>Source/Game/NotepadScene/NoteCursorVertical</Filter>
+    <ClInclude Include="Source\Game\Terrain\TerrainPlane.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NoteCursorVertical.h">
-      <Filter>Source/Game/NotepadScene/NoteCursorVertical</Filter>
+    <ClInclude Include="Source\Game\TestScene\LifeChecker.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NoteFrame.cpp">
-      <Filter>Source/Game/NotepadScene/NoteFrame</Filter>
+    <ClInclude Include="Source\Game\TestScene\SceneTester.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NoteFrame.h">
-      <Filter>Source/Game/NotepadScene/NoteFrame</Filter>
+    <ClInclude Include="Source\Game\TestScene\TestScene.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NoteInput.cpp">
-      <Filter>Source/Game/NotepadScene/NoteInput</Filter>
+    <ClInclude Include="Source\Game\Utility\Algorithm\TopologicalSort.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NoteInput.h">
-      <Filter>Source/Game/NotepadScene/NoteInput</Filter>
+    <ClInclude Include="Source\Game\Utility\File\JsonLoader.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NotepadScene.cpp">
-      <Filter>Source/Game/NotepadScene/NotepadScene</Filter>
+    <ClInclude Include="Source\Game\VideoEditorScene\IVideoEditorState.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NotepadScene.h">
-      <Filter>Source/Game/NotepadScene/NotepadScene</Filter>
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorGUI.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NoteStatus.cpp">
-      <Filter>Source/Game/NotepadScene/NoteStatus</Filter>
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorScene.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NoteStatus.h">
-      <Filter>Source/Game/NotepadScene/NoteStatus</Filter>
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorStateBase.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NoteStatusChangedCallback.h">
-      <Filter>Source/Game/NotepadScene/NoteStatusChangedCallback</Filter>
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateEditting.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NoteText.cpp">
-      <Filter>Source/Game/NotepadScene/NoteText</Filter>
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateHome.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/NotepadScene/NoteText.h">
-      <Filter>Source/Game/NotepadScene/NoteText</Filter>
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateMakeProjectSetting.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/DebugCamera.cpp">
-      <Filter>Source/Game/PlayScene/DebugCamera</Filter>
+    <ClInclude Include="Source\Library\Library.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/DebugCamera.h">
-      <Filter>Source/Game/PlayScene/DebugCamera</Filter>
+    <ClInclude Include="Source\Library\VCUAssert.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/Entity.h">
-      <Filter>Source/Game/PlayScene/Entity</Filter>
+    <ClInclude Include="Source\Library\VCULog.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/IPlayer.h">
-      <Filter>Source/Game/PlayScene/IPlayer</Filter>
+    <ClInclude Include="Source\Library\VCUWide.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/Player.cpp">
-      <Filter>Source/Game/PlayScene/Player</Filter>
+    <ClInclude Include="Source\pch\pch.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/Player.h">
-      <Filter>Source/Game/PlayScene/Player</Filter>
+    <ClInclude Include="Source\Resource.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayerCamera/CameraSpectator.cpp">
-      <Filter>Source/Game/PlayScene/PlayerCamera/CameraSpectator</Filter>
+    <ClInclude Include="Source\targetver.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayerCamera/CameraSpectator.h">
-      <Filter>Source/Game/PlayScene/PlayerCamera/CameraSpectator</Filter>
+    <ClInclude Include="Source\TheGame.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayerCamera/CameraTPS.cpp">
-      <Filter>Source/Game/PlayScene/PlayerCamera/CameraTPS</Filter>
+    <ClInclude Include="Source\Base\Core\Resource\TextureWritable.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayerCamera/CameraTPS.h">
-      <Filter>Source/Game/PlayScene/PlayerCamera/CameraTPS</Filter>
+    <ClInclude Include="Source\Game\Common\Sea\SeaMaterial.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayerCamera/IPlayerCamera.h">
-      <Filter>Source/Game/PlayScene/PlayerCamera/IPlayerCamera</Filter>
+    <ClInclude Include="Source\Game\Common\DebugCamera.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayerCamera/PlayerCameraCommon.h">
-      <Filter>Source/Game/PlayScene/PlayerCamera/PlayerCameraCommon</Filter>
+    <ClInclude Include="Source\Game\Common\DebugPoint.h">
+      <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayerCamera.cpp">
-      <Filter>Source/Game/PlayScene/PlayerCamera</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayerCamera.h">
-      <Filter>Source/Game/PlayScene/PlayerCamera</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayerConfig.cpp">
-      <Filter>Source/Game/PlayScene/PlayerConfig</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayerConfig.h">
-      <Filter>Source/Game/PlayScene/PlayerConfig</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayerInput.cpp">
-      <Filter>Source/Game/PlayScene/PlayerInput</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayerInput.h">
-      <Filter>Source/Game/PlayScene/PlayerInput</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayerState.h">
-      <Filter>Source/Game/PlayScene/PlayerState</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayScene.cpp">
-      <Filter>Source/Game/PlayScene/PlayScene</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/PlayScene.h">
-      <Filter>Source/Game/PlayScene/PlayScene</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/Stake.cpp">
-      <Filter>Source/Game/PlayScene/Stake</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/Stake.h">
-      <Filter>Source/Game/PlayScene/Stake</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/Terrain/TerrainCommonResource.h">
-      <Filter>Source/Game/PlayScene/Terrain/TerrainCommonResource</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/Terrain.cpp">
-      <Filter>Source/Game/PlayScene/Terrain</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/Terrain.h">
-      <Filter>Source/Game/PlayScene/Terrain</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/TerrainMapChunk.h">
-      <Filter>Source/Game/PlayScene/TerrainMapChunk</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/TerrainMapResolution.h">
-      <Filter>Source/Game/PlayScene/TerrainMapResolution</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/TerrainParts.cpp">
-      <Filter>Source/Game/PlayScene/TerrainParts</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/TerrainParts.h">
-      <Filter>Source/Game/PlayScene/TerrainParts</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/TestAlphaCube.cpp">
-      <Filter>Source/Game/PlayScene/TestAlphaCube</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/TestAlphaCube.h">
-      <Filter>Source/Game/PlayScene/TestAlphaCube</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/UI/HorizontalGauge.cpp">
-      <Filter>Source/Game/PlayScene/UI/HorizontalGauge</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/UI/HorizontalGauge.h">
-      <Filter>Source/Game/PlayScene/UI/HorizontalGauge</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/UI/MessageArea/MessageAuthor.cpp">
-      <Filter>Source/Game/PlayScene/UI/MessageArea/MessageAuthor</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/UI/MessageArea/MessageAuthor.h">
-      <Filter>Source/Game/PlayScene/UI/MessageArea/MessageAuthor</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/UI/MessageArea/MessageText.cpp">
-      <Filter>Source/Game/PlayScene/UI/MessageArea/MessageText</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/UI/MessageArea/MessageText.h">
-      <Filter>Source/Game/PlayScene/UI/MessageArea/MessageText</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/UI/MessageArea.cpp">
-      <Filter>Source/Game/PlayScene/UI/MessageArea</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/PlayScene/UI/MessageArea.h">
-      <Filter>Source/Game/PlayScene/UI/MessageArea</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/SeaScene/SeaScene.cpp">
-      <Filter>Source/Game/SeaScene/SeaScene</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/SeaScene/SeaScene.h">
-      <Filter>Source/Game/SeaScene/SeaScene</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem/IInput.h">
-      <Filter>Source/Game/System/AbstructInputSystem/IInput</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem/IPlayerInput.h">
-      <Filter>Source/Game/System/AbstructInputSystem/IPlayerInput</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem/IUIInput.h">
-      <Filter>Source/Game/System/AbstructInputSystem/IUIInput</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem/NormalPlayerInput.cpp">
-      <Filter>Source/Game/System/AbstructInputSystem/NormalPlayerInput</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem/NormalPlayerInput.h">
-      <Filter>Source/Game/System/AbstructInputSystem/NormalPlayerInput</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem/NormalUIInput.cpp">
-      <Filter>Source/Game/System/AbstructInputSystem/NormalUIInput</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem/NormalUIInput.h">
-      <Filter>Source/Game/System/AbstructInputSystem/NormalUIInput</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem/PadOnlyPlayerInput.cpp">
-      <Filter>Source/Game/System/AbstructInputSystem/PadOnlyPlayerInput</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem/PadOnlyPlayerInput.h">
-      <Filter>Source/Game/System/AbstructInputSystem/PadOnlyPlayerInput</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem/PadOnlyUIInput.cpp">
-      <Filter>Source/Game/System/AbstructInputSystem/PadOnlyUIInput</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem/PadOnlyUIInput.h">
-      <Filter>Source/Game/System/AbstructInputSystem/PadOnlyUIInput</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem.cpp">
-      <Filter>Source/Game/System/AbstructInputSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem.h">
-      <Filter>Source/Game/System/AbstructInputSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AbstructInputSystem.inl">
-      <Filter>Source/Game/System/AbstructInputSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AnimationSystem.cpp">
-      <Filter>Source/Game/System/AnimationSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/AnimationSystem.h">
-      <Filter>Source/Game/System/AnimationSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/CameraSystem/CameraMaterialProperty.h">
-      <Filter>Source/Game/System/CameraSystem/CameraMaterialProperty</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/CameraSystem.cpp">
-      <Filter>Source/Game/System/CameraSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/CameraSystem.h">
-      <Filter>Source/Game/System/CameraSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/ClipboardSystem.cpp">
-      <Filter>Source/Game/System/ClipboardSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/ClipboardSystem.h">
-      <Filter>Source/Game/System/ClipboardSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/CursorSystem.cpp">
-      <Filter>Source/Game/System/CursorSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/CursorSystem.h">
-      <Filter>Source/Game/System/CursorSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/DebugSystems/ImGuiRenderingSystem.cpp">
-      <Filter>Source/Game/System/DebugSystems/ImGuiRenderingSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/DebugSystems/ImGuiRenderingSystem.h">
-      <Filter>Source/Game/System/DebugSystems/ImGuiRenderingSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/DiscordSystem.cpp">
-      <Filter>Source/Game/System/DiscordSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/DiscordSystem.h">
-      <Filter>Source/Game/System/DiscordSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/EffectSystem.cpp">
-      <Filter>Source/Game/System/EffectSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/EffectSystem.h">
-      <Filter>Source/Game/System/EffectSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/IMESystem.cpp">
-      <Filter>Source/Game/System/IMESystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/IMESystem.h">
-      <Filter>Source/Game/System/IMESystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/InputSystem/InputDirectionType.h">
-      <Filter>Source/Game/System/InputSystem/InputDirectionType</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/InputSystem/KeyCode.h">
-      <Filter>Source/Game/System/InputSystem/KeyCode</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/InputSystem/MouseCode.h">
-      <Filter>Source/Game/System/InputSystem/MouseCode</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/InputSystem.cpp">
-      <Filter>Source/Game/System/InputSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/InputSystem.h">
-      <Filter>Source/Game/System/InputSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/OBBRenderSystem/DebugOBBMaterial.h">
-      <Filter>Source/Game/System/OBBRenderSystem/DebugOBBMaterial</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/OBBRenderSystem.cpp">
-      <Filter>Source/Game/System/OBBRenderSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/OBBRenderSystem.h">
-      <Filter>Source/Game/System/OBBRenderSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/PadInputSystem.cpp">
-      <Filter>Source/Game/System/PadInputSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/PadInputSystem.h">
-      <Filter>Source/Game/System/PadInputSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/PhysicsSystem.cpp">
-      <Filter>Source/Game/System/PhysicsSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/PhysicsSystem.h">
-      <Filter>Source/Game/System/PhysicsSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/RaycastSystem/RaycastHitInfo.h">
-      <Filter>Source/Game/System/RaycastSystem/RaycastHitInfo</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/RaycastSystem.cpp">
-      <Filter>Source/Game/System/RaycastSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/RaycastSystem.h">
-      <Filter>Source/Game/System/RaycastSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/ShaderCompiler.h">
-      <Filter>Source/Game/System/ShaderCompiler</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/ShaderTimeSystem/TimeMaterialProperty.h">
-      <Filter>Source/Game/System/ShaderTimeSystem/TimeMaterialProperty</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/ShaderTimeSystem.cpp">
-      <Filter>Source/Game/System/ShaderTimeSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/ShaderTimeSystem.h">
-      <Filter>Source/Game/System/ShaderTimeSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/TranslationSystem.cpp">
-      <Filter>Source/Game/System/TranslationSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/TranslationSystem.h">
-      <Filter>Source/Game/System/TranslationSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/UIRaycasterSystem.cpp">
-      <Filter>Source/Game/System/UIRaycasterSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/UIRaycasterSystem.h">
-      <Filter>Source/Game/System/UIRaycasterSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/UISystem/SpriteRendererMaterial.h">
-      <Filter>Source/Game/System/UISystem/SpriteRendererMaterial</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/UISystem.cpp">
-      <Filter>Source/Game/System/UISystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/UISystem.h">
-      <Filter>Source/Game/System/UISystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/UITranslationSystem.cpp">
-      <Filter>Source/Game/System/UITranslationSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/UITranslationSystem.h">
-      <Filter>Source/Game/System/UITranslationSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/YzMassSystem.cpp">
-      <Filter>Source/Game/System/YzMassSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/System/YzMassSystem.h">
-      <Filter>Source/Game/System/YzMassSystem</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/Terrain/TerrainPlane.cpp">
-      <Filter>Source/Game/Terrain/TerrainPlane</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/Terrain/TerrainPlane.h">
-      <Filter>Source/Game/Terrain/TerrainPlane</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/TestScene/LifeChecker.cpp">
-      <Filter>Source/Game/TestScene/LifeChecker</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/TestScene/LifeChecker.h">
-      <Filter>Source/Game/TestScene/LifeChecker</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/TestScene/SceneTester.cpp">
-      <Filter>Source/Game/TestScene/SceneTester</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/TestScene/SceneTester.h">
-      <Filter>Source/Game/TestScene/SceneTester</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/TestScene/TestScene.cpp">
-      <Filter>Source/Game/TestScene/TestScene</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/TestScene/TestScene.h">
-      <Filter>Source/Game/TestScene/TestScene</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/Utility/Algorithm/TopologicalSort.cpp">
-      <Filter>Source/Game/Utility/Algorithm/TopologicalSort</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/Utility/Algorithm/TopologicalSort.h">
-      <Filter>Source/Game/Utility/Algorithm/TopologicalSort</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/Utility/File/JsonLoader.cpp">
-      <Filter>Source/Game/Utility/File/JsonLoader</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Game/Utility/File/JsonLoader.h">
-      <Filter>Source/Game/Utility/File/JsonLoader</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Library/Library.h">
-      <Filter>Source/Library/Library</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Library/VCUAssert.h">
-      <Filter>Source/Library/VCUAssert</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Library/VCULog.h">
-      <Filter>Source/Library/VCULog</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Library/VCUWide.h">
-      <Filter>Source/Library/VCUWide</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/pch/pch.cpp">
-      <Filter>Source/pch/pch</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/pch/pch.h">
-      <Filter>Source/pch/pch</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/Resource.h">
-      <Filter>Source/Resource</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/targetver.h">
-      <Filter>Source/targetver</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/TheGame.cpp">
-      <Filter>Source/TheGame</Filter>
-    </ClInclude>
-    <ClInclude Include="Source/TheGame.h">
-      <Filter>Source/TheGame</Filter>
-    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Resource\Shader\Sea.hlsl" />
+    <FxCompile Include="Resource\Shader\SeaWave.hlsl" />
+    <FxCompile Include="Resource\Shader\SeaCopy.hlsl" />
+    <FxCompile Include="Resource\Shader\DebugLine.hlsl" />
+    <FxCompile Include="Resource\Shader\Entity.hlsl" />
+    <FxCompile Include="Resource\Shader\EntityEdge.hlsl" />
+    <FxCompile Include="Resource\Shader\ShadowMap.hlsl" />
+    <FxCompile Include="Resource\Shader\SkyBox.hlsl" />
+    <FxCompile Include="Resource\Shader\Terrain.hlsl" />
+    <FxCompile Include="Resource\Shader\Toon.hlsl" />
+    <FxCompile Include="Resource\Shader\ToonEdge.hlsl" />
+    <FxCompile Include="Resource\Shader\UI.hlsl" />
+    <FxCompile Include="Resource\Shader\UICircleImage.hlsl" />
+    <FxCompile Include="Resource\Shader\UIImageCircle.hlsl" />
+    <FxCompile Include="Resource\Shader\Unlit.hlsl" />
+    <FxCompile Include="Resource\Shader\UnlitFbx.hlsl" />
+    <FxCompile Include="Resource\Shader\SeaInput.hlsl" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Library\enet\enet.c">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Library\imgui\imgui.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Library\imgui\imgui_demo.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Library\imgui\imgui_draw.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Library\imgui\imgui_impl_dx11.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Library\imgui\imgui_impl_win32.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Library\imgui\imgui_stdlib.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Library\imgui\imgui_tables.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Library\imgui\imgui_widgets.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Library\ufbx\ufbx.c">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\AllSystems.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\ComponentBase.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\ComponentPool\ComponentPools.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\ComponentPool\View.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Dependency\DependencyResolver.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\GameObject.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\GameObjectCollection.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\IObject.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\IScene.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\ObjectBase.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\PreviousComponentFlag.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\PreviousComponentRegister.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\ResourceManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\ResourceTraits.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\Audio.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\Font.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\Material.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\Model.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\ModelFbx.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\Model\ModelMaterial.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\ResourceRegistryBase.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\Shader.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\ShaderPro.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\ShaderPro\ShaderProBuilder.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepGeometry.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepPixel.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepVertex.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\Texture.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\SceneBase.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\EntryPoint\EntryPoint.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\GameLoop.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\ManagerRegistry.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\AudioManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\AudioManager\AudioPlayer.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\D2DManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\Dx11Manager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\Dx11Manager\BlendStater.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\FogManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\GameTimeManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\IMEManager\IMEInput.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\ImGuiManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\LightManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\RawMouseInputManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\SceneManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\UIManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\WinMessageManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Manager\WinWindowManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\BootScene\BootScene.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\BootScene\BootSceneBackground.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\BootScene\BootSceneLogo.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Common\Canvas.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Common\EffectObject.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Common\GameManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Common\ScoreManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Common\Sea.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Common\Sky.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Common\Stage\StageLoader.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Common\SurfacePlane.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Common\UI\Button.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Common\UI\Image.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Common\VirtualInputManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Component\EffectPlayer\EffectPlayer.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Component\SoundManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Component\Tag.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Component\Transform.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Component\TransformAnimator.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Manager\SessionManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Network\ENetTransport.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Network\INetworkMessage.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Network\MessageConverter.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Network\MessageRegistry.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Network\NetworkSessionManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\NotepadScene\NoteCursor.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\NotepadScene\NoteCursorVertical.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\NotepadScene\NoteFrame.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\NotepadScene\NoteInput.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\NotepadScene\NotepadScene.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\NotepadScene\NoteStatus.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\NotepadScene\NoteText.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\Player.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\PlayerCamera.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\PlayerCamera\CameraSpectator.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\PlayerCamera\CameraTPS.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\PlayerConfig.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\PlayerInput.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\PlayScene.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\Stake.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\Terrain.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\TerrainParts.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\TestAlphaCube.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\UI\HorizontalGauge.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\UI\MessageArea.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\UI\MessageArea\MessageAuthor.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\PlayScene\UI\MessageArea\MessageText.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\SeaScene\SeaScene.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\AbstructInputSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\AbstructInputSystem\NormalPlayerInput.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\AbstructInputSystem\NormalUIInput.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\AbstructInputSystem\PadOnlyPlayerInput.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\AbstructInputSystem\PadOnlyUIInput.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\AnimationSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\CameraSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\ClipboardSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\CursorSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\DebugSystems\ImGuiRenderingSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\DiscordSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\EffectSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\IMESystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\InputSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\OBBRenderSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\PadInputSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\PhysicsSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\RaycastSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\ShaderTimeSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\TranslationSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\UIRaycasterSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\UISystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\UITranslationSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\System\YzMassSystem.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Terrain\TerrainPlane.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\TestScene\LifeChecker.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\TestScene\SceneTester.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\TestScene\TestScene.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Utility\Algorithm\TopologicalSort.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Utility\File\JsonLoader.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorGUI.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorScene.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorStateBase.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateEditting.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateHome.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateMakeProjectSetting.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\pch\pch.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\TheGame.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\TextureWritable.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Common\DebugCamera.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\Common\DebugPoint.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Resource\Resource.rc">
+      <Filter>未分類のResourceファイル</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Resource\ChaengineIcon.ico">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\ChaengineIcon.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Model\Actor\ActorTexture.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Model\TestAlphaCube\BoxAlpha2.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\TerrainImage\-0_0.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\SkyBox\Daylight Box_Pieces\Daylight Box_Back.bmp">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\SkyBox\Daylight Box_Pieces\Daylight Box_Bottom.bmp">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\SkyBox\Daylight Box_Pieces\Daylight Box_Front.bmp">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\SkyBox\Daylight Box_Pieces\Daylight Box_Left.bmp">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\SkyBox\Daylight Box_Pieces\Daylight Box_Right.bmp">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\SkyBox\Daylight Box_Pieces\Daylight Box_Top.bmp">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\SkyBox\Standard-Cube-Map (1)\nx.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\SkyBox\Standard-Cube-Map (1)\ny.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\SkyBox\Standard-Cube-Map (1)\nz.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\SkyBox\Standard-Cube-Map (1)\px.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\SkyBox\Standard-Cube-Map (1)\py.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\SkyBox\Standard-Cube-Map (1)\pz.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\Terrain\grass_01.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\Terrain\sand.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\UI\Image\LobbyText.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\UI\Image\messageframe_41\material\01.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\UI\Image\messageframe_41\material\02.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\UI\Image\messageframe_41\material\03.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\UI\Image\messageframe_41\material\04.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\UI\Image\messageframe_41\material\05.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\UI\Image\messageframe_41\material\06.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\UI\Image\messageframe_41\material\07.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\UI\Image\Reticle_CrossHair.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\UI\Image\TitleText.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Library\DirectXTex\DirectXTex.inl">
+      <Filter>未分類のHeaderファイル</Filter>
+    </None>
+    <None Include="Source\Base\Core\Component.inl">
+      <Filter>未分類のHeaderファイル</Filter>
+    </None>
+    <None Include="Source\Base\Core\ComponentPool\ComponentPools.inl">
+      <Filter>未分類のHeaderファイル</Filter>
+    </None>
+    <None Include="Source\Base\Core\ComponentPool\View.inl">
+      <Filter>未分類のHeaderファイル</Filter>
+    </None>
+    <None Include="Source\Base\Core\GameObjectCollection.inl">
+      <Filter>未分類のHeaderファイル</Filter>
+    </None>
+    <None Include="Source\Base\Core\ObjectBase.inl">
+      <Filter>未分類のHeaderファイル</Filter>
+    </None>
+    <None Include="Source\Base\Core\Resource.inl">
+      <Filter>未分類のHeaderファイル</Filter>
+    </None>
+    <None Include="Source\Base\Core\SceneBase.inl">
+      <Filter>未分類のHeaderファイル</Filter>
+    </None>
+    <None Include="Source\Base\Manager\SceneManager.inl">
+      <Filter>未分類のHeaderファイル</Filter>
+    </None>
+    <None Include="Source\Game\Common\Stage\StageLoader.inl">
+      <Filter>未分類のHeaderファイル</Filter>
+    </None>
+    <None Include="Source\Game\Network\MessageRegistry.inl">
+      <Filter>未分類のHeaderファイル</Filter>
+    </None>
+    <None Include="Source\Game\Network\NetworkSessionManager.inl">
+      <Filter>未分類のHeaderファイル</Filter>
+    </None>
+    <None Include="Source\Game\System\AbstructInputSystem.inl">
+      <Filter>未分類のHeaderファイル</Filter>
+    </None>
+    <None Include="Resource\Shader\Material\SeaMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\DebugOBBMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\FogMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\ModelMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\LightMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\ShadowMapMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\SkyMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\SpriteRendererMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\TerrainMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\TimeMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\UICircleImageMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\UIImageCircleMaterial.hlsli" />
+    <None Include="Resource\Shader\Vertex\DebugOBBVertex.hlsli" />
+    <None Include="Resource\Shader\Vertex\ModelVertex.hlsli" />
+    <None Include="Resource\Shader\Vertex\ShadowMapVertex.hlsli" />
+    <None Include="Resource\Shader\Vertex\SkyVertex.hlsli" />
+    <None Include="Resource\Shader\Camera.hlsli" />
+    <None Include="Resource\Shader\ModelTransform.hlsli" />
+    <None Include="Resource\Shader\ShadowMapTexture.hlsli" />
+    <None Include="Resource\Shader\Transform.hlsli" />
+    <None Include="Resource\Shader\UITransform.hlsli" />
   </ItemGroup>
 </Project>

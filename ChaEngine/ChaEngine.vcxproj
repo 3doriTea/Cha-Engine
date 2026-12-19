@@ -618,6 +618,27 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <None Include="Library\DirectXTex\DirectXTex.inl" />
+    <None Include="Resource\Shader\Camera.hlsli" />
+    <None Include="Resource\Shader\Material\DebugOBBMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\FogMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\LightMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\ModelMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\SeaMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\ShadowMapMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\SkyMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\SpriteRendererMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\TerrainMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\TimeMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\UICircleImageMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\UIImageCircleMaterial.hlsli" />
+    <None Include="Resource\Shader\ModelTransform.hlsli" />
+    <None Include="Resource\Shader\ShadowMapTexture.hlsli" />
+    <None Include="Resource\Shader\Transform.hlsli" />
+    <None Include="Resource\Shader\UITransform.hlsli" />
+    <None Include="Resource\Shader\Vertex\DebugOBBVertex.hlsli" />
+    <None Include="Resource\Shader\Vertex\ModelVertex.hlsli" />
+    <None Include="Resource\Shader\Vertex\ShadowMapVertex.hlsli" />
+    <None Include="Resource\Shader\Vertex\SkyVertex.hlsli" />
     <None Include="Source\Base\Core\Component.inl" />
     <None Include="Source\Base\Core\ComponentPool\ComponentPools.inl" />
     <None Include="Source\Base\Core\ComponentPool\View.inl" />
@@ -726,6 +747,7 @@
     <ClInclude Include="Source\Base\Core\Resource\Shader\ShaderCompileConfig.h" />
     <ClInclude Include="Source\Base\Core\Resource\Surface.h" />
     <ClInclude Include="Source\Base\Core\Resource\Texture.h" />
+    <ClInclude Include="Source\Base\Core\Resource\TextureWritable.h" />
     <ClInclude Include="Source\Base\Core\SceneBase.h" />
     <ClInclude Include="Source\Base\Core\SystemObjectBase.h" />
     <ClInclude Include="Source\Base\Core\SystemRegistry.h" />
@@ -768,12 +790,15 @@
     <ClInclude Include="Source\Game\BootScene\BootSceneLogo.h" />
     <ClInclude Include="Source\Game\Common\Canvas.h" />
     <ClInclude Include="Source\Game\Common\ChunkLoader\IWorldLoader.h" />
+    <ClInclude Include="Source\Game\Common\DebugCamera.h" />
+    <ClInclude Include="Source\Game\Common\DebugPoint.h" />
     <ClInclude Include="Source\Game\Common\EffectObject.h" />
     <ClInclude Include="Source\Game\Common\GameManager.h" />
     <ClInclude Include="Source\Game\Common\PerlinNoise.h" />
     <ClInclude Include="Source\Game\Common\SceneType.h" />
     <ClInclude Include="Source\Game\Common\ScoreManager.h" />
     <ClInclude Include="Source\Game\Common\Sea.h" />
+    <ClInclude Include="Source\Game\Common\Sea\SeaMaterial.h" />
     <ClInclude Include="Source\Game\Common\Sky.h" />
     <ClInclude Include="Source\Game\Common\Sky\SkyMaterial.h" />
     <ClInclude Include="Source\Game\Common\Stage\BlockType.h" />
@@ -844,7 +869,6 @@
     <ClInclude Include="Source\Game\NotepadScene\NotepadScene.h" />
     <ClInclude Include="Source\Game\NotepadScene\NoteStatus.h" />
     <ClInclude Include="Source\Game\NotepadScene\NoteText.h" />
-    <ClInclude Include="Source\Game\PlayScene\DebugCamera.h" />
     <ClInclude Include="Source\Game\PlayScene\Entity.h" />
     <ClInclude Include="Source\Game\PlayScene\IPlayer.h" />
     <ClInclude Include="Source\Game\PlayScene\Player.h" />
@@ -1155,6 +1179,7 @@
     <ClCompile Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepPixel.cpp" />
     <ClCompile Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepVertex.cpp" />
     <ClCompile Include="Source\Base\Core\Resource\Texture.cpp" />
+    <ClCompile Include="Source\Base\Core\Resource\TextureWritable.cpp" />
     <ClCompile Include="Source\Base\Core\SceneBase.cpp" />
     <ClCompile Include="Source\Base\EntryPoint\EntryPoint.cpp" />
     <ClCompile Include="Source\Base\GameLoop.cpp" />
@@ -1178,6 +1203,8 @@
     <ClCompile Include="Source\Game\BootScene\BootSceneBackground.cpp" />
     <ClCompile Include="Source\Game\BootScene\BootSceneLogo.cpp" />
     <ClCompile Include="Source\Game\Common\Canvas.cpp" />
+    <ClCompile Include="Source\Game\Common\DebugCamera.cpp" />
+    <ClCompile Include="Source\Game\Common\DebugPoint.cpp" />
     <ClCompile Include="Source\Game\Common\EffectObject.cpp" />
     <ClCompile Include="Source\Game\Common\GameManager.cpp" />
     <ClCompile Include="Source\Game\Common\ScoreManager.cpp" />
@@ -1206,7 +1233,6 @@
     <ClCompile Include="Source\Game\NotepadScene\NotepadScene.cpp" />
     <ClCompile Include="Source\Game\NotepadScene\NoteStatus.cpp" />
     <ClCompile Include="Source\Game\NotepadScene\NoteText.cpp" />
-    <ClCompile Include="Source\Game\PlayScene\DebugCamera.cpp" />
     <ClCompile Include="Source\Game\PlayScene\Player.cpp" />
     <ClCompile Include="Source\Game\PlayScene\PlayerCamera.cpp" />
     <ClCompile Include="Source\Game\PlayScene\PlayerCamera\CameraSpectator.cpp" />
@@ -1302,7 +1328,23 @@
     <Image Include="Resource\UI\Image\TitleText.png" />
   </ItemGroup>
   <ItemGroup>
+    <FxCompile Include="Resource\Shader\DebugLine.hlsl" />
+    <FxCompile Include="Resource\Shader\Entity.hlsl" />
+    <FxCompile Include="Resource\Shader\EntityEdge.hlsl" />
     <FxCompile Include="Resource\Shader\Sea.hlsl" />
+    <FxCompile Include="Resource\Shader\SeaCopy.hlsl" />
+    <FxCompile Include="Resource\Shader\SeaInput.hlsl" />
+    <FxCompile Include="Resource\Shader\SeaWave.hlsl" />
+    <FxCompile Include="Resource\Shader\ShadowMap.hlsl" />
+    <FxCompile Include="Resource\Shader\SkyBox.hlsl" />
+    <FxCompile Include="Resource\Shader\Terrain.hlsl" />
+    <FxCompile Include="Resource\Shader\Toon.hlsl" />
+    <FxCompile Include="Resource\Shader\ToonEdge.hlsl" />
+    <FxCompile Include="Resource\Shader\UI.hlsl" />
+    <FxCompile Include="Resource\Shader\UICircleImage.hlsl" />
+    <FxCompile Include="Resource\Shader\UIImageCircle.hlsl" />
+    <FxCompile Include="Resource\Shader\Unlit.hlsl" />
+    <FxCompile Include="Resource\Shader\UnlitFbx.hlsl" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets" />

@@ -4,24 +4,38 @@
 
 struct SeaData
 {
+	/// @brief 波源の情報
+	struct WaveSource
+	{
+		Vec3 position{};
+		float radius{ 1.0f };
+		float velocity{ 1.0f };
+	};
+
 	float hegiht{};  ///< 水面の高さ
 
-	Resource<Shader> shaderMain{ "Shader/Sea.hlsl" };  ///< シェーダ
+	Resource<Shader> shaderMain{ "Shader/Sea.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE } };  ///< シェーダ
+	Resource<Shader> shaderCopy{ "Shader/SeaCopy.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE } };  ///< シェーダ
+	Resource<Shader> shaderWave{ "Shader/SeaWave.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE } };  ///< シェーダ
+	Resource<Shader> shaderInput{ "Shader/SeaInput.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE } };  ///< シェーダ
 	
 	//地面テクスチャ変更場所
 	//Resource<Texture> texture{ "Texture/Water/.png", true };
 	Resource<Texture> textureNormal{ "Texture/Water/water_normal.png", true };
 
-	Resource<Texture> textureWaveInput{ "Texture/Empty256.png"};     ///< 入力
-	Resource<Texture> textureWavePrev{ "Texture/Empty256.png" };      ///< 1つ前
-	Resource<Texture> textureWavePrevPrev{ "Texture/Empty256.png" };  ///< 2つ前
+	Resource<TextureWritable> textureWaveInput   { TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 } } };     ///< 入力
+	Resource<TextureWritable> textureWavePrev    { TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 } } };      ///< 1つ前
+	Resource<TextureWritable> textureWavePrevPrev{ TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 } } };  ///< 2つ前
+	Resource<TextureWritable> textureWaveOut     { TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 } } };       ///< 出力
 
-	Resource<Material> material{};
+	Resource<Material> materialSource{};  ///< 波源マテリアル
 	Resource<Surface> surface{};  ///< 面
 
 	SurfacePlane surfacePlane{ surface };  ///< 面
 
 	bool swaped{ true };
+
+	std::vector<WaveSource> waveSourceQueue{};  ///< 波源キュー
 };
 
 /// @brief 海
@@ -29,5 +43,15 @@ struct Sea : ObjectBase<SeaData>
 {
 	/// @brief 開始処理
 	void Start() override;
+	/// @brief 更新処理
+	void Update() override;
+	/// @brief 描画処理
 	void Draw() override;
+
+	/// @brief 波源を追加
+	/// @param _waveSource 波源情報
+	void AddWaveSource(WaveSource&& _waveSource)
+	{
+		waveSourceQueue.emplace_back(std::move(_waveSource));
+	}
 };

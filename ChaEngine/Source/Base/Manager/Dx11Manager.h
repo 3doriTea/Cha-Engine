@@ -54,11 +54,23 @@ namespace cha
 		/// @param _resource シェーダProリソース
 		void SetShader(const Resource<ResourceType::ShaderPro>& _resource);
 
+		/// @brief 描画先を設定する
+		/// @param _resource 書き込みリソース
+		void SetRenderTarget(const Resource<ResourceType::TextureWritable>& _resource);
+		
+		/// @brief レンダーターゲットをきれいにする
+		/// @param _resource 書き込み可能なテクスチャリソース
+		/// @param _color きれいにする色
+		void ClearRenderTarget(const Resource<ResourceType::TextureWritable>& _resource, const Color& _color);
 
 		/// @brief テクスチャをセットする
 		/// @param _resource テクスチャリソース
 		/// @param _slot スロット番号
 		void SetTexture(const Resource<ResourceType::Texture>& _resource, const UINT _slot = 0);
+		/// @brief テクスチャをセットする
+		/// @param _resource テクスチャリソース
+		/// @param _slot スロット番号
+		void SetTexture(const Resource<ResourceType::TextureWritable>& _resource, const UINT _slot = 0);
 
 		/// @brief マテリアルをセットする
 		/// @param _resource マテリアルリソース

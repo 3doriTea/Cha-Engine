@@ -7,6 +7,7 @@
 #include "../Core/Resource/Shader.h"
 #include "../Core/Resource/Audio.h"
 #include "../Core/Resource/Texture.h"
+#include "../Core/Resource/TextureWritable.h"
 #include "../Core/Resource/ShaderPro.h"
 
 #include "../../Game/System/CameraSystem/CameraMaterialProperty.h"
@@ -289,7 +290,29 @@ void cha::Dx11Manager::SetShader(const Resource<ResourceType::ShaderPro>& _resou
 	}
 }
 
+void cha::Dx11Manager::SetRenderTarget(const Resource<ResourceType::TextureWritable>& _resource)
+{
+	ID3D11ShaderResourceView* nullSRVs[5] = { nullptr, nullptr, nullptr, nullptr, nullptr };
+	pContext_->PSSetShaderResources(0, 5, nullSRVs);
+
+	ResetViewport(_resource.Get().imageSize);
+	pContext_->OMSetRenderTargets(1, _resource.Get().pRTV.GetAddressOf(), nullptr);
+}
+
+void cha::Dx11Manager::ClearRenderTarget(
+	const Resource<ResourceType::TextureWritable>& _resource,
+	const Color& _color)
+{
+	pContext_->ClearRenderTargetView(_resource.Get().pRTV.Get(), _color.f);
+}
+
 void cha::Dx11Manager::SetTexture(const Resource<ResourceType::Texture>& _resource, const UINT _slot)
+{
+	pContext_->PSSetShaderResources(_slot, 1, _resource.Get().pSRV.GetAddressOf());
+	pContext_->PSSetSamplers(_slot, 1, _resource.Get().pSamplerState.GetAddressOf());
+}
+
+void cha::Dx11Manager::SetTexture(const Resource<ResourceType::TextureWritable>& _resource, const UINT _slot)
 {
 	auto& test = _resource.Get();
 
@@ -405,7 +428,7 @@ void cha::Dx11Manager::DrawVertex(const UINT _vertexCount) const
 	pContext_->PSGetShader(pPS.GetAddressOf(), nullptr, nullptr);
 	pContext_->GSGetShader(pGS.GetAddressOf(), nullptr, nullptr);
 
-#if 0  // すべての描画ログ
+#if 1  // すべての描画ログ
 	VCU_LOG("DrawVertex: _vertexCount={} currentTopology={} pVB={} stride={} offset={} pVS={} pPS={} pGS={}",
 		static_cast<int>(_vertexCount),
 		static_cast<int>(currentTopology),
@@ -500,6 +523,7 @@ bool cha::Dx11Manager::ResetViewport(const Vec2 _size)
 {
 	if (_size.x <= 0.0f || _size.y <= 0.0f)
 	{
+		VCU_ASSERT(false && "ビューポートのサイズ0を指定していますよ！");
 		return false;
 	}
 
@@ -520,6 +544,7 @@ bool cha::Dx11Manager::ResetViewport(const Vec2 _size)
 
 bool cha::Dx11Manager::ResetRenderTargets()
 {
+	ResetViewport(CLIENT_SIZE_);
 	// レンダーターゲットを再セット
 	pContext_->OMSetRenderTargets(
 		1,

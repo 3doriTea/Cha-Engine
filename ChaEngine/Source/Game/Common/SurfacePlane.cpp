@@ -64,7 +64,7 @@ void SurfacePlane::Regenerate()
 				vertices[index].position = position;
 
 				// UVを計算
-				vertices[index].uv = Vec2{ dx * x, dz * z };
+				vertices[index].uv = Vec2{ float(x) / (n - 1), float(z) / (n - 1) };
 
 				// 法線を計算
 				vertices[index].normal = Vec3::Up();  // 後に計算
