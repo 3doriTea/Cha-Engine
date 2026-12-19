@@ -76,6 +76,7 @@ void Sea::Draw()
 	dx11.ResetRenderTargets();
 	dx11.SetSurface(surface);
 	dx11.SetTexture(textureWaveOut, 0);
+	dx11.SetTexture(textureNormal, 1);
 	dx11.SetShader(shaderMain);
 	dx11.Draw();
 }

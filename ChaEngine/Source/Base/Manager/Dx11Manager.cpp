@@ -310,6 +310,9 @@ void cha::Dx11Manager::SetTexture(const Resource<ResourceType::Texture>& _resour
 {
 	pContext_->PSSetShaderResources(_slot, 1, _resource.Get().pSRV.GetAddressOf());
 	pContext_->PSSetSamplers(_slot, 1, _resource.Get().pSamplerState.GetAddressOf());
+	
+	pContext_->VSSetShaderResources(_slot, 1, _resource.Get().pSRV.GetAddressOf());
+	pContext_->VSSetSamplers(_slot, 1, _resource.Get().pSamplerState.GetAddressOf());
 }
 
 void cha::Dx11Manager::SetTexture(const Resource<ResourceType::TextureWritable>& _resource, const UINT _slot)
@@ -318,6 +321,9 @@ void cha::Dx11Manager::SetTexture(const Resource<ResourceType::TextureWritable>&
 
 	pContext_->PSSetShaderResources(_slot, 1, _resource.Get().pSRV.GetAddressOf());
 	pContext_->PSSetSamplers(_slot, 1, _resource.Get().pSamplerState.GetAddressOf());
+	
+	pContext_->VSSetShaderResources(_slot, 1, _resource.Get().pSRV.GetAddressOf());
+	pContext_->VSSetSamplers(_slot, 1, _resource.Get().pSamplerState.GetAddressOf());
 }
 
 void cha::Dx11Manager::SetMaterial(const Resource<ResourceType::Material>& _resource)

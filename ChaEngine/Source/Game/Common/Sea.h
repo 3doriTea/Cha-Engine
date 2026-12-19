@@ -14,7 +14,7 @@ struct SeaData
 
 	float hegiht{};  ///< 水面の高さ
 
-	Resource<Shader> shaderMain{ "Shader/Sea.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE } };  ///< シェーダ
+	Resource<Shader> shaderMain{ "Shader/Sea.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE, .fillMode = D3D11_FILL_SOLID, } };  ///< シェーダ
 	Resource<Shader> shaderCopy{ "Shader/SeaCopy.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE } };  ///< シェーダ
 	Resource<Shader> shaderWave{ "Shader/SeaWave.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE } };  ///< シェーダ
 	Resource<Shader> shaderInput{ "Shader/SeaInput.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE } };  ///< シェーダ
@@ -23,10 +23,10 @@ struct SeaData
 	//Resource<Texture> texture{ "Texture/Water/.png", true };
 	Resource<Texture> textureNormal{ "Texture/Water/water_normal.png", true };
 
-	Resource<TextureWritable> textureWaveInput   { TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 } } };     ///< 入力
-	Resource<TextureWritable> textureWavePrev    { TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 } } };      ///< 1つ前
-	Resource<TextureWritable> textureWavePrevPrev{ TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 } } };  ///< 2つ前
-	Resource<TextureWritable> textureWaveOut     { TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 } } };       ///< 出力
+	Resource<TextureWritable> textureWaveInput   { TextureWritableLoadConfig{ Vec2Int{ 2048, 2048 } } };     ///< 入力
+	Resource<TextureWritable> textureWavePrev    { TextureWritableLoadConfig{ Vec2Int{ 2048, 2048 } } };      ///< 1つ前
+	Resource<TextureWritable> textureWavePrevPrev{ TextureWritableLoadConfig{ Vec2Int{ 2048, 2048 } } };  ///< 2つ前
+	Resource<TextureWritable> textureWaveOut     { TextureWritableLoadConfig{ Vec2Int{ 2048, 2048 } } };       ///< 出力
 
 	Resource<Material> materialSource{};  ///< 波源マテリアル
 	Resource<Surface> surface{};  ///< 面
