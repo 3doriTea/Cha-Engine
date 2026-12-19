@@ -206,8 +206,9 @@ void cha::Dx11Manager::ClearAndBindShadowMap()
 
 void cha::Dx11Manager::UnbindShadowMap()
 {
-	ID3D11ShaderResourceView* nullSRV[1] = { nullptr };
+	ID3D11ShaderResourceView* nullSRV[] = { nullptr, nullptr, nullptr, nullptr, nullptr };
 	pContext_->PSSetShaderResources(10, 1, nullSRV);
+	pContext_->VSSetShaderResources(10, 1, nullSRV);
 
 	ID3D11RenderTargetView* nullRTV[1] = { nullptr };
 	pContext_->OMSetRenderTargets(1, nullRTV, nullptr);
@@ -294,6 +295,7 @@ void cha::Dx11Manager::SetRenderTarget(const Resource<ResourceType::TextureWrita
 {
 	ID3D11ShaderResourceView* nullSRVs[5] = { nullptr, nullptr, nullptr, nullptr, nullptr };
 	pContext_->PSSetShaderResources(0, 5, nullSRVs);
+	pContext_->VSSetShaderResources(0, 5, nullSRVs);
 
 	ResetViewport(_resource.Get().imageSize);
 	pContext_->OMSetRenderTargets(1, _resource.Get().pRTV.GetAddressOf(), nullptr);
