@@ -37,6 +37,9 @@ void Sea::Update()
 	{
 		AddWaveSource({ .position = { 50.0f, 0.0f, 50.0f }, .radius = 15.0f, .velocity = 1.0f });
 	}
+
+	Vec3 cameraPos = Get<CameraSystem>().Data().transform.position;
+	AddWaveSource({ .position = cameraPos, .radius = 15.0f, .velocity = -1.0f });
 }
 
 void Sea::Draw()

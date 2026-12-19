@@ -1841,5 +1841,6 @@
     <None Include="Resource\Shader\Transform.hlsli" />
     <None Include="Resource\Shader\UITransform.hlsli" />
     <None Include="Resource\Shader\Material\SeaCameraMaterial.hlsli" />
+    <None Include="Resource\Shader\SeaRender.hlsli" />
   </ItemGroup>
 </Project>

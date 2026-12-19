@@ -633,6 +633,7 @@
     <None Include="Resource\Shader\Material\UICircleImageMaterial.hlsli" />
     <None Include="Resource\Shader\Material\UIImageCircleMaterial.hlsli" />
     <None Include="Resource\Shader\ModelTransform.hlsli" />
+    <None Include="Resource\Shader\SeaRender.hlsli" />
     <None Include="Resource\Shader\ShadowMapTexture.hlsli" />
     <None Include="Resource\Shader\Transform.hlsli" />
     <None Include="Resource\Shader\UITransform.hlsli" />
