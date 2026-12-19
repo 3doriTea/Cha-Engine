@@ -8,18 +8,6 @@ FogManager::FogManager(
 {
 	// 通常の霧を初期設定
 	SetConfig(10.0f, 100.0f, Color{ 0.6f, 0.7f, 0.8f });
-
-	// 霧なしマテリアル
-	MaterialResource noFogMat{ 8 };
-	noFogMat.SetProperty<FogMaterialProperty>();
-
-	FogMaterialProperty* pNoFogProp = static_cast<FogMaterialProperty*>(noFogMat.pProperty.get());
-
-	pNoFogProp->Get().FogMaterial_FogBegin_FogEnd = { 100000.0f, 100001.0f, 0.0f, 0.0f };
-
-	pNoFogProp->Get().FogMaterial_FogColor = { 0.6f, 0.7f, 0.8f };
-
-	noFogMaterial_ = Resource<ResourceType::Material>{ std::move(noFogMat) };
 }
 
 void FogManager::Update()

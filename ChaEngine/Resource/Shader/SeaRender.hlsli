@@ -37,20 +37,22 @@ float4 ShadeSeaSurface(float3 worldPos, float3 N, float4 clipPos)
     const float ndotl = saturate(dot(N, L));
     const float ndoth = saturate(dot(N, H));
 
-    float3 diffuse = seaColor * (0.25f + 0.75f * ndotl);
+    float3 diffuse = seaColor * (0.35f + 0.65f * ndotl);
     float3 specular = float3(1.0f, 1.0f, 1.0f) * pow(ndoth, 128.0f) * 0.9f * ndotl;
 
     // 反射サンプリング
     float2 reflUv = ComputeReflectionUV(clipPos, N, 0.04f);
     float3 reflColor = g_ReflectionTex.Sample(g_ReflectionSampler, reflUv).rgb;
-
+    reflColor += float3(seaColor);
+    
     // Schlick フレネル（水面の F0 ≒ 0.02）
     const float f0 = 0.02f;
     float nov = saturate(dot(N, V));
     float fresnel = f0 + (1.0f - f0) * pow(1.0f - nov, 5.0f);
 
-    // 反射の強さ（好みで 0.5〜1.0 調整）
-    float reflWeight = saturate(fresnel * 1.6f + 0.15f);
+    // 高さ0付近で水銀化しないよう、反射率に上限（0.65）と控えめな下限を設ける
+    float reflWeight = clamp(fresnel * 0.85f + 0.05f, 0.05f, 0.65f);
+    
     float3 baseSurface = lerp(diffuse, reflColor, reflWeight) + specular;
 
     float3 finalColor = baseSurface / (1.0f + baseSurface * 0.25f);
@@ -107,9 +109,9 @@ float3 ComputeSeaNormal(float3 worldPos, float2 waveUv, float waveH, float time,
 
     float3 waveNormal = normalize(float3((hL - hR) * gradGain, 1.0f, (hD - hU) * gradGain));
 
-    float detailFade = lerp(0.35f, 1.0f, distFade);
-    float3 nA = SampleWorldScrollNormal(worldPos.xz, time, 0.08f, float2(0.04f, 0.025f), 1.4f * detailFade);
-    float3 nB = SampleWorldScrollNormal(worldPos.xz, time, 0.22f, float2(-0.05f, 0.07f), 1.0f * detailFade);
+    float detailFade = lerp(0.55f, 1.0f, distFade);
+    float3 nA = SampleWorldScrollNormal(worldPos.xz, time, 0.08f, float2(0.04f, 0.025f), 1.6f * detailFade);
+    float3 nB = SampleWorldScrollNormal(worldPos.xz, time, 0.22f, float2(-0.05f, 0.07f), 1.2f * detailFade);
     float3 nXY = BlendNormalsRNM(float3(nA.x, nA.z, nA.y), float3(nB.x, nB.z, nB.y));
     float3 detailNormal = normalize(float3(nXY.x, nXY.z, nXY.y));
 
@@ -135,5 +137,8 @@ float4 ShadeSeaSurface(float3 worldPos, float3 N)
     float3 finalColor = diffuse + specular;
 
     finalColor = finalColor / (1.0f + finalColor * 0.25f);
+    
+    finalColor = RenderFog(finalColor, worldPos, Camera_Position);
+    
     return float4(finalColor, 1.0f);
 }
