@@ -44,7 +44,7 @@ float3 SampleWorldScrollNormal(float2 worldXZ, float time, float invScale, float
 // 波高テクスチャの中央差分 + スクロール法線から最終法線 N を復元
 float3 ComputeSeaNormal(float3 worldPos, float2 waveUv, float waveH, float time, float distFade)
 {
-    const float2 texSize = float2(256.0f, 256.0f);
+    const float2 texSize = float2(2048.0f, 2048.0f);
     const float2 stride = 1.0f / texSize;
     const float gradGain = 10.0f * distFade;
 
