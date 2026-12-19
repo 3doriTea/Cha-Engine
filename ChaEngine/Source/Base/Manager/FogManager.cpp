@@ -7,7 +7,7 @@ FogManager::FogManager(
     dx11Manager_{ _dx11Manager }
 {
 	// 通常の霧を初期設定
-	SetConfig(10.0f, 100.0f, Color{ 0.6f, 0.7f, 0.8f });
+	SetConfig(100.0f, 200.0f, Color{ 0.6f, 0.7f, 0.8f });
 }
 
 void FogManager::Update()

@@ -11,10 +11,10 @@ void Sea::Start()
 	surfacePlane.Regenerate();
 
 	Dx11Manager& dx11 = Get<Dx11Manager>();
-	dx11.ClearRenderTarget(textureWaveInput, Color{ 0.5f, 0.5f, 0.5f, 1.0f });
-	dx11.ClearRenderTarget(textureWavePrev, Color{ 0.5f, 0.5f, 0.5f, 1.0f });
-	dx11.ClearRenderTarget(textureWavePrevPrev, Color{ 0.5f, 0.5f, 0.5f, 1.0f });
-	dx11.ClearRenderTarget(textureWaveOut, Color{ 0.5f, 0.5f, 0.5f, 1.0f });
+	dx11.ClearRenderTarget(textureWaveInput, Color::BLACK);
+	dx11.ClearRenderTarget(textureWavePrev, Color::BLACK);
+	dx11.ClearRenderTarget(textureWavePrevPrev, Color::BLACK);
+	dx11.ClearRenderTarget(textureWaveOut, Color::BLACK);
 
 	{  // マテリアル作成
 		MaterialResource material{ 7 };
