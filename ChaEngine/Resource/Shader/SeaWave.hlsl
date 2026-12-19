@@ -53,7 +53,7 @@ VSOutput VS(uint vertexID : SV_VertexID)
 
 float4 PS(VSOutput input) : SV_Target0
 {
-	float2 texSize = float2(256.0f, 256.0f);
+	float2 texSize = float2(2048.0f, 2048.0f);
 	float2 stride = 1.0f / texSize;
 
 	float prev = g_PrevTexture.Sample(g_PrevSampler, input.uv).r * 2.0f - 1.0f;

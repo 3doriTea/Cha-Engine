@@ -14,7 +14,8 @@ struct SeaData
 
 	float hegiht{};  ///< 水面の高さ
 
-	Resource<Shader> shaderMain{ "Shader/Sea.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE, .fillMode = D3D11_FILL_SOLID, } };  ///< シェーダ
+	Resource<Shader> shaderMain{ "Shader/SeaCamera.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE, .fillMode = D3D11_FILL_SOLID, } };  ///< シェーダ
+	//Resource<Shader> shaderMain{ "Shader/Sea.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE, .fillMode = D3D11_FILL_SOLID, } };  ///< シェーダ
 	Resource<Shader> shaderCopy{ "Shader/SeaCopy.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE } };  ///< シェーダ
 	Resource<Shader> shaderWave{ "Shader/SeaWave.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE } };  ///< シェーダ
 	Resource<Shader> shaderInput{ "Shader/SeaInput.hlsl", RasterizerConfig{ .cullMode = D3D11_CULL_NONE } };  ///< シェーダ
@@ -29,6 +30,7 @@ struct SeaData
 	Resource<TextureWritable> textureWaveOut     { TextureWritableLoadConfig{ Vec2Int{ 2048, 2048 } } };       ///< 出力
 
 	Resource<Material> materialSource{};  ///< 波源マテリアル
+	Resource<Material> materialCamera{};  ///< 波カメラマテリアル
 	Resource<Surface> surface{};  ///< 面
 
 	SurfacePlane surfacePlane{ surface };  ///< 面

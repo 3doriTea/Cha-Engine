@@ -623,6 +623,7 @@
     <None Include="Resource\Shader\Material\FogMaterial.hlsli" />
     <None Include="Resource\Shader\Material\LightMaterial.hlsli" />
     <None Include="Resource\Shader\Material\ModelMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\SeaCameraMaterial.hlsli" />
     <None Include="Resource\Shader\Material\SeaMaterial.hlsli" />
     <None Include="Resource\Shader\Material\ShadowMapMaterial.hlsli" />
     <None Include="Resource\Shader\Material\SkyMaterial.hlsli" />
@@ -798,6 +799,7 @@
     <ClInclude Include="Source\Game\Common\SceneType.h" />
     <ClInclude Include="Source\Game\Common\ScoreManager.h" />
     <ClInclude Include="Source\Game\Common\Sea.h" />
+    <ClInclude Include="Source\Game\Common\Sea\SeaCameraMaterial.h" />
     <ClInclude Include="Source\Game\Common\Sea\SeaMaterial.h" />
     <ClInclude Include="Source\Game\Common\Sky.h" />
     <ClInclude Include="Source\Game\Common\Sky\SkyMaterial.h" />
@@ -1332,6 +1334,7 @@
     <FxCompile Include="Resource\Shader\Entity.hlsl" />
     <FxCompile Include="Resource\Shader\EntityEdge.hlsl" />
     <FxCompile Include="Resource\Shader\Sea.hlsl" />
+    <FxCompile Include="Resource\Shader\SeaCamera.hlsl" />
     <FxCompile Include="Resource\Shader\SeaCopy.hlsl" />
     <FxCompile Include="Resource\Shader\SeaInput.hlsl" />
     <FxCompile Include="Resource\Shader\SeaWave.hlsl" />

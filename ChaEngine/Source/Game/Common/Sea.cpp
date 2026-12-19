@@ -1,11 +1,12 @@
 #include "pch\pch.h"
 #include "Sea.h"
 #include "Sea/SeaMaterial.h"
+#include "Sea/SeaCameraMaterial.h"
 
 void Sea::Start()
 {
 	surfacePlane.SetResolution(256);
-	surfacePlane.SetScale(Vec3{ 100, 10, 100 });
+	surfacePlane.SetScale(Vec3{ 300, 30, 300 });
 	surfacePlane.Regenerate();
 
 	Dx11Manager& dx11 = Get<Dx11Manager>();
@@ -21,6 +22,13 @@ void Sea::Start()
 		material.TryLoad(std::move(pMaterialProperty));
 		this->materialSource = Resource<ResourceType::Material>{ std::move(material) };
 	}
+	{  // マテリアル作成
+		MaterialResource material{ 9 };
+
+		std::unique_ptr<SeaCameraMaterialProperty> pMaterialProperty = std::make_unique<SeaCameraMaterialProperty>();
+		material.TryLoad(std::move(pMaterialProperty));
+		this->materialCamera = Resource<ResourceType::Material>{ std::move(material) };
+	}
 }
 
 void Sea::Update()
@@ -34,6 +42,18 @@ void Sea::Update()
 void Sea::Draw()
 {
 	Dx11Manager& dx11 = Get<Dx11Manager>();
+
+	{  // 海カメラマテリアル送信
+		auto* pMat = static_cast<SeaCameraMaterialProperty*>(materialCamera.Get().pProperty.get());
+		CameraSystemData& cameraData = Get<CameraSystem>().Data();
+
+		Mat4x4 viewProjMatrix = cameraData.viewMatrix * cameraData.projectionMatrix;
+		Mat4x4 invViewProjMatrix = DirectX::XMMatrixInverse(nullptr, viewProjMatrix);
+
+		pMat->Get().SeaCamera_InvViewProjection = invViewProjMatrix;
+		pMat->Get().SeaCamera_SeaLevel_MaxDistance_PadX_PadY = { 0.0f, 1500.0f, 0.0f, 0.0f };
+		dx11.SetMaterial(materialCamera);
+	}
 
 	// 1. 波源を Input RT に描画
 	dx11.SetRenderTarget(textureWaveInput);

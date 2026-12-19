@@ -1221,6 +1221,9 @@
     <ClInclude Include="Source\Game\Common\DebugPoint.h">
       <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
+    <ClInclude Include="Source\Game\Common\Sea\SeaCameraMaterial.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <FxCompile Include="Resource\Shader\Sea.hlsl" />
@@ -1240,6 +1243,7 @@
     <FxCompile Include="Resource\Shader\Unlit.hlsl" />
     <FxCompile Include="Resource\Shader\UnlitFbx.hlsl" />
     <FxCompile Include="Resource\Shader\SeaInput.hlsl" />
+    <FxCompile Include="Resource\Shader\SeaCamera.hlsl" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Library\enet\enet.c">
@@ -1836,5 +1840,6 @@
     <None Include="Resource\Shader\ShadowMapTexture.hlsli" />
     <None Include="Resource\Shader\Transform.hlsli" />
     <None Include="Resource\Shader\UITransform.hlsli" />
+    <None Include="Resource\Shader\Material\SeaCameraMaterial.hlsli" />
   </ItemGroup>
 </Project>
