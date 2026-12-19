@@ -11,6 +11,7 @@ struct VSOutput
 {
 	float4 pos : SV_Position;
 	float3 worldPos : TEXCOORD1;
+	float4 clipPos : TEXCOORD5;
 	float4 normal : NORMAL0;
 	float2 uv : TEXCOORD0;
 	float2 waveUv : TEXCOORD2;
@@ -29,7 +30,9 @@ VSOutput VS(ModelVertex input)
 	worldPos.y += waveH * waveHeightScale;
 
 	output.worldPos = worldPos.xyz;
-	output.pos = mul(worldPos, Camera_ViewProjection);
+	float4 clipPos = mul(worldPos, Camera_ViewProjection);
+	output.pos = clipPos;
+	output.clipPos = clipPos;
 	output.normal = float4(0.0f, 1.0f, 0.0f, 0.0f);
 	output.uv = input.uv;
 	output.waveUv = waveUv;
@@ -41,5 +44,5 @@ float4 PS(VSOutput input) : SV_Target0
 {
 	float time = TimeMaterial_Time.x;
 	float3 N = ComputeSeaNormal(input.worldPos, input.waveUv, input.waveH, time, 1.0f);
-	return ShadeSeaSurface(input.worldPos, N);
+	return ShadeSeaSurface(input.worldPos, N, input.clipPos);
 }

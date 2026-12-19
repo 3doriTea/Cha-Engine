@@ -6,11 +6,62 @@ SamplerState g_Sampler : register(s0);
 Texture2D g_TextureNormal : register(t1);
 SamplerState g_SamplerNormal : register(s1);
 
+// リアルタイム反射 RT（t2 / s2）
+Texture2D g_ReflectionTex : register(t2);
+SamplerState g_ReflectionSampler : register(s2);
+
+// クリップ空間座標（SV_Position / mul(worldPos, ViewProj)）から反射 UV を計算
+float2 ComputeReflectionUV(float4 clipPos, float3 N, float distortStrength)
+{
+    float2 ndc = clipPos.xy / max(clipPos.w, 1e-4f);
+
+    // DirectX テクスチャ座標系（上が 0）へ変換
+    float2 uv = float2(ndc.x * 0.5f + 0.5f, -ndc.y * 0.5f + 0.5f);
+
+    // 波法線の XZ で反射 UV を揺らす（上下反転している場合は N.z の符号を反転）
+    uv += N.xz * distortStrength;
+
+    return saturate(uv);
+}
+
+// 共通海面ライティング（#30AFFF + Blinn-Phong + 反射合成 + 簡易トーンマップ）
+float4 ShadeSeaSurface(float3 worldPos, float3 N, float4 clipPos)
+{
+    const float3 lightDir = normalize(float3(0.25f, -1.0f, 0.15f));
+    const float3 L = -lightDir;
+
+    float3 V = normalize(Camera_Position.xyz - worldPos);
+    float3 H = normalize(L + V);
+
+    const float3 seaColor = float3(0x30 / 255.0f, 0xAF / 255.0f, 0xFF / 255.0f); // #30AFFF
+    const float ndotl = saturate(dot(N, L));
+    const float ndoth = saturate(dot(N, H));
+
+    float3 diffuse = seaColor * (0.25f + 0.75f * ndotl);
+    float3 specular = float3(1.0f, 1.0f, 1.0f) * pow(ndoth, 128.0f) * 0.9f * ndotl;
+
+    // 反射サンプリング
+    float2 reflUv = ComputeReflectionUV(clipPos, N, 0.04f);
+    float3 reflColor = g_ReflectionTex.Sample(g_ReflectionSampler, reflUv).rgb;
+
+    // Schlick フレネル（水面の F0 ≒ 0.02）
+    const float f0 = 0.02f;
+    float nov = saturate(dot(N, V));
+    float fresnel = f0 + (1.0f - f0) * pow(1.0f - nov, 5.0f);
+
+    // 反射の強さ（好みで 0.5〜1.0 調整）
+    float reflWeight = saturate(fresnel * 1.6f + 0.15f);
+    float3 baseSurface = lerp(diffuse, reflColor, reflWeight) + specular;
+
+    float3 finalColor = baseSurface / (1.0f + baseSurface * 0.25f);
+    return float4(finalColor, 1.0f);
+}
+
 // ワールド XZ -> シミュレーション UV（リピート前提）
 float2 ComputeWaveUV(float2 worldXZ)
 {
     const float2 simOrigin = float2(0.0f, 0.0f);
-    const float2 simSize = float2(100.0f, 100.0f);
+    const float2 simSize = float2(1000.0f, 1000.0f);
     return (worldXZ - simOrigin) / simSize;
 }
 

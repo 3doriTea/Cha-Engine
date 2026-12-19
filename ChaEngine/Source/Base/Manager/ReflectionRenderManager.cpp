@@ -31,27 +31,51 @@ bool cha::ReflectionRenderManager::BeginRender()
 
 	isReflectionRenderering_ = true;
 
-	// 平面 y = seaLevel に対するワールド反射行列（行ベクトル前提）
-	XMMATRIX reflWorld = XMMatrixSet(
-		1.0f, 0.0f, 0.0f, 0.0f,
-		0.0f, -1.0f, 0.0f, 0.0f,
-		0.0f, 0.0f, 1.0f, 0.0f,
-		0.0f, 2.0f * height, 0.0f, 1.0f
-	);
+	const float h = height;
 
-	// 既存 View 行列の規約に合わせて合成（転置が必要なエンジンなら適宜 XMMatrixTranspose）
-	Mat4x4 reflView = reflWorld * cameraViewMatrix;
+	// 1. カメラ位置を y = h で鏡面反射
+	const XMVECTOR reflCamPos = XMVectorSet(
+		cameraPosition.x,
+		2.0f * h - cameraPosition.y,
+		cameraPosition.z,
+		1.0f);
 
-	Vec2 imageSize = textureRefl.Get().imageSize;
+	// 2. 既存の View 行列からカメラのワールド基底を取り出し、ローカル X 軸を反転
+	XMMATRIX reflCamWorld = XMMatrixInverse(nullptr, cameraViewMatrix);
+	reflCamWorld.r[0] = XMVectorNegate(reflCamWorld.r[0]);
 
-	Mat4x4 projMatrix = XMMatrixPerspectiveFovLH(
+	// 平面 y = h に対する Y 成分の鏡面反射も合わせる場合
+	const XMVECTOR mirrorY = XMVectorSet(1.0f, -1.0f, 1.0f, 0.0f);
+	reflCamWorld.r[1] = XMVector3Normalize(XMVectorMultiply(reflCamWorld.r[1], mirrorY));
+	reflCamWorld.r[2] = XMVector3Normalize(XMVectorMultiply(reflCamWorld.r[2], mirrorY));
+	reflCamWorld.r[3] = reflCamPos;
+
+	// 3. View 行列へ戻す
+	const XMMATRIX reflView = XMMatrixInverse(nullptr, reflCamWorld);
+
+	const Vec2 imageSize = textureRefl.Get().imageSize;
+	const XMMATRIX projMatrix = XMMatrixPerspectiveFovLH(
 		cameraFOV,
 		imageSize.x / imageSize.y,
 		cameraNearClipDistance,
 		cameraFarClipDistance);
-	Mat4x4 reflCameraViewProj = reflView * projMatrix;
 
-	// 反射カメラマテリアル送信
+	const Mat4x4 reflCameraViewProj = XMMatrixMultiply(
+		XMMatrixMultiply(reflView, projMatrix),
+		XMMatrixScaling(-1.0f, 1.0f, 1.0f));
+
+	MaterialResource& material = cameraMaterial.Get();
+	auto* pCameraMaterialProperty = static_cast<CameraMaterialProperty*>(material.pProperty.get());
+	(*pCameraMaterialProperty)->viewProjectionMatrix = reflCameraViewProj;
+	(*pCameraMaterialProperty)->position = {
+		cameraPosition.x,
+		2.0f * h - cameraPosition.y,
+		cameraPosition.z
+	};
+
+	dx11Manager_.SetMaterial(cameraMaterial);
+
+	// 反射マテリアル送信
 	auto* pMat = static_cast<ReflMaterialProperty*>(materialRefl.Get().pProperty.get());
 	pMat->Get().ReflMaterial_IsRender_Level = { 1.0f, height, 0.0f, 0.0f };
 	dx11Manager_.SetMaterial(materialRefl);
@@ -60,14 +84,7 @@ bool cha::ReflectionRenderManager::BeginRender()
 
 	
 
-	MaterialResource& material = cameraMaterial.Get();
-
-	CameraMaterialProperty* pCameraMaterialProperty = static_cast<CameraMaterialProperty*>(material.pProperty.get());
-
-	(*pCameraMaterialProperty)->viewProjectionMatrix = reflCameraViewProj;
-	(*pCameraMaterialProperty)->position = { cameraPosition.x, 2.0f * height - cameraPosition.y, cameraPosition.z };
-
-	dx11Manager_.SetMaterial(cameraMaterial);
+	
 	return true;
 }
 

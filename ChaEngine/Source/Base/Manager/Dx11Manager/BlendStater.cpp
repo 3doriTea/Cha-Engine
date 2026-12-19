@@ -3,6 +3,8 @@
 
 bool cha::BlendStater::Initialize(const ComPtr<ID3D11Device>& _pDevice)
 {
+	{
+
 	// 書き込み先とのブレンド設定
 	const D3D11_RENDER_TARGET_BLEND_DESC RENDER_TARGET_BLEND_DESC
 	{
@@ -32,6 +34,38 @@ bool cha::BlendStater::Initialize(const ComPtr<ID3D11Device>& _pDevice)
 	{
 		return false;
 	}
+	}
+
+	{
+		// 加算ブレンド設定
+		constexpr D3D11_RENDER_TARGET_BLEND_DESC ADDITIVE_BLEND_DESC
+		{
+			.BlendEnable = TRUE,
+			.SrcBlend = D3D11_BLEND_ONE,
+			.DestBlend = D3D11_BLEND_ONE,
+			.BlendOp = D3D11_BLEND_OP_ADD,
+			.SrcBlendAlpha = D3D11_BLEND_ONE,
+			.DestBlendAlpha = D3D11_BLEND_ONE,
+			.BlendOpAlpha = D3D11_BLEND_OP_ADD,
+			.RenderTargetWriteMask = D3D11_COLOR_WRITE_ENABLE_ALL,
+		};
+
+		const D3D11_BLEND_DESC BLEND_DESC
+		{
+			.AlphaToCoverageEnable = FALSE,
+			.IndependentBlendEnable = FALSE,
+			.RenderTarget = { ADDITIVE_BLEND_DESC },
+		};
+
+		// いざ作成
+		HRESULT hResult{};
+		hResult = _pDevice->CreateBlendState(&BLEND_DESC, pBlendState_[BlendStateType_Additive].GetAddressOf());
+		VCU_ASSERT(SUCCEEDED(hResult) && "加算ブレンドステートの作成に失敗");
+		if (FAILED(hResult))
+		{
+			return false;
+		}
+	}
 
 	return true;  // 初期化成功
 }
@@ -43,6 +77,7 @@ void cha::BlendStater::Set(const BlendStateType _type, const ComPtr<ID3D11Device
 	
 	switch (_type)
 	{
+	case BlendStateType_Additive:  // 加算
 	case BlendStateType_Alpha:  // 透過ok
 		_pContext->OMSetBlendState(pBlendState_[_type].Get(), blendFactor, Color::WHITE);
 		break;

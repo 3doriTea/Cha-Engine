@@ -11,6 +11,7 @@ namespace cha
 	{
 		BlendStateType_None,        ///< ブレンドステート無し
 		BlendStateType_Alpha,       ///< 半透明描画する
+		BlendStateType_Additive,       ///< 加法混色する
 		BlendStateType_Max,         ///< 最大数
 	};
 }

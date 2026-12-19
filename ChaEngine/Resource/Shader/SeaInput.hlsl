@@ -38,25 +38,31 @@ VSOutput VS(uint vertexID : SV_VertexID)
 
 float4 PS(VSOutput input) : SV_Target0
 {
-	const float2 seaSize = float2(100.0f, 100.0f);
+	// シミュレーション空間サイズ（0除算防止）
+	const float2 seaSize = max(SeaMaterial_SimSizeX_SimSizeY.xy, float2(1e-4f, 1e-4f));
 
-	// SeaCamera.hlsl の ComputeWaveUV と同じ基準（origin = (0, 0) 前提）に折り返す
+	// 海面基準高さ（別定数で管理している場合はそちらへ差し替え）
+	const float seaY = 0.0f;
+
+	// ComputeWaveUV と同じ基準（origin = (0, 0) 前提）に折り返す
 	float2 p = frac(input.uv) * seaSize;
 	float2 s = frac(SeaMaterial_PosX_PosY_PosZ.xz / seaSize) * seaSize;
 
-	// 各軸の最短周期距離（境界をまたぐ折り返しを考慮）
-	float2 delta = abs(p - s);
-	delta = min(delta, seaSize - delta);
-	float dist = length(delta);
+	// XZ は周期折り返しを考慮した最短距離、Y は海面との高低差を保持
+	float2 deltaXZ = abs(p - s);
+	deltaXZ = min(deltaXZ, seaSize - deltaXZ);
+	float deltaY = seaY - SeaMaterial_PosX_PosY_PosZ.y;
+
+	float dist3D = length(float3(deltaXZ.x, deltaY, deltaXZ.y));
 
 	float velocity = SeaMaterial_Velocity_Radius.x;
 	float radius = max(SeaMaterial_Velocity_Radius.y, 0.001f);
 
-	// 中心ほど強い滑らかな波源（符号を維持した -1..1）
-	float falloff = saturate(1.0f - (dist / radius));
+	// 3D 距離ベースで減衰（波源が水面から離れるほど弱まる）
+	float falloff = saturate(1.0f - (dist3D / radius));
 	float signedAmp = falloff * falloff * velocity;
 
-	// UNORM RT でも -1..1 を保持できるよう 0.5 中心へパック
+	// UNORM RT で上書き描画する場合（加算ブレンド時は signedAmp を直接出力する構成に合わせる）
 	float packed = saturate(signedAmp * 0.5f + 0.5f);
 	return float4(packed, packed, packed, 1.0f);
 }

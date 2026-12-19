@@ -6,8 +6,8 @@
 
 void Sea::Start()
 {
-	surfacePlane.SetResolution(256);
-	surfacePlane.SetScale(Vec3{ 300, 30, 300 });
+	surfacePlane.SetResolution(resolution);
+	surfacePlane.SetScale(planeScale);
 	surfacePlane.Regenerate();
 
 	Dx11Manager& dx11 = Get<Dx11Manager>();
@@ -37,7 +37,7 @@ void Sea::Update()
 {
 	if (Get<InputSystem>().GetKey(KeyCode::G))
 	{
-		AddWaveSource({ .position = { 50.0f, 0.0f, 50.0f }, .radius = 15.0f, .velocity = 1.0f });
+		AddWaveSource({ .position = { 50.0f, 0.0f, 50.0f }, .radius = 5.0f, .velocity = 1.0f });
 	}
 
 	CameraSystemData& cameraSystemData = Get<CameraSystem>().Data();
@@ -45,7 +45,7 @@ void Sea::Update()
 	Quaternion cameraQua = cameraSystemData.transform.rotation;
 	
 	// カメラの真下をへこませる
-	AddWaveSource({ .position = cameraPos, .radius = 15.0f, .velocity = 1.0f });
+	AddWaveSource({ .position = cameraPos, .radius = 5.0f, .velocity = 1.0f });
 }
 
 void Sea::Draw()
@@ -85,6 +85,8 @@ void Sea::Draw()
 	// 1. 波源を Input RT に描画
 	dx11.SetRenderTarget(textureWaveInput);
 	dx11.ClearRenderTarget(textureWaveInput, Color::BLACK);
+	
+	dx11.SetBlendState(BlendStateType_Additive);
 
 	dx11.SetShader(shaderInput);
 	auto* pMat = static_cast<SeaMaterialProperty*>(materialSource.Get().pProperty.get());
@@ -92,12 +94,18 @@ void Sea::Draw()
 	{
 		pMat->Get().PosX_PosY_PosZ = { position.x, position.y, position.z };
 		pMat->Get().Velocity_Radius = { velocity, radius, 0.0f, 0.0f };
+		const Vec2Int SIM_SIZE = textureWaveInput.Get().imageSize;
+		pMat->Get().SeaMaterial_SimSizeX_SimSizeY = { static_cast<float>(SIM_SIZE.x), static_cast<float>(SIM_SIZE.y), 0.0f, 0.0f };
+		pMat->Get().SeaMaterial_MeshWorldSizeX_MeshWorldSizeY_MeshWorldSizeZ_MeshResolution =
+		{ planeScale.x, planeScale.y, planeScale.z, static_cast<float>(resolution) };
 
 		dx11.SetMaterial(materialSource);
 		dx11.SetShader(shaderInput);
 		dx11.DrawVertex(6);
 	}
 	waveSourceQueue.clear();
+
+	dx11.SetBlendState(BlendStateType_None);
 
 	// 2. 履歴シフト: PrevPrev <- Prev
 	dx11.SetRenderTarget(textureWavePrevPrev);
@@ -124,6 +132,7 @@ void Sea::Draw()
 	dx11.SetSurface(surface);
 	dx11.SetTexture(textureWaveOut, 0);
 	dx11.SetTexture(textureNormal, 1);
+	dx11.SetTexture(Get< ReflectionRenderManager>().GetTexture(), 2);
 	dx11.SetShader(shaderMain);
 	dx11.Draw();
 }

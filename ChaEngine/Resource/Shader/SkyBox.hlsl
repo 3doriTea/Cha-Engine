@@ -1,6 +1,7 @@
 #include "Vertex/SkyVertex.hlsli"
 #include "Material/SkyMaterial.hlsli"
 #include "Camera.hlsli"
+#include "Material/ReflMaterial.hlsli"
 
 // 宇宙のテクスチャ
 TextureCube g_SpaceTexture : register(t0);
@@ -19,10 +20,19 @@ struct VSOutput
 VSOutput VS(SkyVertex input)
 {
 	VSOutput output;
-	output.texCoord = input.pos.xyz;
+
+	float3 dir = input.pos.xyz;
+
+	// 反射パス中のみキューブマップ参照の Y を反転したい場合
+	if (ReflMaterial_IsRender_Level.x> 0.5f)
+	{
+		dir.y = -dir.y;
+	}
+
+	output.texCoord = dir;
 
 	// 平行移動成分を消したView行列とプロジェクション行列と回転が入っているSkyMaterial_Transform
-	float4 pos = mul(input.pos, SkyMaterial_Transform);
+	float4 pos = mul(float4(input.pos.xyz, 1.0f), SkyMaterial_Transform);
 
 	pos.z = pos.w; // 一番奥になる
 	output.pos = pos.xyzw;
