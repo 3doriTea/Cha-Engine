@@ -48,10 +48,12 @@ namespace cha
 		TextureWritableLoadConfig(
 			const Vec2Int _size,
 			const D3D11_SAMPLER_DESC _samplerDesc = DEFAULT_SAMPER_DESC_WRITABLE,
-			const TextureWritableType _type = TextureWritableType_Standard) :
+			const TextureWritableType _type = TextureWritableType_Standard,
+			const DXGI_FORMAT _format = DXGI_FORMAT_R8G8B8A8_UNORM) :
 			textureSize{ _size },
 			samplerDesc{ _samplerDesc },
-			type{ _type }
+			type{ _type },
+			format{ _format }
 		{
 		}
 
@@ -63,6 +65,7 @@ namespace cha
 		D3D11_SAMPLER_DESC samplerDesc{ DEFAULT_SAMPER_DESC_WRITABLE };
 		Vec2 textureSize{};                    ///< テクスチャのサイズ
 		TextureWritableType type{};    ///< テクスチャのタイプ
+		DXGI_FORMAT format{};
 	};
 
 	/// @brief テクスチャリソースを格納するやつ

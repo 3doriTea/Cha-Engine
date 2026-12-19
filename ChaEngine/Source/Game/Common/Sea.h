@@ -24,17 +24,17 @@ struct SeaData
 	//Resource<Texture> texture{ "Texture/Water/.png", true };
 	Resource<Texture> textureNormal{ "Texture/Water/water_normal.png", true };
 
-	Resource<TextureWritable> textureWaveInput   { TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 } } };     ///< 入力
-	Resource<TextureWritable> textureWavePrev    { TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 } } };      ///< 1つ前
-	Resource<TextureWritable> textureWavePrevPrev{ TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 } } };  ///< 2つ前
-	Resource<TextureWritable> textureWaveOut     { TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 } } };       ///< 出力
+	Resource<TextureWritable> textureWaveInput   { TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 }, DEFAULT_SAMPER_DESC_WRITABLE, TextureWritableType_Standard, DXGI_FORMAT_R16G16B16A16_FLOAT} };     ///< 入力
+	Resource<TextureWritable> textureWavePrev    { TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 }, DEFAULT_SAMPER_DESC_WRITABLE, TextureWritableType_Standard, DXGI_FORMAT_R16G16B16A16_FLOAT } };      ///< 1つ前
+	Resource<TextureWritable> textureWavePrevPrev{ TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 }, DEFAULT_SAMPER_DESC_WRITABLE, TextureWritableType_Standard, DXGI_FORMAT_R16G16B16A16_FLOAT } };  ///< 2つ前
+	Resource<TextureWritable> textureWaveOut     { TextureWritableLoadConfig{ Vec2Int{ 1024, 1024 }, DEFAULT_SAMPER_DESC_WRITABLE, TextureWritableType_Standard, DXGI_FORMAT_R16G16B16A16_FLOAT } };       ///< 出力
 
 	Resource<Material> materialSource{};  ///< 波源マテリアル
 	Resource<Material> materialCamera{};  ///< 波カメラマテリアル
 	Resource<Surface> surface{};  ///< 面
 
 	uint32_t resolution{ 1024 };
-	Vec3 planeScale{ 1000, 10, 1000 };
+	Vec3 planeScale{ 100, 10, 100 };
 
 	SurfacePlane surfacePlane{ surface };  ///< 面
 

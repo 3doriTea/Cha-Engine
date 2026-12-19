@@ -1,4 +1,4 @@
-// SeaWave.hlsl の出力（0.5 中心の UNORM 波高テクスチャ・WRAP 前提）
+// SeaWave.hlsl の出力（FLOAT 符号付き波高テクスチャ・WRAP 前提）
 Texture2D g_Texture : register(t0);
 SamplerState g_Sampler : register(s0);
 
@@ -61,15 +61,16 @@ float4 ShadeSeaSurface(float3 worldPos, float3 N, float4 clipPos)
 float2 ComputeWaveUV(float2 worldXZ)
 {
     const float2 simOrigin = float2(0.0f, 0.0f);
-    const float2 simSize = float2(1000.0f, 1000.0f);
-    return (worldXZ - simOrigin) / simSize;
+    const float2 worldSize = max(
+        SeaMaterial_MeshWorldSizeX_MeshWorldSizeY_MeshWorldSizeZ_MeshResolution.xz,
+        float2(1.0f, 1.0f));
+    return (worldXZ - simOrigin) / worldSize;
 }
 
-// 頂点変位用の符号付き波高（-1..1）
+// 頂点変位用の符号付き波高（FLOAT 値をそのまま取得）
 float SampleWaveHeightLevel0(float2 waveUv)
 {
-    float h01 = g_Texture.SampleLevel(g_Sampler, waveUv, 0).r;
-    return h01 * 2.0f - 1.0f;
+    return g_Texture.SampleLevel(g_Sampler, waveUv, 0).r;
 }
 
 // Reoriented Normal Mapping (RNM) で法線同士を合成
@@ -95,14 +96,14 @@ float3 SampleWorldScrollNormal(float2 worldXZ, float time, float invScale, float
 // 波高テクスチャの中央差分 + スクロール法線から最終法線 N を復元
 float3 ComputeSeaNormal(float3 worldPos, float2 waveUv, float waveH, float time, float distFade)
 {
-    const float2 texSize = float2(2048.0f, 2048.0f);
+    const float2 texSize = max(SeaMaterial_SimSizeX_SimSizeY.xy, float2(1.0f, 1.0f));
     const float2 stride = 1.0f / texSize;
     const float gradGain = 10.0f * distFade;
 
-    float hL = g_Texture.Sample(g_Sampler, waveUv + float2(-stride.x, 0.0f)).r * 2.0f - 1.0f;
-    float hR = g_Texture.Sample(g_Sampler, waveUv + float2(stride.x, 0.0f)).r * 2.0f - 1.0f;
-    float hD = g_Texture.Sample(g_Sampler, waveUv + float2(0.0f, -stride.y)).r * 2.0f - 1.0f;
-    float hU = g_Texture.Sample(g_Sampler, waveUv + float2(0.0f, stride.y)).r * 2.0f - 1.0f;
+    float hL = g_Texture.Sample(g_Sampler, waveUv + float2(-stride.x, 0.0f)).r;
+    float hR = g_Texture.Sample(g_Sampler, waveUv + float2(stride.x, 0.0f)).r;
+    float hD = g_Texture.Sample(g_Sampler, waveUv + float2(0.0f, -stride.y)).r;
+    float hU = g_Texture.Sample(g_Sampler, waveUv + float2(0.0f, stride.y)).r;
 
     float3 waveNormal = normalize(float3((hL - hR) * gradGain, 1.0f, (hD - hU) * gradGain));
 

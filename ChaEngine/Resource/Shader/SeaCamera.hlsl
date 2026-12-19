@@ -5,6 +5,7 @@
 #include "ModelTransform.hlsli"
 #include "Vertex/ModelVertex.hlsli"
 #include "Material/TimeMaterial.hlsli"
+#include "Material/SeaMaterial.hlsli"
 #include "Material/SeaCameraMaterial.hlsli"
 #include "SeaRender.hlsli"
 
@@ -59,12 +60,14 @@ VSOutput VS(ModelVertex input)
 {
 	VSOutput output;
 
-	float maxDist = max(SeaCamera_SeaLevel_MaxDistance_PadX_PadY.y, 100.0f);
+	const float seaLevel = SeaCamera_SeaLevel_MaxDistance_PadX_PadY.x;
+	const float maxDist = max(SeaCamera_SeaLevel_MaxDistance_PadX_PadY.y, 100.0f);
+
 	bool hitHorizon = false;
-
 	const float overscan = 2.18f;
-	float3 baseWorld = ProjectGridToSeaPlane(input.uv, SeaCamera_SeaLevel_MaxDistance_PadX_PadY.x, maxDist, overscan, hitHorizon);
+	float3 baseWorld = ProjectGridToSeaPlane(input.uv, seaLevel, maxDist, overscan, hitHorizon);
 
+	// SeaRender.hlsli の ComputeWaveUV（MeshWorldSize.xz 基準）に統一
 	float2 waveUv = ComputeWaveUV(baseWorld.xz);
 	float waveH = SampleWaveHeightLevel0(waveUv);
 

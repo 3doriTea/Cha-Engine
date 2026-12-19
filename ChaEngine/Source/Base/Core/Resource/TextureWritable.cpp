@@ -53,7 +53,7 @@ bool cha::TextureWritableRegistry::TryLoad(TextureWritableLoadConfig&& _config, 
 			texDesc.Height = static_cast<UINT>(_config.textureSize.y);
 			texDesc.MipLevels = 1;
 			texDesc.ArraySize = 1;
-			texDesc.Format = DXGI_FORMAT_R8G8B8A8_UNORM;
+			texDesc.Format = _config.format;
 			texDesc.SampleDesc.Count = 1;
 			texDesc.Usage = D3D11_USAGE_DEFAULT;
 			texDesc.BindFlags = D3D11_BIND_RENDER_TARGET | D3D11_BIND_SHADER_RESOURCE;

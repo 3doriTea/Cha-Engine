@@ -37,5 +37,15 @@ VSOutput VS(uint vertexID : SV_VertexID)
 
 float4 PS(VSOutput input) : SV_Target0
 {
-	return g_Texture.Sample(g_Sampler, input.uv);
+	uint width = 0;
+	uint height = 0;
+	g_Texture.GetDimensions(width, height);
+
+	// SV_Position 基準の整数座標で 1:1 コピー（補間・半画素ズレを防止）
+	int3 coords = int3(
+		clamp(int(input.pos.x), 0, max(int(width) - 1, 0)),
+		clamp(int(input.pos.y), 0, max(int(height) - 1, 0)),
+		0);
+
+	return g_Texture.Load(coords);
 }

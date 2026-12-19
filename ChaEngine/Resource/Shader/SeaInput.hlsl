@@ -38,31 +38,32 @@ VSOutput VS(uint vertexID : SV_VertexID)
 
 float4 PS(VSOutput input) : SV_Target0
 {
-	// シミュレーション空間サイズ（0除算防止）
-	const float2 seaSize = max(SeaMaterial_SimSizeX_SimSizeY.xy, float2(1e-4f, 1e-4f));
+	// ワールド単位の海面サイズ（0除算防止）
+	const float2 worldSize = max(
+		SeaMaterial_MeshWorldSizeX_MeshWorldSizeY_MeshWorldSizeZ_MeshResolution.xz,
+		float2(1.0f, 1.0f));
 
-	// 海面基準高さ（別定数で管理している場合はそちらへ差し替え）
-	const float seaY = 0.0f;
+	// RT の uv (0..1) を [0, worldSize) のワールド XZ へ対応付け
+	float2 pixelXZ = frac(input.uv) * worldSize;
+	float2 sourceXZ = SeaMaterial_PosX_PosY_PosZ.xz;
 
-	// ComputeWaveUV と同じ基準（origin = (0, 0) 前提）に折り返す
-	float2 p = frac(input.uv) * seaSize;
-	float2 s = frac(SeaMaterial_PosX_PosY_PosZ.xz / seaSize) * seaSize;
+	// 周期境界（トーラス）上の最短符号付き差分
+	float2 deltaXZ = pixelXZ - sourceXZ;
+	deltaXZ -= worldSize * round(deltaXZ / worldSize);
 
-	// XZ は周期折り返しを考慮した最短距離、Y は海面との高低差を保持
-	float2 deltaXZ = abs(p - s);
-	deltaXZ = min(deltaXZ, seaSize - deltaXZ);
-	float deltaY = seaY - SeaMaterial_PosX_PosY_PosZ.y;
+	// 海面基準高さとの差（Y を波源高さとして渡している前提。海面高さ定数があればそちらへ差し替え）
+	const float seaLevelY = 0.0f;
+	float deltaY = seaLevelY - SeaMaterial_PosX_PosY_PosZ.y;
 
 	float dist3D = length(float3(deltaXZ.x, deltaY, deltaXZ.y));
 
 	float velocity = SeaMaterial_Velocity_Radius.x;
 	float radius = max(SeaMaterial_Velocity_Radius.y, 0.001f);
 
-	// 3D 距離ベースで減衰（波源が水面から離れるほど弱まる）
+	// 境界（dist3D == radius）で 0 に収束する減衰
 	float falloff = saturate(1.0f - (dist3D / radius));
 	float signedAmp = falloff * falloff * velocity;
 
-	// UNORM RT で上書き描画する場合（加算ブレンド時は signedAmp を直接出力する構成に合わせる）
-	float packed = saturate(signedAmp * 0.5f + 0.5f);
-	return float4(packed, packed, packed, 1.0f);
+	// 加算ブレンド（BlendStateType_Additive）前提：0 中心の符号付き値をそのまま加算
+	return float4(signedAmp, signedAmp, signedAmp, 1.0f);
 }

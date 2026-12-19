@@ -5,6 +5,7 @@
 #include "ModelTransform.hlsli"
 #include "Vertex/ModelVertex.hlsli"
 #include "Material/TimeMaterial.hlsli"
+#include "Material/SeaMaterial.hlsli"
 #include "SeaRender.hlsli"
 
 struct VSOutput
@@ -23,9 +24,12 @@ VSOutput VS(ModelVertex input)
 	VSOutput output;
 
 	float4 worldPos = input.pos;
+
+	// SeaRender.hlsli の ComputeWaveUV（MeshWorldSize.xz 基準）に統一
 	float2 waveUv = ComputeWaveUV(worldPos.xz);
 	float waveH = SampleWaveHeightLevel0(waveUv);
 
+	// メッシュスケール用 Y と波高スケールは別管理にしておく
 	const float waveHeightScale = 3.0f;
 	worldPos.y += waveH * waveHeightScale;
 
