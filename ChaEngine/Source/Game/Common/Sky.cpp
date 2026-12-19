@@ -2,6 +2,7 @@
 #include "Sky.h"
 #include "Sky/SkyMaterial.h"
 #include "../System/CameraSystem.h"
+#include <Base/Manager/ReflectionRenderManager.h>
 
 void Sky::Start()
 {
@@ -125,6 +126,12 @@ void Sky::Update()
 
 void Sky::Draw()
 {
+	if (Get<ReflectionRenderManager>().IsReflectionRenderering())
+	{
+		auto& dx11 = Get < Dx11Manager>();
+		int a = 10;
+	}
+
 	CameraSystem& cameraSystem = Get<CameraSystem>();
 
 	// スカイボックス用のビュー行列
@@ -148,6 +155,7 @@ void Sky::Draw()
 	Get<Dx11Manager>().SetSurface(skyBoxSurface);
 
 	Get<Dx11Manager>().Draw(INDEX_COUNT);
+	Get<Dx11Manager>().ClearResources();
 
 	Get<Dx11Manager>().ChangeDepthState(DepthStateType_Standard);
 }

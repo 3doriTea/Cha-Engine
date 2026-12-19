@@ -19,6 +19,7 @@
 
 #include <Base/Manager/IssueManager.h>
 #include <Base/Manager/SceneManager.h>
+#include <Base/Manager/ReflectionRenderManager.h>
 #include <Game/System/IMESystem.h>
 #include <Game/System/ClipboardSystem.h>
 #include <Game/System/PadInputSystem.h>

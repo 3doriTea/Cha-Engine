@@ -3,6 +3,7 @@
 #include <Base/Manager/ScreenSize.h>
 #include <Base/Manager/Dx11Manager.h>
 #include "CameraSystem/CameraMaterialProperty.h"
+#include <Base/Manager/ReflectionRenderManager.h>
 
 void CameraSystem::Start()
 {
@@ -46,4 +47,12 @@ void CameraSystem::Update()
 	(*pCameraMaterialProperty)->position = transform.position;
 
 	Get<Dx11Manager>().SetMaterial(cameraMaterial);
+
+	// 反射の描画用に更新
+	Get< ReflectionRenderManager>().UpdateCamera(
+		transform.position,
+		viewMatrix,
+		fieldOfViewRad,
+		nearClipDistance,
+		farClipDistance);
 }

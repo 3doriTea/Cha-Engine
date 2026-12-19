@@ -2,6 +2,7 @@
 #include "Sea.h"
 #include "Sea/SeaMaterial.h"
 #include "Sea/SeaCameraMaterial.h"
+#include <Base/Manager/ReflectionRenderManager.h>
 
 void Sea::Start()
 {
@@ -29,6 +30,7 @@ void Sea::Start()
 		material.TryLoad(std::move(pMaterialProperty));
 		this->materialCamera = Resource<ResourceType::Material>{ std::move(material) };
 	}
+	
 }
 
 void Sea::Update()
@@ -38,13 +40,35 @@ void Sea::Update()
 		AddWaveSource({ .position = { 50.0f, 0.0f, 50.0f }, .radius = 15.0f, .velocity = 1.0f });
 	}
 
-	Vec3 cameraPos = Get<CameraSystem>().Data().transform.position;
-	AddWaveSource({ .position = cameraPos, .radius = 15.0f, .velocity = -1.0f });
+	CameraSystemData& cameraSystemData = Get<CameraSystem>().Data();
+	Vec3 cameraPos = cameraSystemData.transform.position;
+	Quaternion cameraQua = cameraSystemData.transform.rotation;
+	
+	// カメラの真下をへこませる
+	AddWaveSource({ .position = cameraPos, .radius = 15.0f, .velocity = 1.0f });
 }
 
 void Sea::Draw()
 {
+	if (Get<ReflectionRenderManager>().IsReflectionRenderering())
+	{
+		return;  // 反射描画中は無視する
+	}
 	Dx11Manager& dx11 = Get<Dx11Manager>();
+	
+	
+	// 反射パスが終わったあと（かつ次フレームの RT へ戻す前なら SRV を外してから）
+	if (ID3D11ShaderResourceView* reflSrv = Get< ReflectionRenderManager>().GetTexture().Get().pSRV.Get())
+	{
+		ImGui::Begin("Sea Reflection Debug");
+		ImGui::Text("Refl RT");
+		ImGui::Image(
+			reinterpret_cast<ImTextureID>(reinterpret_cast<uintptr_t>(reflSrv)),
+			ImVec2(256.0f, 256.0f) // アスペクト比に合わせて調整
+		);
+		ImGui::End();
+	}
+
 
 	{  // 海カメラマテリアル送信
 		auto* pMat = static_cast<SeaCameraMaterialProperty*>(materialCamera.Get().pProperty.get());
@@ -54,7 +78,7 @@ void Sea::Draw()
 		Mat4x4 invViewProjMatrix = DirectX::XMMatrixInverse(nullptr, viewProjMatrix);
 
 		pMat->Get().SeaCamera_InvViewProjection = invViewProjMatrix;
-		pMat->Get().SeaCamera_SeaLevel_MaxDistance_PadX_PadY = { 0.0f, 1500.0f, 0.0f, 0.0f };
+		pMat->Get().SeaCamera_SeaLevel_MaxDistance_PadX_PadY = { height, 1500.0f, 0.0f, 0.0f };
 		dx11.SetMaterial(materialCamera);
 	}
 
@@ -103,55 +127,3 @@ void Sea::Draw()
 	dx11.SetShader(shaderMain);
 	dx11.Draw();
 }
-
-//
-//void Sea::Draw()
-//{
-//#if 1
-//	Dx11Manager& dx11 = Get<Dx11Manager>();
-//	dx11.SetSurface(surface);
-//
-//	// 1. 履歴シフト（RTV/SRVの競合を避けるため、必要に応じてResetRenderTargetsを挟む）
-//	dx11.ResetRenderTargets();
-//	dx11.SetTexture(textureWavePrev, 0);
-//	dx11.SetRenderTarget(textureWavePrevPrev);
-//	dx11.SetShader(shaderCopy);
-//	dx11.Draw();
-//
-//	dx11.ResetRenderTargets();
-//	dx11.SetTexture(textureWaveOut, 0);
-//	dx11.SetRenderTarget(textureWavePrev);
-//	dx11.SetShader(shaderCopy);
-//	dx11.Draw();
-//
-//	// 2. 今フレームの波源を textureWaveInput へ描画（クリア → 加算合成推奨）
-//	dx11.ResetRenderTargets();
-//	dx11.SetRenderTarget(textureWaveInput);
-//	dx11.SetShader(shaderInput);
-//
-//	auto* pMat = static_cast<SeaMaterialProperty*>(materialSource.Get().pProperty.get());
-//	for (const auto& [position, radius, velocity] : waveSourceQueue)
-//	{
-//		pMat->Get().PosX_PosY_PosZ = { position.x, position.y, position.z };
-//		pMat->Get().Velocity_Radius = { velocity, radius, 0.0f, 0.0f };
-//		dx11.SetMaterial(materialSource);
-//		dx11.Draw();
-//	}
-//	waveSourceQueue.clear();
-//
-//	// 3. 波動演算 → textureWaveOut
-//	dx11.ResetRenderTargets();
-//	dx11.SetTexture(textureWaveInput, 2);
-//	dx11.SetTexture(textureWavePrev, 3);
-//	dx11.SetTexture(textureWavePrevPrev, 4);
-//	dx11.SetRenderTarget(textureWaveOut);
-//	dx11.SetShader(shaderWave);
-//	dx11.Draw();
-//
-//	// 4. 海面描画（t0 に textureWaveOut をバインド）
-//	dx11.ResetRenderTargets();
-//	dx11.SetTexture(textureWaveOut, 0);
-//	dx11.SetShader(shaderMain);
-//	dx11.Draw();
-//#endif
-//}

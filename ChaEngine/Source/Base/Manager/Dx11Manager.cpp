@@ -12,6 +12,8 @@
 
 #include "../../Game/System/CameraSystem/CameraMaterialProperty.h"
 
+#include "ReflectionRenderManager.h"
+
 // simple transparent queue
 static std::vector<std::function<void()>> g_transparentQueue;
 
@@ -301,11 +303,44 @@ void cha::Dx11Manager::SetRenderTarget(const Resource<ResourceType::TextureWrita
 	pContext_->OMSetRenderTargets(1, _resource.Get().pRTV.GetAddressOf(), nullptr);
 }
 
+void cha::Dx11Manager::SetRenderTarget(const Resource<ResourceType::TextureWritable>& _resource, const Resource<ResourceType::TextureWritable>& _depthBufferResource)
+{
+	ID3D11ShaderResourceView* nullSRVs[5] = { nullptr, nullptr, nullptr, nullptr, nullptr };
+	pContext_->PSSetShaderResources(0, 5, nullSRVs);
+	pContext_->VSSetShaderResources(0, 5, nullSRVs);
+
+	ResetViewport(_resource.Get().imageSize);
+	pContext_->OMSetRenderTargets(
+		1,
+		_resource.Get().pRTV.GetAddressOf(),
+		_depthBufferResource.Get().pDSV.Get());
+}
+
 void cha::Dx11Manager::ClearRenderTarget(
 	const Resource<ResourceType::TextureWritable>& _resource,
 	const Color& _color)
 {
 	pContext_->ClearRenderTargetView(_resource.Get().pRTV.Get(), _color.f);
+}
+
+void cha::Dx11Manager::ClearRenderTarget(const Resource<ResourceType::TextureWritable>& _resource, const Color& _color, const Resource<ResourceType::TextureWritable>& _depthBufferResource)
+{
+	pContext_->ClearRenderTargetView(_resource.Get().pRTV.Get(), _color.f);
+	if (_depthBufferResource.Get().pDSV)
+	{
+		pContext_->ClearDepthStencilView(
+			_depthBufferResource.Get().pDSV.Get(),
+			D3D11_CLEAR_DEPTH | D3D11_CLEAR_STENCIL,
+			1.0f,
+			0);
+	}
+}
+
+void cha::Dx11Manager::ClearResources()
+{
+	ID3D11ShaderResourceView* nullSRVs[5] = { nullptr, nullptr, nullptr, nullptr, nullptr };
+	pContext_->PSSetShaderResources(0, 5, nullSRVs);
+	pContext_->VSSetShaderResources(0, 5, nullSRVs);
 }
 
 void cha::Dx11Manager::SetTexture(const Resource<ResourceType::Texture>& _resource, const UINT _slot)
@@ -692,10 +727,14 @@ bool cha::Dx11Manager::GenerateShadowMap(const UINT _shadowMapWidth, const UINT 
 }
 
 
-void cha::Dx11Manager::ChangeDepthState(const DepthStateType _depthStateType)
+void cha::Dx11Manager::ChangeDepthState(const DepthStateType _depthStateType, const bool _isResetRenderTarget)
 {
 	currentDepthStateType_ = _depthStateType;
-	ResetRenderTargets();
+
+	if (_isResetRenderTarget)
+	{
+		ResetRenderTargets();
+	}
 
 	if (depthState_[currentDepthStateType_].pDepthStencilState_)
 	{

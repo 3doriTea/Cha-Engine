@@ -4,6 +4,7 @@
 #include <Game/Common/Sea.h>
 #include <Game/Common/DebugCamera.h>
 #include <Game/Common/Sky.h>
+#include <Game/Common/DebugPoint.h>
 
 void SeaScene::Start()
 {
@@ -11,6 +12,7 @@ void SeaScene::Start()
 	Instantiate<Sky>();
 
 	Instantiate<DebugCamera>();
+	Instantiate<DebugPoint>(Vec3{ 0, 30, 0 });
 
 	objSea = Instantiate<Sea>();
 }

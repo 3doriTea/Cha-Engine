@@ -24,6 +24,7 @@ namespace cha
 		ComPtr<ID3D11ShaderResourceView> pSRV{};     ///< シェーダリソースビュー
 		ComPtr<ID3D11RenderTargetView> pRTV{};       ///< レンダーターゲットビュー
 		ComPtr<ID3D11Texture2D> pTexture{};          ///< テクスチャ本体
+		ComPtr<ID3D11DepthStencilView> pDSV{};       ///< 深度ステンシルビュー
 		Vec2 imageSize{};
 		D3D11_SAMPLER_DESC samplerDesc{};
 		inline HashValue GetHash() const
@@ -32,14 +33,25 @@ namespace cha
 		}
 	};
 
+	/// @brief テクスチャの種類
+	using TextureWritableType = uint32_t;
+	/// @brief テクスチャの種類
+	enum TextureWritableType_ : TextureWritableType
+	{
+		TextureWritableType_Standard,        ///< ただのテクスチャ
+		TextureWritableType_DepthBuffer,     ///< 深度バッファ
+	};
+
 	/// @brief テクスチャの読み込み設定
 	struct TextureWritableLoadConfig
 	{
 		TextureWritableLoadConfig(
 			const Vec2Int _size,
-			const D3D11_SAMPLER_DESC _samplerDesc = DEFAULT_SAMPER_DESC_WRITABLE) :
+			const D3D11_SAMPLER_DESC _samplerDesc = DEFAULT_SAMPER_DESC_WRITABLE,
+			const TextureWritableType _type = TextureWritableType_Standard) :
 			textureSize{ _size },
-			samplerDesc{ _samplerDesc }
+			samplerDesc{ _samplerDesc },
+			type{ _type }
 		{
 		}
 
@@ -50,6 +62,7 @@ namespace cha
 
 		D3D11_SAMPLER_DESC samplerDesc{ DEFAULT_SAMPER_DESC_WRITABLE };
 		Vec2 textureSize{};                    ///< テクスチャのサイズ
+		TextureWritableType type{};    ///< テクスチャのタイプ
 	};
 
 	/// @brief テクスチャリソースを格納するやつ

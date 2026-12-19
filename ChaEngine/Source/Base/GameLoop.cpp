@@ -14,6 +14,7 @@
 #include "Manager/IssueManager.h"
 #include "Manager/ImGuiManager.h"
 #include "Manager/LightManager.h"
+#include "Manager/ReflectionRenderManager.h"
 #include "Manager/FogManager.h"
 #include "Manager/RawMouseInputManager.h"
 #include "Manager/UIManager.h"
@@ -114,6 +115,7 @@ void cha::GameLoop::Run(
 
 	LightManager& lightManager = ManagerRegistry::Add<LightManager>(dx11Manager);
 	FogManager& fogManager = ManagerRegistry::Add<FogManager>(dx11Manager);
+	ReflectionRenderManager& reflectionRenderManager = ManagerRegistry::Add<ReflectionRenderManager>(dx11Manager);
 
 	UIManager& uiManager = ManagerRegistry::Add<UIManager>();
 
@@ -256,6 +258,10 @@ void cha::GameLoop::Run(
 		callableSceneManager.Draw(false);
 
 		dx11Manager.UnbindShadowMap();
+
+		reflectionRenderManager.BeginRender();
+		callableSceneManager.Draw(false);
+		reflectionRenderManager.EndRender();
 
 #pragma endregion
 

@@ -57,11 +57,19 @@ namespace cha
 		/// @brief 描画先を設定する
 		/// @param _resource 書き込みリソース
 		void SetRenderTarget(const Resource<ResourceType::TextureWritable>& _resource);
+		/// @brief 描画先を設定する
+		/// @param _resource 書き込みリソース
+		/// @param _depthBufferResource 深度バッファリソース
+		void SetRenderTarget(const Resource<ResourceType::TextureWritable>& _resource, const Resource<ResourceType::TextureWritable>& _depthBufferResource);
 		
 		/// @brief レンダーターゲットをきれいにする
 		/// @param _resource 書き込み可能なテクスチャリソース
 		/// @param _color きれいにする色
 		void ClearRenderTarget(const Resource<ResourceType::TextureWritable>& _resource, const Color& _color);
+		void ClearRenderTarget(const Resource<ResourceType::TextureWritable>& _resource, const Color& _color, const Resource<ResourceType::TextureWritable>& _depthBufferResource);
+
+		/// @brief セットされているリソースを外す
+		void ClearResources();
 
 		/// @brief テクスチャをセットする
 		/// @param _resource テクスチャリソース
@@ -138,7 +146,7 @@ namespace cha
 
 		/// @brief 深度バッファステートをセットする
 		/// @param _depthStateType 深度バッファステート
-		void ChangeDepthState(const DepthStateType _depthStateType);
+		void ChangeDepthState(const DepthStateType _depthStateType, const bool _isResetRenderTarget = false);
 
 		// TODO: debug用
 #ifdef _DEBUG

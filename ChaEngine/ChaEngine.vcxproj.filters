@@ -1224,6 +1224,12 @@
     <ClInclude Include="Source\Game\Common\Sea\SeaCameraMaterial.h">
       <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
+    <ClInclude Include="Source\Base\Manager\ReflectionRenderManager\ReflMaterial.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Base\Manager\ReflectionRenderManager.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <FxCompile Include="Resource\Shader\Sea.hlsl" />
@@ -1684,6 +1690,9 @@
     <ClCompile Include="Source\Game\Common\DebugPoint.cpp">
       <Filter>未分類のSourceファイル</Filter>
     </ClCompile>
+    <ClCompile Include="Source\Base\Manager\ReflectionRenderManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="Resource\Resource.rc">
@@ -1842,5 +1851,6 @@
     <None Include="Resource\Shader\UITransform.hlsli" />
     <None Include="Resource\Shader\Material\SeaCameraMaterial.hlsli" />
     <None Include="Resource\Shader\SeaRender.hlsli" />
+    <None Include="Resource\Shader\Material\ReflMaterial.hlsli" />
   </ItemGroup>
 </Project>

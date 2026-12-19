@@ -6,7 +6,7 @@
 void DebugCamera::Start()
 {
 	// 地形上に表示するデバッグポイントを生成
-	objDebugPoint = GetScene().Instantiate<DebugPoint>();
+	//objDebugPoint = GetScene().Instantiate<DebugPoint>();
 
 	// カメラシステムのデータを参照
 	CameraSystemData& camera = Get<CameraSystem>().Data();

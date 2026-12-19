@@ -625,6 +625,7 @@
     <None Include="Resource\Shader\Material\ModelMaterial.hlsli" />
     <None Include="Resource\Shader\Material\SeaCameraMaterial.hlsli" />
     <None Include="Resource\Shader\Material\SeaMaterial.hlsli" />
+    <None Include="Resource\Shader\Material\ReflMaterial.hlsli" />
     <None Include="Resource\Shader\Material\ShadowMapMaterial.hlsli" />
     <None Include="Resource\Shader\Material\SkyMaterial.hlsli" />
     <None Include="Resource\Shader\Material\SpriteRendererMaterial.hlsli" />
@@ -778,6 +779,7 @@
     <ClInclude Include="Source\Base\Manager\LightManager\LightMaterial.h" />
     <ClInclude Include="Source\Base\Manager\RawMouseInputManager.h" />
     <ClInclude Include="Source\Base\Manager\RawMouseInput\MouseCode.h" />
+    <ClInclude Include="Source\Base\Manager\ReflectionRenderManager.h" />
     <ClInclude Include="Source\Base\Manager\SceneManager.h" />
     <ClInclude Include="Source\Base\Manager\ScreenSize.h" />
     <ClInclude Include="Source\Base\Manager\UIManager.h" />
@@ -802,6 +804,7 @@
     <ClInclude Include="Source\Game\Common\Sea.h" />
     <ClInclude Include="Source\Game\Common\Sea\SeaCameraMaterial.h" />
     <ClInclude Include="Source\Game\Common\Sea\SeaMaterial.h" />
+    <ClInclude Include="Source\Base\Manager\ReflectionRenderManager\ReflMaterial.h" />
     <ClInclude Include="Source\Game\Common\Sky.h" />
     <ClInclude Include="Source\Game\Common\Sky\SkyMaterial.h" />
     <ClInclude Include="Source\Game\Common\Stage\BlockType.h" />
@@ -1198,6 +1201,7 @@
     <ClCompile Include="Source\Base\Manager\ImGuiManager.cpp" />
     <ClCompile Include="Source\Base\Manager\LightManager.cpp" />
     <ClCompile Include="Source\Base\Manager\RawMouseInputManager.cpp" />
+    <ClCompile Include="Source\Base\Manager\ReflectionRenderManager.cpp" />
     <ClCompile Include="Source\Base\Manager\SceneManager.cpp" />
     <ClCompile Include="Source\Base\Manager\UIManager.cpp" />
     <ClCompile Include="Source\Base\Manager\WinMessageManager.cpp" />
