@@ -1,3 +1,5 @@
+#include "Material/LightMaterial.hlsli"
+
 // SeaWave.hlsl の出力（FLOAT 符号付き波高テクスチャ・WRAP 前提）
 Texture2D g_Texture : register(t0);
 SamplerState g_Sampler : register(s0);
@@ -27,7 +29,7 @@ float2 ComputeReflectionUV(float4 clipPos, float3 N, float distortStrength)
 // 共通海面ライティング（#30AFFF + Blinn-Phong + 反射合成 + フォグ + 簡易トーンマップ）
 float4 ShadeSeaSurface(float3 worldPos, float3 N, float4 clipPos)
 {
-    const float3 lightDir = normalize(float3(0.25f, -1.0f, 0.15f));
+    const float3 lightDir = normalize(LightMaterial_Direction);
     const float3 L = -lightDir;
 
     float3 toCam = Camera_Position.xyz - worldPos;

@@ -47,6 +47,7 @@ bool cha::LightManager::Update()
 	Mat4x4 proj = DirectX::XMMatrixOrthographicLH(halfRange, halfRange, nearClipDistance, farClipDistance);
 
 	pProp->Get().worldViewProjection = view * proj;
+	pProp->Get().LightMaterial_Direction = dir;
 
 	return true;
 }
