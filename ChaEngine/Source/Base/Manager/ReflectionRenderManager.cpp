@@ -23,6 +23,11 @@ bool cha::ReflectionRenderManager::BeginRender()
 {
 	using namespace DirectX;
 
+	if ((cameraNearClipDistance - cameraFarClipDistance) * (cameraNearClipDistance - cameraFarClipDistance) <= FLT_EPSILON)
+	{
+		return false;
+	}
+
 	dx11Manager_.ClearResources();
 
 	auto& depthRes = textureReflDepth.Get();

@@ -17,6 +17,11 @@ void SurfacePlane::SetHeight(const Vec2Int _index, const float _height)
 	heightMap_[safeIndex.y][safeIndex.x] = _height * (UINT16_MAX / scale_.y);
 }
 
+void SurfacePlane::SetHeight(const float _height)
+{
+	offsetHeight = _height;
+}
+
 float SurfacePlane::GetHeight(const Vec2Int _position)
 {
     return 0.0f;
@@ -57,6 +62,8 @@ void SurfacePlane::Regenerate()
 
 				// TODO: パーリンノイズで高さを取得
 				position.y = heightMap_[z][x] * (scale_.y / UINT16_MAX);
+
+				position.y -= offsetHeight;
 
 				// 座標系の座標分ずらす
 				//position += transform.WorldPosition();

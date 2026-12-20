@@ -15,6 +15,9 @@ public:
 	/// @param _height 高さ
 	void SetHeight(const Vec2Int _position, const float _height);
 
+	/// @brief 高さを設定する
+	void SetHeight(const float _height);
+
 	/// @brief 高さを取得する
 	/// @param _position 座標
 	/// @return 高さ
@@ -33,6 +36,7 @@ public:
 
 private:
 	Vec3 scale_{ 1, 1, 1 };       ///< 面のワールド座標での大きさ
+	float offsetHeight{};         ///< オフセット
 	uint32_t resolution_{ 32 };   ///< 面1辺の頂点数
 	HeightMap heightMap_{};       ///< 高さマップ
 	Resource<Surface>& surface_;  ///< 面

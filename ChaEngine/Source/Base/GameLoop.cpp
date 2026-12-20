@@ -259,9 +259,11 @@ void cha::GameLoop::Run(
 
 		dx11Manager.UnbindShadowMap();
 
-		reflectionRenderManager.BeginRender();
-		callableSceneManager.Draw(false);
-		reflectionRenderManager.EndRender();
+		if (reflectionRenderManager.BeginRender())
+		{
+			callableSceneManager.Draw(false);
+			reflectionRenderManager.EndRender();
+		}
 
 #pragma endregion
 

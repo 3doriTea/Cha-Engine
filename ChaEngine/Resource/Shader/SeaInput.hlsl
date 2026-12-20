@@ -1,6 +1,7 @@
 #include "Camera.hlsli"
 #include "Material/SeaMaterial.hlsli"
 #include "Vertex/ModelVertex.hlsli"
+#include "Material/SeaCameraMaterial.hlsli"
 
 struct VSOutput
 {
@@ -52,7 +53,7 @@ float4 PS(VSOutput input) : SV_Target0
 	deltaXZ -= worldSize * round(deltaXZ / worldSize);
 
 	// 海面基準高さとの差（Y を波源高さとして渡している前提。海面高さ定数があればそちらへ差し替え）
-	const float seaLevelY = 0.0f;
+	const float seaLevelY = SeaCamera_SeaLevel_MaxDistance_PadX_PadY.x;
 	float deltaY = seaLevelY - SeaMaterial_PosX_PosY_PosZ.y;
 
 	float dist3D = length(float3(deltaXZ.x, deltaY, deltaXZ.y));

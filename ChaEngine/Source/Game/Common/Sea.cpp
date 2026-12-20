@@ -8,6 +8,7 @@ void Sea::Start()
 {
 	surfacePlane.SetResolution(resolution);
 	surfacePlane.SetScale(planeScale);
+	surfacePlane.SetHeight(height);
 	surfacePlane.Regenerate();
 
 	Dx11Manager& dx11 = Get<Dx11Manager>();
@@ -153,6 +154,17 @@ void Sea::Draw()
 	dx11.ResetRenderTargets();
 	dx11.SetSurface(surface);
 	dx11.SetMaterial(materialSource);
+	{  // 海カメラマテリアル送信
+		auto* pMat = static_cast<SeaCameraMaterialProperty*>(materialCamera.Get().pProperty.get());
+		CameraSystemData& cameraData = Get<CameraSystem>().Data();
+
+		const Mat4x4 viewProjMatrix = cameraData.viewMatrix * cameraData.projectionMatrix;
+		const Mat4x4 invViewProjMatrix = DirectX::XMMatrixInverse(nullptr, viewProjMatrix);
+
+		pMat->Get().SeaCamera_InvViewProjection = invViewProjMatrix;
+		pMat->Get().SeaCamera_SeaLevel_MaxDistance_PadX_PadY = { height, 1500.0f, 0.0f, 0.0f };
+		dx11.SetMaterial(materialCamera);
+	}
 	dx11.SetTexture(textureWaveOut, 0);
 	dx11.SetTexture(textureNormal, 1);
 	dx11.SetTexture(Get<ReflectionRenderManager>().GetTexture(), 2);
