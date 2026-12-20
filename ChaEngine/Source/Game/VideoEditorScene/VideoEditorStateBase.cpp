@@ -9,5 +9,4 @@ VideoEditorStateBase::VideoEditorStateBase(const GameObject _objVideoEditorGUI) 
 
 void VideoEditorStateBase::Start()
 {
-	Change<VideoEditorStateHome>();
 }

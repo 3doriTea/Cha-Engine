@@ -22,8 +22,8 @@ void BootSceneLogo::Update()
 	{
 		// ロゴの表示が終わったためシーン遷移する
 		//Get<SceneManager>().Move<NotepadScene>();
-		Get<SceneManager>().Move<SeaScene>();
-		//Get<SceneManager>().Move<VideoEditorScene>();
+		//Get<SceneManager>().Move<SeaScene>();
+		Get<SceneManager>().Move<VideoEditorScene>();
 		return;
 	}
 

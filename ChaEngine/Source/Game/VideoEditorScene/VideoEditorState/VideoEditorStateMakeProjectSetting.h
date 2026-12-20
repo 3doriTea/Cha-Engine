@@ -5,7 +5,9 @@
 class VideoEditorStateMakeProjectSetting : public VideoEditorStateBase
 {
 public:
-	VIDEOEDITORSTATEBASE_HEAD
+	VIDEOEDITORSTATEBASE_HEAD;
+
+	void StartGUI();
 
 	/// @brief GUIの更新処理
 	void UpdateGUI() override;

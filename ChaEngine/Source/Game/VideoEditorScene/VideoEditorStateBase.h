@@ -1,6 +1,7 @@
 #pragma once
 #include <Game/Game.h>
 #include "IVideoEditorState.h"
+#include "VideoEditorGUI.h"
 
 
 #define VIDEOEDITORSTATEBASE_HEAD using VideoEditorStateBase::VideoEditorStateBase; \
@@ -16,20 +17,26 @@ struct VideoEditorStateBaseData
 	GameObject objVideoEditorGUI{};
 };
 
-class VideoEditorStateBase : public ObjectBase<VideoEditorStateBaseData>, IVideoEditorState
+class VideoEditorStateBase : public ObjectBase<VideoEditorStateBaseData>, public IVideoEditorState
 {
 public:
 	VideoEditorStateBase(const GameObject _objVideoEditorGUI);
 	virtual ~VideoEditorStateBase() = default;
+
+	/// @brief メインパネルはデフォルトで隠さない
+	/// @return 
+	virtual bool IsHideMainPanel() const override { return false; }
 
 	/// @brief 開始処理
 	void Start() override;
 
 	virtual void UpdateGUI() override = 0;
 
-	template<typename T>
-	void Change()
+	template<typename T, typename ...Args>
+	void Change(Args&& ..._args)
 	{
-		objVideoEditorGUI = GetScene().Instantiate<T>(objVideoEditorGUI);
+		GameObject objVideoEditorState = GetScene().Instantiate<T>(objVideoEditorGUI);
+		Get<VideoEditorGUI>(objVideoEditorGUI).Data().objVideoEditorState = objVideoEditorState;
+		Get<T>(objVideoEditorState).StartGUI(std::forward<Args>(_args)...);
 	}
 };

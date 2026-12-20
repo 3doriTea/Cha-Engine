@@ -5,7 +5,9 @@
 class VideoEditorStateHome : public VideoEditorStateBase
 {
 public:
-	VIDEOEDITORSTATEBASE_HEAD
+	VIDEOEDITORSTATEBASE_HEAD;
+
+	void StartGUI();
 
 	/// @brief 更新処理
 	void UpdateGUI() override;
