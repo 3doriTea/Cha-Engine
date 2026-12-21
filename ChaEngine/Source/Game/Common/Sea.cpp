@@ -62,22 +62,22 @@ void Sea::Draw()
 		ImGui::Begin("Sea Reflection Debug");
 		ImGui::Text("Refl RT");
 		ImGui::Image(
-			reinterpret_cast<ImTextureID>(reinterpret_cast<uintptr_t>(reflSrv)),
+			reinterpret_cast<ImTextureID>((reflSrv)),
 			ImVec2(256.0f, 256.0f)
 		);
 		ImGui::Text("textureWaveInput");
 		ImGui::Image(
-			reinterpret_cast<ImTextureID>(reinterpret_cast<uintptr_t>(textureWaveInput.Get().pSRV.Get())),
+			reinterpret_cast<ImTextureID>((textureWaveInput.Get().pSRV.Get())),
 			ImVec2(256.0f, 256.0f)
 		);
 		ImGui::Text("textureWavePrev");
 		ImGui::Image(
-			reinterpret_cast<ImTextureID>(reinterpret_cast<uintptr_t>(textureWavePrev.Get().pSRV.Get())),
+			reinterpret_cast<ImTextureID>((textureWavePrev.Get().pSRV.Get())),
 			ImVec2(256.0f, 256.0f)
 		);
 		ImGui::Text("textureWaveOut");
 		ImGui::Image(
-			reinterpret_cast<ImTextureID>(reinterpret_cast<uintptr_t>(textureWaveOut.Get().pSRV.Get())),
+			reinterpret_cast<ImTextureID>((textureWaveOut.Get().pSRV.Get())),
 			ImVec2(256.0f, 256.0f)
 		);
 		ImGui::End();

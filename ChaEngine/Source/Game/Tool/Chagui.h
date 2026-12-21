@@ -26,6 +26,24 @@ namespace Chagui
 	{
 	};
 
+	/// @brief スクリーンのデータ
+	struct ChaguiScreenData
+	{
+		ChaguiScreenData(const fs::path& _filePath) :
+			filePath{ _filePath }
+		{
+		}
+
+		Resource<TextureWritable> texture{};  ///< テクスチャ
+		fs::path filePath{};  ///< ファイルパス
+	};
+
+	/// @brief スクリーン
+	struct ChaguiScreen : ObjectBase<ChaguiScreenData>
+	{
+		void Start() override;
+	};
+
 	/// @brief 茶食い (Cha GUI)
 	class Chagui
 	{
