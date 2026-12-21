@@ -749,6 +749,7 @@
     <ClInclude Include="Source\Base\Core\Resource\Shader\RasterizerConfig.h" />
     <ClInclude Include="Source\Base\Core\Resource\Shader\ShaderCompileConfig.h" />
     <ClInclude Include="Source\Base\Core\Resource\Surface.h" />
+    <ClInclude Include="Source\Base\Core\Resource\Svg.h" />
     <ClInclude Include="Source\Base\Core\Resource\Texture.h" />
     <ClInclude Include="Source\Base\Core\Resource\TextureWritable.h" />
     <ClInclude Include="Source\Base\Core\SceneBase.h" />
@@ -815,6 +816,7 @@
     <ClInclude Include="Source\Game\Common\UI\Button.h" />
     <ClInclude Include="Source\Game\Common\UI\Button\ButtonText.h" />
     <ClInclude Include="Source\Game\Common\UI\Image.h" />
+    <ClInclude Include="Source\Game\Common\UI\VectorContent.h" />
     <ClInclude Include="Source\Game\Common\Utility\ISizedBuffer.h" />
     <ClInclude Include="Source\Game\Common\Utility\SizedBuffer.h" />
     <ClInclude Include="Source\Game\Common\VirtualInputManager.h" />
@@ -946,6 +948,8 @@
     <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorGUI.h" />
     <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorScene.h" />
     <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorStateBase.h" />
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorState\Editting\TimeLine.h" />
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorState\Editting\TimeLineToolBar.h" />
     <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateEditting.h" />
     <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateHome.h" />
     <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateMakeProjectSetting.h" />
@@ -1186,6 +1190,7 @@
     <ClCompile Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepGeometry.cpp" />
     <ClCompile Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepPixel.cpp" />
     <ClCompile Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepVertex.cpp" />
+    <ClCompile Include="Source\Base\Core\Resource\Svg.cpp" />
     <ClCompile Include="Source\Base\Core\Resource\Texture.cpp" />
     <ClCompile Include="Source\Base\Core\Resource\TextureWritable.cpp" />
     <ClCompile Include="Source\Base\Core\SceneBase.cpp" />
@@ -1291,6 +1296,7 @@
     <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorGUI.cpp" />
     <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorScene.cpp" />
     <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorStateBase.cpp" />
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorState\Editting\TimeLine.cpp" />
     <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateEditting.cpp" />
     <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateHome.cpp" />
     <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorState\VideoEditorStateMakeProjectSetting.cpp" />

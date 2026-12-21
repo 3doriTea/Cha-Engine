@@ -10,14 +10,19 @@
 #include <d3d11.h>
 
 #include <d2d1_1.h>
+#include <d2d1_3.h>  // SVG用
 #include <dwrite_3.h>
 #include <dwrite.h>
+#include <shlwapi.h>  // SVG用
 
 // DirectWriteを使用するために必須
 #pragma comment(lib, "dwrite.lib")
 
 // DirectWrite/Direct2Dを連携させるために通常必須
 #pragma comment(lib, "d2d1.lib")
+
+// Direct2D SVG 用の便利関数
+#pragma comment(lib, "shlwapi.lib")
 
 #include <DirectXMath.h>
 #include <DirectXCollision.h>

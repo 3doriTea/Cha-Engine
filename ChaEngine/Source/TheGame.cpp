@@ -18,7 +18,7 @@ void Main(const HINSTANCE _hInstance)
 		.targetFPS = 60,
 		.isWindow = true,
 	#else
-		.clientSize = { 1600, 900 },
+		.clientSize = { 1920, 1080 },
 		.targetFPS = 60,
 		.isWindow = true,
 	#endif

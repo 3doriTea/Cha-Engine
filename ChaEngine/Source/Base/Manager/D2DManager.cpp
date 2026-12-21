@@ -4,6 +4,7 @@
 #include "../Core/Resource.h"
 
 #include "../Core/Resource/Font.h"
+#include "../Core/Resource/Svg.h"
 
 cha::D2DManager::D2DManager(
     Dx11Manager& _dx11) :
@@ -77,6 +78,8 @@ bool cha::D2DManager::Initialize()
 		VCU_ASSERT(SUCCEEDED(hResult) && "pD2DDevice_->CreateDeviceContextに失敗");
 		return false;
 	}
+
+	pD2DContext_.As(&pD2DContext5_);
 
 	// --- Step 3: スワップチェーンのバックバッファを D2D のレンダーターゲットとして紐付ける ---
 	ComPtr<IDXGISurface> pBackBuffer{};
@@ -315,4 +318,15 @@ cha::TextMetricsResult cha::D2DManager::GetMasureTextIncludingSpace(
 	MultiByteToWideChar(CP_UTF8, 0, _text.data(), static_cast<int>(_text.size()), &wstr[0], neededSize);
 
 	return GetMasureTextIncludingSpace(_font, wstr, _maxSize);
+}
+
+void cha::D2DManager::DrawVector(
+	const Resource<ResourceType::Svg>& _svg,
+	const Vec2 _begin,
+	const Vec2 _size)
+{
+	// NOTE: エラー出るならBegin End の間で書いているかチェック
+	pD2DContext5_->SetTransform(
+		D2D1::Matrix3x2F::Scale({ _size.x, _size.y }) * D2D1::Matrix3x2F::Translation({ _begin.x, _begin.y }));
+	pD2DContext5_->DrawSvgDocument(_svg.Get().document.Get());
 }

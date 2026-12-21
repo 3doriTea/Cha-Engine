@@ -22,44 +22,11 @@
     <Filter Include="Source\AllSystems">
       <UniqueIdentifier>{4B90A114-326D-4B96-BB15-7674CF89166C}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Base\Core\ComponentPool\ComponentPools">
-      <UniqueIdentifier>{4FBC22F5-506E-42B3-9483-CBD67C334951}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ComponentPool\View">
-      <UniqueIdentifier>{B7AD0E4B-00F5-4893-8278-142F6B37242D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\GameObjectCollection">
-      <UniqueIdentifier>{8BE103B5-C517-4BB0-BBFA-9A34B8D3F321}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\ObjectBase">
-      <UniqueIdentifier>{3C806680-7FFE-4C92-B0AA-905A2ADE4E0F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Audio">
-      <UniqueIdentifier>{18685C79-717B-4878-8F16-9E60F1658762}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Audio">
-      <UniqueIdentifier>{29C3A740-917C-4436-81B2-E13B837B9D32}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Font">
-      <UniqueIdentifier>{5A263453-440D-476C-8880-63E10F36092C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Font">
-      <UniqueIdentifier>{CDA043C2-7531-4EE3-A7D5-6B34E42099E5}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\IResourceRegistry">
-      <UniqueIdentifier>{6CFDEDC7-88ED-4AA7-9520-A61C1D6209C2}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Base\Core\Resource\Material\IMaterialProperty">
       <UniqueIdentifier>{CE965C81-5ABF-4EDE-95EF-D5F3FDACECED}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Core\Resource\Material\MaterialProperty">
       <UniqueIdentifier>{C3DC28C0-FA8F-4366-B98E-A7FB3AA450B3}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Material">
-      <UniqueIdentifier>{90B25400-D7DF-4D3F-9513-A8AA4E632DFC}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Material">
-      <UniqueIdentifier>{DE7C792B-9F3A-45EA-B6F0-E4759A9DE06E}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Core\Resource\Model\AnimationClip">
       <UniqueIdentifier>{7B3738B7-F46E-4E2C-AA79-1F5E4D769C27}</UniqueIdentifier>
@@ -82,38 +49,11 @@
     <Filter Include="Source\Base\Core\Resource\Model\ModelVertex">
       <UniqueIdentifier>{3338020E-577C-4D90-AF52-32DD827E8D2F}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Base\Core\Resource\Model">
-      <UniqueIdentifier>{E69CF7B3-E671-4F1E-81C0-610340AC0BC0}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Model">
-      <UniqueIdentifier>{0CAA84BA-5C21-4AAF-B39B-91DF2EFB4299}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ModelFbx">
-      <UniqueIdentifier>{BDD4A059-332B-4DC3-8525-A8AEFD6AC947}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ModelFbx">
-      <UniqueIdentifier>{3C6712B5-2D76-4F29-AC45-7A7E440040E1}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ResourceRegistryBase">
-      <UniqueIdentifier>{49E38BD1-D9A7-4D02-98C9-E54BE9F14CBE}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ResourceRegistryBase">
-      <UniqueIdentifier>{F3A20192-8F12-441D-9C52-0F23B1ECAD97}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ResourceType">
-      <UniqueIdentifier>{ADD39A72-34FE-4F7B-9AD4-958E12D17931}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Base\Core\Resource\Shader\RasterizerConfig">
       <UniqueIdentifier>{376C515C-7C1E-4882-B170-D3A793CA067F}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Core\Resource\Shader\ShaderCompileConfig">
       <UniqueIdentifier>{C350243E-8832-4A9E-9FF2-1A6272D0510E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Shader">
-      <UniqueIdentifier>{2A765C12-4ABC-41C3-A75E-107565B48CCB}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Shader">
-      <UniqueIdentifier>{125868CF-A1CC-44F7-A3C0-E6EE0D4D63EC}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Core\Resource\ShaderPro\IShaderProStep">
       <UniqueIdentifier>{199B71AF-CDB6-46E6-A746-C2CB5D73C990}</UniqueIdentifier>
@@ -142,179 +82,20 @@
     <Filter Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepVertex">
       <UniqueIdentifier>{E3324055-4138-4B9D-B19B-4B20AC5671DA}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Base\Core\Resource\ShaderPro">
-      <UniqueIdentifier>{0059BCA3-AD4D-455D-8CD2-03AA15EF84DB}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ShaderPro">
-      <UniqueIdentifier>{ABE8D926-42F4-4EAB-B711-B84503ED78FF}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Surface">
-      <UniqueIdentifier>{9D515A34-1DCA-4298-A89F-64591E43F984}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Texture">
-      <UniqueIdentifier>{911B7653-D3E8-4B81-A0E6-8263698843FF}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Texture">
-      <UniqueIdentifier>{A075C6FE-9A5A-4892-B4BD-DB2B3346BAC4}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\SceneBase">
-      <UniqueIdentifier>{CAA4E2B1-C130-4ADE-93A2-FC7305B4DC70}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\AudioManager\AudioPlayer">
-      <UniqueIdentifier>{9F3C4A97-7527-49B7-A57F-1F99DC247A0E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\AudioManager\AudioPlayer">
-      <UniqueIdentifier>{C2B39010-6207-4370-9238-6A00EF9AF05A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\D2DManager\TextMetricsResult">
-      <UniqueIdentifier>{9A953044-A6E9-4CB4-8FD4-9B28FC331842}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\Dx11Manager\BlendStater">
-      <UniqueIdentifier>{216D3DA4-CA70-488A-8103-FAA8CE04E026}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\Dx11Manager\BlendStater">
-      <UniqueIdentifier>{5B9C78A8-384D-47D8-90CF-9F20734508A9}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\Dx11Manager\BlendStateType">
-      <UniqueIdentifier>{4E2A9A54-EDC1-4A81-9B9E-3E5DC361178E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\Dx11Manager\DepthState">
-      <UniqueIdentifier>{6B9F0817-7433-4152-99C1-C70C98DE1400}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\Dx11Manager\DepthStateType">
-      <UniqueIdentifier>{57BCC330-229B-46B7-9599-E3EA07F55EAB}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\FogManager\FogMaterial">
-      <UniqueIdentifier>{4976D583-C0FA-4E08-BCAB-8F7DA14BEC59}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\LightManager\LightMaterial">
-      <UniqueIdentifier>{2847E3FA-4667-4405-BA5E-51920BA4F0EA}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\SceneManager">
-      <UniqueIdentifier>{A55E2FF5-E52E-4FE7-ADCC-835FD3124C4E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\UIManager\UILayerOrder">
-      <UniqueIdentifier>{209BF402-21A9-4AEE-85B5-4E85C5E62DC5}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Manager\UIManager\UIRenderElement">
-      <UniqueIdentifier>{FFDC4476-F206-47FD-86BA-E1F1364EACB7}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\framework">
       <UniqueIdentifier>{28F698AE-B8C8-4C4B-9192-EEDCB0B8688C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\Sky\SkyMaterial">
-      <UniqueIdentifier>{B3B1CA6E-F6AF-44BD-88FB-00EDEBB9AEB7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\Stage\StageLoader">
-      <UniqueIdentifier>{66BD643D-E6E0-4F5A-9D3E-DC699DA44BF8}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Common\UI\Button\ButtonText">
-      <UniqueIdentifier>{3310C34B-8474-4FFE-81B9-0D4FD3B988FF}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Component\Transform\TransformMaterialProperty">
-      <UniqueIdentifier>{6EEA8CF9-AEC7-438B-92BA-D8C8D299FD0A}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Manager\SessionManager\InSessionStatus">
-      <UniqueIdentifier>{1B1B1F67-9BFB-464C-B024-7931B12C43C7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\MessageRegistry">
-      <UniqueIdentifier>{9335EC61-3077-4D7D-A3E8-F6FF8534338F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\Network\NetworkSessionManager">
-      <UniqueIdentifier>{DC1C24BA-9FA0-4B79-9D3F-5949F0EB7EF0}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayerCamera\CameraSpectator">
-      <UniqueIdentifier>{C935CAB9-8897-4DA4-847E-822350B3FDAD}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayerCamera\CameraSpectator">
-      <UniqueIdentifier>{D5BAF2BC-5F5A-41E9-A27E-555B5A765D87}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayerCamera\CameraTPS">
-      <UniqueIdentifier>{792D4287-8ADE-4F95-A3CA-7495E10CA7C2}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayerCamera\CameraTPS">
-      <UniqueIdentifier>{6ECE58F3-1773-4482-92F5-12D714558160}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayerCamera\IPlayerCamera">
-      <UniqueIdentifier>{DD88C08D-F214-442F-8F0A-616C017093D4}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\PlayerCamera\PlayerCameraCommon">
-      <UniqueIdentifier>{A0977DE5-426F-4591-8C0D-623C0F6963ED}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\Terrain\TerrainCommonResource">
-      <UniqueIdentifier>{55AAAF2B-C9D5-4947-8847-B3813D5CD995}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\UI\MessageArea\MessageAuthor">
-      <UniqueIdentifier>{A5BB85B2-AE8F-4A14-97AD-A79641833008}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\UI\MessageArea\MessageAuthor">
-      <UniqueIdentifier>{0EA7D66A-4F1C-448A-AB30-9A963BCB85EC}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\UI\MessageArea\MessageText">
-      <UniqueIdentifier>{05F9059D-E39B-46BD-96B3-227EBF880694}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\PlayScene\UI\MessageArea\MessageText">
-      <UniqueIdentifier>{DE525FFD-A2AE-4B59-A03A-C377CA6EF7C3}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem\IInput">
-      <UniqueIdentifier>{BE652155-AE6F-4AF6-9FEA-400D35E231F7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem\IPlayerInput">
-      <UniqueIdentifier>{369EB6CD-67A4-4705-82F2-1F95A3D6AEAC}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem\IUIInput">
-      <UniqueIdentifier>{068C5836-7DF2-41DB-8149-4295358D38AA}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem\NormalPlayerInput">
-      <UniqueIdentifier>{19179677-E967-4BDA-957E-C1D066226EC8}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\System\AbstructInputSystem\NormalPlayerInput">
       <UniqueIdentifier>{A9CE7149-9B76-49C7-AB51-55F491BF0C48}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\System\AbstructInputSystem\NormalUIInput">
-      <UniqueIdentifier>{62AA7FF3-5BAB-4D95-86DD-E844199DAC7C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem\NormalUIInput">
       <UniqueIdentifier>{FE845B51-F323-437F-A91D-3C3A3B7F6173}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem\PadOnlyPlayerInput">
-      <UniqueIdentifier>{AD49F785-4BDD-471E-A1B4-30776BE4E4FB}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\System\AbstructInputSystem\PadOnlyPlayerInput">
       <UniqueIdentifier>{F039C83F-1EE1-4E38-B9C9-1C79F125AB05}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\System\AbstructInputSystem\PadOnlyUIInput">
-      <UniqueIdentifier>{46E87D13-0A46-46B2-A99F-CD0B3E4BD0A3}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem\PadOnlyUIInput">
       <UniqueIdentifier>{83984975-876D-4319-B317-78BD2E4AB0D3}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem">
-      <UniqueIdentifier>{C8718D21-BE4E-4FD9-888E-83A581702B28}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\CameraSystem\CameraMaterialProperty">
-      <UniqueIdentifier>{5A804F32-A087-42BC-8682-6DF744915ADE}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\InputSystem\InputDirectionType">
-      <UniqueIdentifier>{4FB0C114-0DBE-44AB-9A8D-F10E5DA151E0}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\InputSystem\KeyCode">
-      <UniqueIdentifier>{D0581AD2-3E74-4A2A-B65C-E498E8F360AA}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\InputSystem\MouseCode">
-      <UniqueIdentifier>{28293B8F-7CFB-4E08-881E-0AFAA1A865F6}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\OBBRenderSystem\DebugOBBMaterial">
-      <UniqueIdentifier>{31E079BD-745A-4F79-8663-1F9B661C53FE}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\RaycastSystem\RaycastHitInfo">
-      <UniqueIdentifier>{8F52A561-CDF1-44A2-8E7F-469B215F4505}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\ShaderTimeSystem\TimeMaterialProperty">
-      <UniqueIdentifier>{251C3A1A-9FBE-4470-8466-0A169DBC5841}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\UISystem\SpriteRendererMaterial">
-      <UniqueIdentifier>{3DF70DDD-960B-4023-B49C-961903E1963E}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Resource">
       <UniqueIdentifier>{6E21EDF6-FE23-4766-9313-04F0BA814F8B}</UniqueIdentifier>
@@ -1230,6 +1011,24 @@
     <ClInclude Include="Source\Base\Manager\ReflectionRenderManager.h">
       <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
+    <ClInclude Include="Source\Game\VideoEditorScene\IVideoEditorTheme.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorTheme\VideoEditorThemeBrightGreen.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorState\Editting\TimeLine.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Game\VideoEditorScene\VideoEditorState\Editting\TimeLineToolBar.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Game\Common\UI\VectorContent.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Base\Core\Resource\Svg.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <FxCompile Include="Resource\Shader\Sea.hlsl" />
@@ -1691,6 +1490,15 @@
       <Filter>未分類のSourceファイル</Filter>
     </ClCompile>
     <ClCompile Include="Source\Base\Manager\ReflectionRenderManager.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorTheme\VideoEditorThemeBrightGreen.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\VideoEditorScene\VideoEditorState\Editting\TimeLine.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Base\Core\Resource\Svg.cpp">
       <Filter>未分類のSourceファイル</Filter>
     </ClCompile>
   </ItemGroup>

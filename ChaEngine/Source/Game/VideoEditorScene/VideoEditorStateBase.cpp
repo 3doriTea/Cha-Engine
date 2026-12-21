@@ -6,7 +6,3 @@ VideoEditorStateBase::VideoEditorStateBase(const GameObject _objVideoEditorGUI) 
 	ObjectBase<VideoEditorStateBaseData>{ _objVideoEditorGUI }
 {
 }
-
-void VideoEditorStateBase::Start()
-{
-}

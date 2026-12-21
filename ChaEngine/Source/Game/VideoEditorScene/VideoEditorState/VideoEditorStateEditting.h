@@ -16,8 +16,12 @@ public:
 	/// @brief 更新処理
 	void UpdateGUI() override;
 
+	/// @brief 描画処理
+	void Draw() override;
+
 private:
 	std::string projectName_{};
 
 	std::array<int32_t, 4> values_{};
+	Resource<Svg> preview{ "cutline_video_editing_workspace.svg" };
 };

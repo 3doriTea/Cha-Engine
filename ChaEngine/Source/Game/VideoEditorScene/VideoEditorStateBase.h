@@ -27,9 +27,7 @@ public:
 	/// @return 
 	virtual bool IsHideMainPanel() const override { return false; }
 
-	/// @brief 開始処理
-	void Start() override;
-
+	/// @brief GUIの更新
 	virtual void UpdateGUI() override = 0;
 
 	template<typename T, typename ...Args>

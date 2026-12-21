@@ -1,6 +1,7 @@
 #include "pch\pch.h"
 #include "VideoEditorStateEditting.h"
 #include <Base/Manager/IssueManager.h>
+#include <Base/Manager/UIManager.h>
 
 void VideoEditorStateEditting::StartGUI(const std::string& _projectName)
 {
@@ -49,4 +50,12 @@ void VideoEditorStateEditting::UpdateGUI()
 		ImGui::EndMainMenuBar();
 	}
 	ImGui::SliderInt4("テスト", values_.data(), -10, 10);
+}
+
+void VideoEditorStateEditting::Draw()
+{
+	Get<UIManager>().AddRenderer([this]
+	{
+		Get<D2DManager>().DrawVector(preview, Vec2{ 0, 0 }, Vec2{ 1, 1 });
+	}, UILayerOrder{}, true);
 }
