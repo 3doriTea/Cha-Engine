@@ -22,80 +22,23 @@
     <Filter Include="Source\AllSystems">
       <UniqueIdentifier>{4B90A114-326D-4B96-BB15-7674CF89166C}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Base\Core\Resource\Material\IMaterialProperty">
-      <UniqueIdentifier>{CE965C81-5ABF-4EDE-95EF-D5F3FDACECED}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Material\MaterialProperty">
-      <UniqueIdentifier>{C3DC28C0-FA8F-4366-B98E-A7FB3AA450B3}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Model\AnimationClip">
-      <UniqueIdentifier>{7B3738B7-F46E-4E2C-AA79-1F5E4D769C27}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Model\BoneInfo">
-      <UniqueIdentifier>{F7C65F30-3520-4CB2-97C5-FD918AB9AC04}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Model\ModelMaterial">
-      <UniqueIdentifier>{C18808B5-4D98-401D-90B6-46BB2A803516}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\Base\Core\Resource\Model\ModelMaterial">
       <UniqueIdentifier>{B120864A-6179-4692-A763-7B2745B6BBA7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Model\ModelParts">
-      <UniqueIdentifier>{6A451409-8069-4D6E-8048-316629B608C6}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Model\ModelTransformMaterialProperty">
-      <UniqueIdentifier>{517CDAB3-30E3-430A-8AFE-90417C72A5CA}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Model\ModelVertex">
-      <UniqueIdentifier>{3338020E-577C-4D90-AF52-32DD827E8D2F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Shader\RasterizerConfig">
-      <UniqueIdentifier>{376C515C-7C1E-4882-B170-D3A793CA067F}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\Shader\ShaderCompileConfig">
-      <UniqueIdentifier>{C350243E-8832-4A9E-9FF2-1A6272D0510E}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ShaderPro\IShaderProStep">
-      <UniqueIdentifier>{199B71AF-CDB6-46E6-A746-C2CB5D73C990}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ShaderPro\ShaderProBuilder">
-      <UniqueIdentifier>{5AB7CE0C-0BAF-474C-B0AD-E78D1A50A944}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Core\Resource\ShaderPro\ShaderProBuilder">
       <UniqueIdentifier>{D1A6914F-36D8-4B45-87DF-4EA5B14EEB76}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepGeometry">
-      <UniqueIdentifier>{34C1CB14-A09A-4FB7-AC9D-89F122864831}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepGeometry">
       <UniqueIdentifier>{58AC1970-5E71-4076-A1DE-A97A489A2DC1}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepPixel">
-      <UniqueIdentifier>{0A056797-1834-4E82-96FD-1064DC5ACD4C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepPixel">
       <UniqueIdentifier>{912C043B-AEC5-42B8-A5CE-B0A3DF12ED1D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepVertex">
-      <UniqueIdentifier>{80C5034D-20D3-4269-98EF-657C6A74162F}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepVertex">
       <UniqueIdentifier>{E3324055-4138-4B9D-B19B-4B20AC5671DA}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\framework">
       <UniqueIdentifier>{28F698AE-B8C8-4C4B-9192-EEDCB0B8688C}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem\NormalPlayerInput">
-      <UniqueIdentifier>{A9CE7149-9B76-49C7-AB51-55F491BF0C48}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem\NormalUIInput">
-      <UniqueIdentifier>{FE845B51-F323-437F-A91D-3C3A3B7F6173}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem\PadOnlyPlayerInput">
-      <UniqueIdentifier>{F039C83F-1EE1-4E38-B9C9-1C79F125AB05}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Game\System\AbstructInputSystem\PadOnlyUIInput">
-      <UniqueIdentifier>{83984975-876D-4319-B317-78BD2E4AB0D3}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Resource">
       <UniqueIdentifier>{6E21EDF6-FE23-4766-9313-04F0BA814F8B}</UniqueIdentifier>
@@ -1029,6 +972,15 @@
     <ClInclude Include="Source\Base\Core\Resource\Svg.h">
       <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
+    <ClInclude Include="Source\Game\ChaguiConverterScene\ChaguiConverterScene.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Game\ChaguiConverterScene\ChaguiConverter.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Game\Tool\Chagui.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <FxCompile Include="Resource\Shader\Sea.hlsl" />
@@ -1499,6 +1451,12 @@
       <Filter>未分類のSourceファイル</Filter>
     </ClCompile>
     <ClCompile Include="Source\Base\Core\Resource\Svg.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\ChaguiConverterScene\ChaguiConverterScene.cpp">
+      <Filter>未分類のSourceファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Game\ChaguiConverterScene\ChaguiConverter.cpp">
       <Filter>未分類のSourceファイル</Filter>
     </ClCompile>
   </ItemGroup>

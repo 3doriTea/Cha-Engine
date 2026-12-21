@@ -793,6 +793,8 @@
     <ClInclude Include="Source\Game\BootScene\BootScene.h" />
     <ClInclude Include="Source\Game\BootScene\BootSceneBackground.h" />
     <ClInclude Include="Source\Game\BootScene\BootSceneLogo.h" />
+    <ClInclude Include="Source\Game\ChaguiConverterScene\ChaguiConverter.h" />
+    <ClInclude Include="Source\Game\ChaguiConverterScene\ChaguiConverterScene.h" />
     <ClInclude Include="Source\Game\Common\Canvas.h" />
     <ClInclude Include="Source\Game\Common\ChunkLoader\IWorldLoader.h" />
     <ClInclude Include="Source\Game\Common\DebugCamera.h" />
@@ -941,6 +943,7 @@
     <ClInclude Include="Source\Game\TestScene\LifeChecker.h" />
     <ClInclude Include="Source\Game\TestScene\SceneTester.h" />
     <ClInclude Include="Source\Game\TestScene\TestScene.h" />
+    <ClInclude Include="Source\Game\Tool\Chagui.h" />
     <ClInclude Include="Source\Game\Utility\Algorithm\TopologicalSort.h" />
     <ClInclude Include="Source\Game\Utility\File\JsonLoader.h" />
     <ClInclude Include="Source\Game\VideoEditorScene\IVideoEditorState.h" />
@@ -1216,6 +1219,8 @@
     <ClCompile Include="Source\Game\BootScene\BootScene.cpp" />
     <ClCompile Include="Source\Game\BootScene\BootSceneBackground.cpp" />
     <ClCompile Include="Source\Game\BootScene\BootSceneLogo.cpp" />
+    <ClCompile Include="Source\Game\ChaguiConverterScene\ChaguiConverter.cpp" />
+    <ClCompile Include="Source\Game\ChaguiConverterScene\ChaguiConverterScene.cpp" />
     <ClCompile Include="Source\Game\Common\Canvas.cpp" />
     <ClCompile Include="Source\Game\Common\DebugCamera.cpp" />
     <ClCompile Include="Source\Game\Common\DebugPoint.cpp" />
