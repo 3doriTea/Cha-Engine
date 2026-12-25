@@ -2,6 +2,7 @@
 #include <Game/NotepadScene/NotepadScene.h>
 #include <Game/SeaScene/SeaScene.h>
 #include <Game/VideoEditorScene/VideoEditorScene.h>
+#include <Game/ChaguiConverterScene/ChaguiConverterScene.h>
 
 void BootSceneLogo::Start()
 {
@@ -23,7 +24,8 @@ void BootSceneLogo::Update()
 		// ロゴの表示が終わったためシーン遷移する
 		//Get<SceneManager>().Move<NotepadScene>();
 		//Get<SceneManager>().Move<SeaScene>();
-		Get<SceneManager>().Move<VideoEditorScene>();
+		//Get<SceneManager>().Move<VideoEditorScene>();
+		Get<SceneManager>().Move<ChaguiConverterScene>();
 		return;
 	}
 

@@ -118,4 +118,52 @@ namespace gemilib
 			needed);
 		return wide;
 	}
+
+	/// @brief Figma SVG が UTF-8 バイト列をそのまま Unicode 値(0x00-0xFF)に展開してしまった wstring を正しい UTF-8
+	/// string に戻す
+	inline static std::string DecodeFigmaSvgIdToUTF8(
+		const std::wstring_view _rawId)
+	{
+		if (_rawId.empty())
+		{
+			return {};
+		}
+
+		// 1. まずはすでに 0x00〜0xFF のバイト列としてデコードされているか判定
+		// （例: L"\u00E3\u0081\u00AF" -> バイト列 {0xE3, 0x81, 0xAF} -> "は"）
+		bool isLatin1Bytes{ true };
+		for (const wchar_t ch : _rawId)
+		{
+			if (static_cast<uint32_t>(ch) > 0xFFu)
+			{
+				isLatin1Bytes = false;
+				break;
+			}
+		}
+
+		if (isLatin1Bytes)
+		{
+			std::string bytes{};
+			bytes.reserve(_rawId.size());
+			for (const wchar_t ch : _rawId)
+			{
+				bytes.push_back(static_cast<char>(static_cast<uint8_t>(ch)));
+			}
+
+			// 念のため UTF-8 として妥当か確認（不正なら通常の WideToUTF8 にフォールバック）
+			if (!bytes.empty() && MultiByteToWideChar(
+				CP_UTF8,
+				MB_ERR_INVALID_CHARS,
+				bytes.data(),
+				static_cast<int>(bytes.size()),
+				nullptr,
+				0) > 0)
+			{
+				return bytes;
+			}
+		}
+
+		// 2. もし通常の日本語（すでに正しく UTF-16 になっている場合）ならそのまま変換
+		return WideToUTF8(_rawId);
+	}
 }
