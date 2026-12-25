@@ -1,6 +1,5 @@
 #include "ComponentPool/ComponentPools.h"
 #include "GameObjectCollection.h"
-#include "ObjectBase.h"
 #include "PreviousComponentFlag.h"
 #include "PreviousComponentRegister.h"
 #include "SystemRegistry.h"
@@ -65,7 +64,7 @@ namespace cha
 		// コンポーネント登録用レジストリに枠を追加
 		PreviousComponentRegister::registry_.push_back({});
 
-		std::shared_ptr<ObjectT> p = std::make_shared<ObjectT>(std::forward<Args>(_args)...);
+		auto p = std::make_shared<ObjectT>(std::forward<Args>(_args)...);
 
 		// コンポーネントフラグをコピーしてリセット
 		ComponentFlag componentFlag = PreviousComponentFlag::flag_;
@@ -75,10 +74,7 @@ namespace cha
 		// UpdateComponentRegistry(componentFlag, ID);
 
 		// 割り当てられたオブジェクトIdを適用する
-		//auto pBase = std::static_pointer_cast<ObjectBase<ObjectT::DataType>>(p);
-		//static_cast<ObjectBase<ObjectT::DataType>*>(p.get())->SetId(ID);
 		p->SetId(ID);
-		//pBase->SetId(ID);
 
 		// 次のループの予定に追加する
 		toAdd_.emplace_back(std::static_pointer_cast<IObject>(p), std::type_index{ typeid(ObjectT) }, componentFlag);
@@ -153,19 +149,29 @@ namespace cha
 
 		const size_t INDEX{ IdToRegistryIndex(_id) };
 
-		if (INDEX == 0 || INDEX >= registry_.size())
+		if (INDEX == 0)
 		{
-			return nullptr;
+			return nullptr;  // nullsystem object はコンポーネント持ってないよ！
 		}
 
 		const uint64_t COMPONENT_INDEX{ ComponentRegistry::GetComponentIndex<ComponentT>() };
 
-		if (!registry_[INDEX].componentFlag.test(COMPONENT_INDEX))
+		if (registry_.size() <= INDEX && INDEX < (registry_.size() + toAdd_.size()))
 		{
-			return nullptr;
+			// 追加予定のオブジェクト内から
+			const size_t INDEX_IN_TO_ADD = INDEX - registry_.size();
+			if (toAdd_[INDEX_IN_TO_ADD].componentFlag.test(COMPONENT_INDEX))
+			{
+				IComponent* pComponent = PreviousComponentRegister::registry_[INDEX_IN_TO_ADD][COMPONENT_INDEX].first;
+				return dynamic_cast<ComponentT*>(pComponent);  // TODO: dynamic!
+			}
+		}
+		else if (registry_[INDEX].componentFlag.test(COMPONENT_INDEX))
+		{
+			return &pComponentPools_->template At<ComponentT>(INDEX);
 		}
 
-		return &pComponentPools_->template At<ComponentT>(INDEX);
+		return nullptr;
 	}
 
 	template <typename Func>

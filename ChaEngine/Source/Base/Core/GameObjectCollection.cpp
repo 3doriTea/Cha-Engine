@@ -256,7 +256,7 @@ void cha::GameObjectCollection::UpdateComponentRegistry(
 			continue;
 		}
 
-		auto& callback = PreviousComponentRegister::registry_[_addedIndex][componentIndex];
+		auto& [pComponent, callback] = PreviousComponentRegister::registry_[_addedIndex][componentIndex];
 
 		if (!callback)
 		{
