@@ -617,7 +617,20 @@
     </FxCompile>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <None Include="EnvTool\Mawn\LICENSE" />
+    <None Include="EnvTool\Mawn\mawn.exe" />
+    <None Include="EnvTool\RegenerateFillter\Listda.mon" />
+    <None Include="EnvTool\RegenerateFillter\Main.mon" />
     <None Include="Library\DirectXTex\DirectXTex.inl" />
+    <None Include="Library\DirectXTex\LICENSE" />
+    <None Include="Library\dr_lib\LICENSE" />
+    <None Include="Library\fast-cpp-csv-parser\README.md" />
+    <None Include="Library\nlohmann-json\LICENSE.MIT" />
+    <None Include="Library\ufbx\LICENSE" />
+    <None Include="Resource\Model\Actor\Actor.fbx" />
+    <None Include="Resource\Model\SimpleSphere\SimpleSphere.fbx" />
+    <None Include="Resource\Model\TestAlphaCube\TestAlphaCube.fbx" />
+    <None Include="Resource\Model\UnitCube\UnitCube.fbx" />
     <None Include="Resource\Shader\Camera.hlsli" />
     <None Include="Resource\Shader\Material\DebugOBBMaterial.hlsli" />
     <None Include="Resource\Shader\Material\FogMaterial.hlsli" />
@@ -657,7 +670,13 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Library\DirectXTex\DirectXTex.h" />
+    <ClInclude Include="Library\dr_lib\dr_mp3.h" />
+    <ClInclude Include="Library\Effekseer\Effekseer.h" />
+    <ClInclude Include="Library\Effekseer\Effekseer.Modules.h" />
+    <ClInclude Include="Library\Effekseer\Effekseer.SIMD.h" />
+    <ClInclude Include="Library\Effekseer\EffekseerRendererDX11.h" />
     <ClInclude Include="Library\enet\enet.h" />
+    <ClInclude Include="Library\fast-cpp-csv-parser\csv.h" />
     <ClInclude Include="Library\gemilib\Dialog.h" />
     <ClInclude Include="Library\gemilib\UTF8.h" />
     <ClInclude Include="Library\imgui\imconfig.h" />
@@ -1323,6 +1342,8 @@
     <Image Include="Resource\Model\Actor\ActorTexture.png" />
     <Image Include="Resource\Model\TestAlphaCube\BoxAlpha2.png" />
     <Image Include="Resource\TerrainImage\-0_0.png" />
+    <Image Include="Resource\Texture\Empty256.png" />
+    <Image Include="Resource\Texture\FirstWave256.png" />
     <Image Include="Resource\Texture\SkyBox\Daylight Box_Pieces\Daylight Box_Back.bmp" />
     <Image Include="Resource\Texture\SkyBox\Daylight Box_Pieces\Daylight Box_Bottom.bmp" />
     <Image Include="Resource\Texture\SkyBox\Daylight Box_Pieces\Daylight Box_Front.bmp" />
@@ -1337,6 +1358,7 @@
     <Image Include="Resource\Texture\SkyBox\Standard-Cube-Map (1)\pz.png" />
     <Image Include="Resource\Texture\Terrain\grass_01.png" />
     <Image Include="Resource\Texture\Terrain\sand.png" />
+    <Image Include="Resource\Texture\Water\water_normal.png" />
     <Image Include="Resource\UI\Image\LobbyText.png" />
     <Image Include="Resource\UI\Image\messageframe_41\material\01.png" />
     <Image Include="Resource\UI\Image\messageframe_41\material\02.png" />
@@ -1367,6 +1389,91 @@
     <FxCompile Include="Resource\Shader\UIImageCircle.hlsl" />
     <FxCompile Include="Resource\Shader\Unlit.hlsl" />
     <FxCompile Include="Resource\Shader\UnlitFbx.hlsl" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="Library\Debug\DirectXTex.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="Library\Debug\Effekseerd.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="Library\Debug\EffekseerRendererDX11d.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="Library\Debug\EffekseerSoundDSoundd.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="Library\Debug\EffekseerSoundXAudio2d.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="Library\Debug\LLGId.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="Library\Release\DirectXTex.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="Library\Release\Effekseer.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="Library\Release\EffekseerRendererDX11.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="Library\Release\EffekseerSoundDSound.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="Library\Release\EffekseerSoundXAudio2.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="Library\Release\LLGI.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </Library>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Library\fast-cpp-csv-parser\LICENSE.txt" />
+    <Text Include="Library\imgui\LICENSE.txt" />
+    <Text Include="Library\miniaudio\LICENSE.txt" />
+    <Text Include="Resource\Font\YuseiMagic\OFL.txt" />
+    <Text Include="Resource\UI\Image\messageframe_41\素材利用規約.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Font Include="Resource\Font\NotoSansMonoCJK\NotoSansMonoCJKjp-Regular.otf" />
+    <Font Include="Resource\Font\YuseiMagic\YuseiMagic-Regular.ttf" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets" />

@@ -22,21 +22,6 @@
     <Filter Include="Source\AllSystems">
       <UniqueIdentifier>{4B90A114-326D-4B96-BB15-7674CF89166C}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Base\Core\Resource\Model\ModelMaterial">
-      <UniqueIdentifier>{B120864A-6179-4692-A763-7B2745B6BBA7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ShaderPro\ShaderProBuilder">
-      <UniqueIdentifier>{D1A6914F-36D8-4B45-87DF-4EA5B14EEB76}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepGeometry">
-      <UniqueIdentifier>{58AC1970-5E71-4076-A1DE-A97A489A2DC1}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepPixel">
-      <UniqueIdentifier>{912C043B-AEC5-42B8-A5CE-B0A3DF12ED1D}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source\Base\Core\Resource\ShaderPro\ShaderProStepVertex">
-      <UniqueIdentifier>{E3324055-4138-4B9D-B19B-4B20AC5671DA}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source\framework">
       <UniqueIdentifier>{28F698AE-B8C8-4C4B-9192-EEDCB0B8688C}</UniqueIdentifier>
     </Filter>
@@ -981,6 +966,24 @@
     <ClInclude Include="Source\Game\Tool\Chagui.h">
       <Filter>未分類のHeaderファイル</Filter>
     </ClInclude>
+    <ClInclude Include="Library\Effekseer\Effekseer.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Library\Effekseer\Effekseer.Modules.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Library\Effekseer\Effekseer.SIMD.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Library\Effekseer\EffekseerRendererDX11.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Library\fast-cpp-csv-parser\csv.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Library\dr_lib\dr_mp3.h">
+      <Filter>未分類のHeaderファイル</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <FxCompile Include="Resource\Shader\Sea.hlsl" />
@@ -1553,6 +1556,15 @@
     <Image Include="Resource\UI\Image\TitleText.png">
       <Filter>未分類のResourceファイル</Filter>
     </Image>
+    <Image Include="Resource\Texture\Water\water_normal.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\Empty256.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
+    <Image Include="Resource\Texture\FirstWave256.png">
+      <Filter>未分類のResourceファイル</Filter>
+    </Image>
   </ItemGroup>
   <ItemGroup>
     <None Include="Library\DirectXTex\DirectXTex.inl">
@@ -1618,5 +1630,43 @@
     <None Include="Resource\Shader\Material\SeaCameraMaterial.hlsli" />
     <None Include="Resource\Shader\SeaRender.hlsli" />
     <None Include="Resource\Shader\Material\ReflMaterial.hlsli" />
+    <None Include="Library\ufbx\LICENSE" />
+    <None Include="Library\nlohmann-json\LICENSE.MIT" />
+    <None Include="Library\fast-cpp-csv-parser\README.md" />
+    <None Include="Library\dr_lib\LICENSE" />
+    <None Include="Library\DirectXTex\LICENSE" />
+    <None Include="EnvTool\Mawn\LICENSE" />
+    <None Include="EnvTool\Mawn\mawn.exe" />
+    <None Include="EnvTool\RegenerateFillter\Listda.mon" />
+    <None Include="EnvTool\RegenerateFillter\Main.mon" />
+    <None Include="Resource\Model\Actor\Actor.fbx" />
+    <None Include="Resource\Model\SimpleSphere\SimpleSphere.fbx" />
+    <None Include="Resource\Model\TestAlphaCube\TestAlphaCube.fbx" />
+    <None Include="Resource\Model\UnitCube\UnitCube.fbx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="Library\Debug\DirectXTex.lib" />
+    <Library Include="Library\Debug\Effekseerd.lib" />
+    <Library Include="Library\Debug\EffekseerRendererDX11d.lib" />
+    <Library Include="Library\Debug\EffekseerSoundDSoundd.lib" />
+    <Library Include="Library\Debug\EffekseerSoundXAudio2d.lib" />
+    <Library Include="Library\Debug\LLGId.lib" />
+    <Library Include="Library\Release\DirectXTex.lib" />
+    <Library Include="Library\Release\Effekseer.lib" />
+    <Library Include="Library\Release\EffekseerRendererDX11.lib" />
+    <Library Include="Library\Release\EffekseerSoundDSound.lib" />
+    <Library Include="Library\Release\EffekseerSoundXAudio2.lib" />
+    <Library Include="Library\Release\LLGI.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Library\miniaudio\LICENSE.txt" />
+    <Text Include="Library\imgui\LICENSE.txt" />
+    <Text Include="Library\fast-cpp-csv-parser\LICENSE.txt" />
+    <Text Include="Resource\UI\Image\messageframe_41\素材利用規約.txt" />
+    <Text Include="Resource\Font\YuseiMagic\OFL.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Font Include="Resource\Font\NotoSansMonoCJK\NotoSansMonoCJKjp-Regular.otf" />
+    <Font Include="Resource\Font\YuseiMagic\YuseiMagic-Regular.ttf" />
   </ItemGroup>
 </Project>
