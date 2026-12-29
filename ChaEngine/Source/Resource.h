@@ -1,6 +1,6 @@
 //{{NO_DEPENDENCIES}}
-// Microsoft Visual C++ ã§ç”Ÿæˆã•ã‚ŒãŸã‚¤ãƒ³ã‚¯ãƒ«ãƒ¼ãƒ‰ ãƒ•ã‚¡ã‚¤ãƒ«ã€‚
-// N:\workhome\Chaengine\Chaengine\Resource\Resource.rc ã§ä½¿ç”¨
+// Microsoft Visual C++ ‚Å¶¬‚³‚ê‚½ƒCƒ“ƒNƒ‹[ƒh ƒtƒ@ƒCƒ‹B
+// C:\Users\soras\workspace\Cha-Engine\ChaEngine\Resource\Resource.rc ‚Åg—p
 //
 #define IDI_ICON1                       102
 #define IDS_APP_TITLE                   103
