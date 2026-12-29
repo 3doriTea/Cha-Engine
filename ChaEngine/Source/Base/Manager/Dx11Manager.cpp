@@ -488,38 +488,39 @@ void cha::Dx11Manager::DrawVertex(const UINT _vertexCount) const
 
 bool cha::Dx11Manager::GenerateSwapChain(ComPtr<IDXGIFactory>& _factory)
 {
-	DXGI_SWAP_CHAIN_DESC desc
+	ComPtr<IDXGIFactory2> factory2;
+	HRESULT hResult = _factory.As(&factory2);
+	if (FAILED(hResult) || !factory2)
 	{
-		.BufferDesc
-		{
-			.Width = static_cast<UINT>(CLIENT_SIZE_.x),
-			.Height = static_cast<UINT>(CLIENT_SIZE_.y),
-			.RefreshRate
-			{
-				.Numerator = 0,
-				.Denominator = 1,
-			},
-			.Format = DXGI_FORMAT_R8G8B8A8_UNORM,
-			.ScanlineOrdering = DXGI_MODE_SCANLINE_ORDER_UNSPECIFIED,
-			.Scaling = DXGI_MODE_SCALING_UNSPECIFIED,
-		},
+		VCU_ASSERT(SUCCEEDED(hResult) && "IDXGIFactory2 の取得に失敗");
+		return false;
+	}
+
+	DXGI_SWAP_CHAIN_DESC1 desc
+	{
+		.Width = static_cast<UINT>(CLIENT_SIZE_.x),
+		.Height = static_cast<UINT>(CLIENT_SIZE_.y),
+		.Format = DXGI_FORMAT_B8G8R8A8_UNORM, // BGRA推奨（D3D11_CREATE_DEVICE_BGRA_SUPPORTも必須）
+		.Stereo = FALSE,
 		.SampleDesc
 		{
 			.Count = 1,
 			.Quality = 0,
-		},
-		.BufferUsage = DXGI_USAGE_RENDER_TARGET_OUTPUT,
-		.BufferCount = 2,
-		.OutputWindow = WND_HANDLE_,
-		.Windowed = IS_WINDOW_,  // ウィンドウモード
-		.SwapEffect = DXGI_SWAP_EFFECT_DISCARD,
-		.Flags = DXGI_SWAP_CHAIN_FLAG_ALLOW_MODE_SWITCH,
+	},
+	.BufferUsage = DXGI_USAGE_RENDER_TARGET_OUTPUT,
+	.BufferCount = 2,
+	.Scaling = DXGI_SCALING_STRETCH,
+	.SwapEffect = DXGI_SWAP_EFFECT_FLIP_SEQUENTIAL,
+	.AlphaMode = DXGI_ALPHA_MODE_PREMULTIPLIED,
+	.Flags = 0, // CreateSwapChainForComposition では ALLOW_MODE_SWITCH は使えない
 	};
 
-	HRESULT hResult = _factory->CreateSwapChain(
+	ComPtr<IDXGISwapChain1> swapChain1;
+	hResult = factory2->CreateSwapChainForComposition(
 		pDevice_.Get(),
 		&desc,
-		pSwapChain_.GetAddressOf());
+		nullptr,
+		swapChain1.GetAddressOf());
 
 	if (FAILED(hResult))
 	{
@@ -527,22 +528,111 @@ bool cha::Dx11Manager::GenerateSwapChain(ComPtr<IDXGIFactory>& _factory)
 		return false;
 	}
 
+	// pSwapChain_ が ComPtr<IDXGISwapChain> なら As で変換、IDXGISwapChain1 ならそのまま代入
+	hResult = swapChain1.As(&pSwapChain_);
+	if (FAILED(hResult))
+	{
+		VCU_ASSERT(SUCCEEDED(hResult) && "IDXGISwapChain への変換に失敗");
+		return false;
+	}
+
+	if (!AttachToDirectComposition(swapChain1))
+	{
+		return false;
+	}
+
 	return GenerateBackBufferRTV(desc);
 }
 
-bool cha::Dx11Manager::GenerateBackBufferRTV(const DXGI_SWAP_CHAIN_DESC& _swapChainDesc)
+bool cha::Dx11Manager::AttachToDirectComposition(const ComPtr<IDXGISwapChain1>& _swapChain)
+{
+	if (!_swapChain)
+	{
+		VCU_ASSERT(false && "スワップチェーンが nullptr です");
+		return false;
+	}
+
+	HRESULT hResult{};
+
+	// 1. DirectComposition デバイス作成（初回のみ）
+	if (!dcompDevice_)
+	{
+		ComPtr<IDXGIDevice> dxgiDevice;
+		hResult = pDevice_.As(&dxgiDevice);
+		if (FAILED(hResult) || !dxgiDevice)
+		{
+			VCU_ASSERT(SUCCEEDED(hResult) && "IDXGIDevice の取得に失敗");
+			return false;
+		}
+
+		hResult = DCompositionCreateDevice(dxgiDevice.Get(), IID_PPV_ARGS(&dcompDevice_));
+		if (FAILED(hResult) || !dcompDevice_)
+		{
+			VCU_ASSERT(SUCCEEDED(hResult) && "IDCompositionDevice の作成に失敗");
+			return false;
+		}
+	}
+
+	// 2. ウィンドウターゲット作成（初回のみ）
+	if (!dcompTarget_)
+	{
+		hResult = dcompDevice_->CreateTargetForHwnd(WND_HANDLE_, TRUE, &dcompTarget_);
+		if (FAILED(hResult) || !dcompTarget_)
+		{
+			VCU_ASSERT(SUCCEEDED(hResult) && "IDCompositionTarget の作成に失敗");
+			return false;
+		}
+	}
+
+	// 3. ビジュアル作成（初回のみ）
+	if (!dcompVisual_)
+	{
+		hResult = dcompDevice_->CreateVisual(&dcompVisual_);
+		if (FAILED(hResult) || !dcompVisual_)
+		{
+			VCU_ASSERT(SUCCEEDED(hResult) && "IDCompositionVisual の作成に失敗");
+			return false;
+		}
+
+		hResult = dcompTarget_->SetRoot(dcompVisual_.Get());
+		if (FAILED(hResult))
+		{
+			VCU_ASSERT(SUCCEEDED(hResult) && "Root Visual の設定に失敗");
+			return false;
+		}
+	}
+
+	// 4. スワップチェーンをビジュアルへ接続
+	hResult = dcompVisual_->SetContent(_swapChain.Get());
+	if (FAILED(hResult))
+	{
+		VCU_ASSERT(SUCCEEDED(hResult) && "Visual への SwapChain 設定に失敗");
+		return false;
+	}
+
+	// 5. コミットして DWM に反映
+	hResult = dcompDevice_->Commit();
+	if (FAILED(hResult))
+	{
+		VCU_ASSERT(SUCCEEDED(hResult) && "DirectComposition Commit に失敗");
+		return false;
+	}
+
+	return true;
+}
+
+bool cha::Dx11Manager::GenerateBackBufferRTV(const DXGI_SWAP_CHAIN_DESC1& _swapChainDesc)
 {
 	const D3D11_RENDER_TARGET_VIEW_DESC DESC
 	{
-		.Format = _swapChainDesc.BufferDesc.Format,
+		.Format = _swapChainDesc.Format,
 		.ViewDimension = D3D11_RTV_DIMENSION_TEXTURE2D,
 		.Buffer{},
 	};
 
 	ComPtr<ID3D11Texture2D> pBackBuffer{};
 
-	HRESULT hResult{};
-	hResult = pSwapChain_->GetBuffer(0, __uuidof(pBackBuffer), &pBackBuffer);
+	HRESULT hResult = pSwapChain_->GetBuffer(0, IID_PPV_ARGS(&pBackBuffer));
 	if (FAILED(hResult))
 	{
 		VCU_ASSERT(SUCCEEDED(hResult) && "スワップチェーンのバッファ取得に失敗");

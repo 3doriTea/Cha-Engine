@@ -6,17 +6,17 @@ bool cha::BlendStater::Initialize(const ComPtr<ID3D11Device>& _pDevice)
 	{
 
 	// 書き込み先とのブレンド設定
-	const D3D11_RENDER_TARGET_BLEND_DESC RENDER_TARGET_BLEND_DESC
-	{
-		.BlendEnable = TRUE,                                    // ブレンドの有無
-		.SrcBlend = D3D11_BLEND_SRC_ALPHA,                      // 何に対して操作するか
-		.DestBlend = D3D11_BLEND_INV_SRC_ALPHA,                 // 現在の何に対して操作するか
-		.BlendOp = D3D11_BLEND_OP_ADD,                          // 組み合わせる方法
-		.SrcBlendAlpha = D3D11_BLEND_ONE,                       // なんのアルファに対して操作するか
-		.DestBlendAlpha = D3D11_BLEND_ZERO,                     // 現在のなんのアルファに対して操作するか
-		.BlendOpAlpha = D3D11_BLEND_OP_ADD,                     // アルファを組み合わせる方法
-		.RenderTargetWriteMask = D3D11_COLOR_WRITE_ENABLE_ALL,  // 書き込む先のマスク
-	};
+		const D3D11_RENDER_TARGET_BLEND_DESC RENDER_TARGET_BLEND_DESC
+		{
+			.BlendEnable = TRUE,                                    // ブレンドの有無
+			.SrcBlend = D3D11_BLEND_ONE,                            // 既存PSがストレート出力なら要確認（後述）
+			.DestBlend = D3D11_BLEND_INV_SRC_ALPHA,                 // 現在の何に対して操作するか
+			.BlendOp = D3D11_BLEND_OP_ADD,                          // 組み合わせる方法
+			.SrcBlendAlpha = D3D11_BLEND_ONE,                       // 新規アルファ
+			.DestBlendAlpha = D3D11_BLEND_INV_SRC_ALPHA,            // 前のアルファを残してOver合成
+			.BlendOpAlpha = D3D11_BLEND_OP_ADD,                     // アルファを組み合わせる方法
+			.RenderTargetWriteMask = D3D11_COLOR_WRITE_ENABLE_ALL,  // 書き込む先のマスク
+		};
 
 	// ブレンド設定
 	const D3D11_BLEND_DESC BLEND_DESC

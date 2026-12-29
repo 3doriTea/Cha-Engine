@@ -43,7 +43,11 @@ float4 PS(VSOutput input) : SV_Target0
 	{
 		diffuse = SpriteRendererMaterial_BaseColor;
 	}
+
 	diffuse.rgb += SpriteRendererMaterial_AddColor.rgb;
-	
+
+	// Premultiplied Alpha へ変換（DirectComposition / ONE, INV_SRC_ALPHA 前提）
+	diffuse.rgb *= diffuse.a;
+
 	return diffuse;
 }
