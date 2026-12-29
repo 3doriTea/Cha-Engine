@@ -175,12 +175,14 @@ namespace cha
 		/// @brief 裏バッファのレンダーターゲットビューを生成
 		/// @param _swapChainDesc 
 		/// @return 成功した true / false
-		bool GenerateBackBufferRTV(const DXGI_SWAP_CHAIN_DESC& _swapChainDesc);
+		bool GenerateBackBufferRTV(const DXGI_SWAP_CHAIN_DESC1& _swapChainDesc);
 
 		/// @brief 震度バッファを生成する
 		/// @param _desc 深度バッファステンシルの設定
 		/// @return 作成に成功 true / false
 		bool GenerateDepthState(const D3D11_DEPTH_STENCIL_DESC& _desc);
+
+		bool AttachToDirectComposition(const ComPtr<IDXGISwapChain1>& _swapChain);
 
 		/// @brief 深度バッファを生成する
 		/// @param _size 
@@ -202,11 +204,15 @@ namespace cha
 		UINT drawIndexCount_{};                            ///< 描画するインデックス数
 		UINT drawVertexCount_{};                           ///< 描画する頂点数
 		D3D11_VIEWPORT currentViewport_{};                 ///< 現在のビューポートの設定
-		Color fillColor_{ Color::BLACK };                  ///< 塗りつぶす色
+		Color fillColor_{ Color::CLEAR };                  ///< 塗りつぶす色
 		ComPtr<ID3D11Device> pDevice_{};                   ///< デバイス
 		ComPtr<ID3D11DeviceContext> pContext_{};           ///< デバイスコンテキスト
 		ComPtr<IDXGISwapChain> pSwapChain_{};              ///< スワップチェーン
 		ComPtr<ID3D11RenderTargetView> pBackBufferRTV_{};  ///< 裏バッファのレンダーターゲットビュー
+
+		ComPtr<IDCompositionDevice>  dcompDevice_{};
+		ComPtr<IDCompositionTarget>  dcompTarget_{};
+		ComPtr<IDCompositionVisual>  dcompVisual_{};
 
 		ComPtr<ID3D11Texture2D> pDepthStencilBuffer_{};  ///< 深度バッファ
 

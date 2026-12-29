@@ -49,7 +49,7 @@ bool cha::WinWindowManager::Show(const int32_t _nCmdShow)
 		? (WS_OVERLAPPEDWINDOW & ~WS_THICKFRAME & ~WS_MAXIMIZEBOX) | WS_VISIBLE
 		: (WS_POPUP | WS_VISIBLE);
 
-	DWORD dwExStyle = WS_EX_APPWINDOW;
+	DWORD dwExStyle = WS_EX_APPWINDOW | WS_EX_NOREDIRECTIONBITMAP | WS_EX_TOPMOST;
 
 	// Clientサイズ を考慮した Windowサイズ を求める
 	RECT windowRect{ 0, 0, CLIENT_SIZE_.x, CLIENT_SIZE_.y };
